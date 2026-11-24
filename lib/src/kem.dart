@@ -30,7 +30,9 @@ class KEM {
 
   String get algorithmVersion {
     _checkDisposed();
-    return _kemPtr.ref.alg_version.cast<Utf8>().toDartString();
+    final versionPtr = _kemPtr.ref.alg_version;
+    if (versionPtr == nullptr) return '';
+    return versionPtr.cast<Utf8>().toDartString();
   }
 
   int get claimedNistLevel {
@@ -358,7 +360,11 @@ class KEMKeyPair {
     secretKey.fillRange(0, secretKey.length, 0);
   }
 
-  /// Returns all Uint8List properties as base64 encoded strings
+  /// Returns all Uint8List properties as base64 encoded strings.
+  ///
+  /// **Security note:** Dart [String] objects are immutable and cannot be
+  /// zeroed by [dispose]. Avoid calling this on secret keys in production
+  /// unless serialization is strictly required.
   Map<String, String> toStrings() {
     return {
       'publicKey': base64Encode(publicKey),
@@ -366,7 +372,11 @@ class KEMKeyPair {
     };
   }
 
-  /// Alternative method that returns properties as hex strings
+  /// Alternative method that returns properties as hex strings.
+  ///
+  /// **Security note:** Dart [String] objects are immutable and cannot be
+  /// zeroed by [dispose]. Avoid calling this on secret keys in production
+  /// unless serialization is strictly required.
   Map<String, String> toHexStrings() {
     return {
       'publicKey': publicKey
@@ -395,7 +405,11 @@ class KEMEncapsulationResult {
     sharedSecret.fillRange(0, sharedSecret.length, 0);
   }
 
-  /// Returns all Uint8List properties as base64 encoded strings
+  /// Returns all Uint8List properties as base64 encoded strings.
+  ///
+  /// **Security note:** Dart [String] objects are immutable and cannot be
+  /// zeroed by [dispose]. Avoid calling this on shared secrets in production
+  /// unless serialization is strictly required.
   Map<String, String> toStrings() {
     return {
       'ciphertext': base64Encode(ciphertext),
@@ -403,7 +417,11 @@ class KEMEncapsulationResult {
     };
   }
 
-  /// Alternative method that returns properties as hex strings
+  /// Alternative method that returns properties as hex strings.
+  ///
+  /// **Security note:** Dart [String] objects are immutable and cannot be
+  /// zeroed by [dispose]. Avoid calling this on shared secrets in production
+  /// unless serialization is strictly required.
   Map<String, String> toHexStrings() {
     return {
       'ciphertext': ciphertext

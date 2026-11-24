@@ -1,4 +1,5 @@
 import 'dart:ffi';
+import 'dart:io';
 import 'dart:isolate';
 import 'dart:typed_data';
 
@@ -38,6 +39,9 @@ class LibOQSBase {
     return _bindings!;
   }
 
+  /// Expected native liboqs minor version series for these FFI bindings.
+  static const String expectedLibOQSVersionPrefix = '0.16.';
+
   /// Safe initialization with comprehensive error handling
   static void init() {
     if (_initialized) return;
@@ -47,6 +51,16 @@ class LibOQSBase {
       final testPtr = bindings.OQS_version();
       if (testPtr == nullptr) {
         throw LibOQSException('LibOQS library appears to be invalid');
+      }
+
+      final version = testPtr.cast<Utf8>().toDartString();
+      if (version.isNotEmpty &&
+          !version.startsWith(expectedLibOQSVersionPrefix)) {
+        stderr.writeln(
+          '[oqs] Warning: Loaded liboqs $version, but this package targets '
+          'liboqs ${expectedLibOQSVersionPrefix}x. Struct layouts or enabled '
+          'algorithms may differ.',
+        );
       }
 
       // Initialize the library
@@ -262,17 +276,31 @@ class LibOQSUtils {
   /// This method is preferred over OQS_MEM_secure_free for memory allocated
   /// by Dart's calloc to maintain heap symmetry and prevent corruption on Windows.
   static void freeSecure(Pointer<Uint8>? ptr, int length) {
+    if (length < 0) {
+      if (ptr != null && ptr != nullptr) {
+        try {
+          calloc.free(ptr);
+        } catch (e) {
+          print('Warning: Failed to free secure pointer: $e');
+        }
+      }
+      throw ArgumentError.value(length, 'length', 'Must be non-negative');
+    }
     if (ptr == null || ptr == nullptr) return;
     try {
-      // 1. Securely zero out the memory using liboqs (bypasses compiler optimization)
-      LibOQSBase.bindings.OQS_MEM_cleanse(ptr.cast(), length);
+      if (length > 0) {
+        // 1. Securely zero out the memory using liboqs (bypasses compiler optimization)
+        LibOQSBase.bindings.OQS_MEM_cleanse(ptr.cast(), length);
+      }
     } catch (_) {
       // Fallback: manual zeroing if cleanse fails or is unbound.
       // Note: Not as reliable as OQS_MEM_cleanse but better than leaving data in RAM.
-      try {
-        ptr.asTypedList(length).fillRange(0, length, 0);
-      } catch (e) {
-        print('Warning: Failed to zero memory manually: $e');
+      if (length > 0) {
+        try {
+          ptr.asTypedList(length).fillRange(0, length, 0);
+        } catch (e) {
+          print('Warning: Failed to zero memory manually: $e');
+        }
       }
     } finally {
       try {

@@ -32,9 +32,9 @@ void main() {
           keyPair.secretKey,
         );
 
-        // Verify the shared secrets match
+        // Verify the shared secrets match in constant time
         print(
-          'Secrets match: ${_listsEqual(encapsulationResult.sharedSecret, decapsulatedSecret)}',
+          'Secrets match: ${LibOQS.secureCompare(encapsulationResult.sharedSecret, decapsulatedSecret)}',
         );
 
         // Best practice: Wipe shared secret from memory
@@ -49,12 +49,4 @@ void main() {
     // Clean up KEM instance
     kem.dispose();
   }
-}
-
-bool _listsEqual(List<int> a, List<int> b) {
-  if (a.length != b.length) return false;
-  for (int i = 0; i < a.length; i++) {
-    if (a[i] != b[i]) return false;
-  }
-  return true;
 }

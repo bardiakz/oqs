@@ -39,7 +39,7 @@ class OQSRandom {
     } catch (e) {
       throw LibOQSException('Failed to generate random bytes: $e');
     } finally {
-      LibOQSUtils.freePointer(randomPtr);
+      LibOQSUtils.freeSecure(randomPtr, length);
     }
   }
 
@@ -62,12 +62,17 @@ class OQSRandom {
   static int generateInt(int min, int max) {
     if (min >= max) throw ArgumentError('min must be less than max');
     final range = max - min;
+    if (range <= 0) {
+      throw ArgumentError(
+        'Range too large: max - min overflows 64-bit integer (min: $min, max: $max)',
+      );
+    }
     final bytesNeeded = (range.bitLength + 7) ~/ 8;
-    // Dart ints are 64-bit two's complement: 1 << 64 wraps to 0, so ranges
-    // needing 8 bytes would make cap/unbiasedCap 0 and loop forever below.
+    // Dart ints are 64-bit signed two's complement: cap = 1 << (bytesNeeded * 8)
+    // overflows when bytesNeeded >= 8 (ranges >= 2^56).
     if (bytesNeeded >= 8) {
       throw ArgumentError(
-        'Range too large: max - min must be less than 2^63, got: $range',
+        'Range too large: max - min must be less than 2^56, got: $range',
       );
     }
     final cap = 1 << (bytesNeeded * 8);
@@ -89,9 +94,7 @@ class OQSRandom {
   /// @param algorithm Algorithm name (e.g., "system", "OpenSSL")
   /// @return true if switch was successful
   static bool switchAlgorithm(String algorithm) {
-    if (algorithm.isEmpty) {
-      throw ArgumentError('Algorithm name cannot be empty');
-    }
+    LibOQSUtils.validateAlgorithmName(algorithm);
 
     LibOQSBase.init();
 

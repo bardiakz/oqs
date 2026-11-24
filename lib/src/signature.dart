@@ -29,7 +29,9 @@ class Signature {
 
   String get algorithmVersion {
     _checkDisposed();
-    return _sigPtr.ref.alg_version.cast<Utf8>().toDartString();
+    final versionPtr = _sigPtr.ref.alg_version;
+    if (versionPtr == nullptr) return '';
+    return versionPtr.cast<Utf8>().toDartString();
   }
 
   int get claimedNistLevel {
@@ -233,6 +235,12 @@ class Signature {
       }
 
       final actualLength = signatureLength.value;
+      if (actualLength < 0 || actualLength > maxSignatureLength) {
+        throw LibOQSException(
+          'Invalid signature length returned by liboqs: '
+          '$actualLength (max: $maxSignatureLength)',
+        );
+      }
       return LibOQSUtils.pointerToUint8List(signature, actualLength);
     } finally {
       LibOQSUtils.freePointer(signature);
@@ -266,6 +274,9 @@ class Signature {
       throw LibOQSException(
         'Algorithm $algorithmName does not support verifying with a context string',
       );
+    }
+    if (signature.length > maxSignatureLength) {
+      return false;
     }
 
     Pointer<Uint8>? messagePtr;
@@ -335,7 +346,11 @@ class SignatureKeyPair {
     secretKey.fillRange(0, secretKey.length, 0);
   }
 
-  /// Returns all Uint8List properties as base64 encoded strings
+  /// Returns all Uint8List properties as base64 encoded strings.
+  ///
+  /// **Security note:** Dart [String] objects are immutable and cannot be
+  /// zeroed by [dispose]. Avoid calling this on secret keys in production
+  /// unless serialization is strictly required.
   Map<String, String> toStrings() {
     return {
       'publicKey': base64Encode(publicKey),
@@ -343,7 +358,11 @@ class SignatureKeyPair {
     };
   }
 
-  /// Alternative method that returns properties as hex strings
+  /// Alternative method that returns properties as hex strings.
+  ///
+  /// **Security note:** Dart [String] objects are immutable and cannot be
+  /// zeroed by [dispose]. Avoid calling this on secret keys in production
+  /// unless serialization is strictly required.
   Map<String, String> toHexStrings() {
     return {
       'publicKey': publicKey

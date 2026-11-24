@@ -1,3 +1,25 @@
+## [4.3.0] - 2026-11-24
+
+### Added
+- Opt-in fail-closed library loading via `LibOQSLoader.strictMode` and the optional `strict` parameter on `LibOQSLoader.loadLibrary()`. When enabled, explicitly configured paths fail closed instead of falling back to `LIBOQS_PATH` or CWD-relative directories, and unconfigured loads only check OS system locations.
+- Non-fatal runtime version check in `LibOQSBase.init()` that writes a warning to `stderr` when the loaded native `liboqs` version does not match the `0.16.x` series.
+- Pure-Dart security guard unit tests in `test/security_guards_test.dart`.
+
+### Security
+- `OQSRandom.generateBytes()` now cleanses its native entropy buffer with `LibOQSUtils.freeSecure()` instead of `LibOQSUtils.freePointer()`.
+- `Signature.sign()` now validates `0 <= actualLength <= maxSignatureLength` before copying native signature bytes to Dart memory.
+- `Signature.verify()` now fast-returns `false` when `signature.length > maxSignatureLength` prior to native allocation.
+- `LibOQSUtils.freeSecure()` now rejects negative `length` values with `ArgumentError` (while still freeing non-null pointers) and skips cleansing when `length == 0`.
+- `OQSRandom.switchAlgorithm()` now validates algorithm names via `LibOQSUtils.validateAlgorithmName()`.
+
+### Fixed
+- `OQSRandom.generateInt()` now rejects signed 64-bit integer wraparound (`max - min <= 0`) and accurately reports the `< 2^56` range limit.
+- `KEM.algorithmVersion` and `Signature.algorithmVersion` now guard against `nullptr` before reading native strings.
+
+### Changed
+- Updated examples (`oqs_example.dart`, `key_encapsulation_example.dart`, `deterministic_key_generation_example.dart`) to use constant-time `LibOQS.secureCompare()`.
+- Documented Dart `String` immutability security caveats on `toStrings()` and `toHexStrings()` for key pairs and encapsulation results.
+
 ## [4.2.0] - 2026-10-24
 
 ### Added

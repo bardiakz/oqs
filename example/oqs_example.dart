@@ -85,8 +85,8 @@ void kemExample() {
           try {
             print('  ✓ Decapsulated shared secret');
 
-            // Verify the shared secrets match
-            final match = _compareUint8Lists(
+            // Verify the shared secrets match in constant time
+            final match = LibOQS.secureCompare(
               encResult.sharedSecret,
               sharedSecret,
             );
@@ -122,11 +122,11 @@ void kemExample() {
             final keyPair2 = kem.generateKeyPairDerand(seed);
             try {
               // Verify they're identical
-              final publicKeysMatch = _compareUint8Lists(
+              final publicKeysMatch = LibOQS.secureCompare(
                 keyPair1.publicKey,
                 keyPair2.publicKey,
               );
-              final secretKeysMatch = _compareUint8Lists(
+              final secretKeysMatch = LibOQS.secureCompare(
                 keyPair1.secretKey,
                 keyPair2.secretKey,
               );
@@ -143,7 +143,7 @@ void kemExample() {
               try {
                 final keyPair3 = kem.generateKeyPairDerand(seed2);
                 try {
-                  final differentKeys = !_compareUint8Lists(
+                  final differentKeys = !LibOQS.secureCompare(
                     keyPair1.publicKey,
                     keyPair3.publicKey,
                   );
@@ -312,14 +312,6 @@ void randomExample() {
 }
 
 // Helper functions
-bool _compareUint8Lists(Uint8List a, Uint8List b) {
-  if (a.length != b.length) return false;
-  for (int i = 0; i < a.length; i++) {
-    if (a[i] != b[i]) return false;
-  }
-  return true;
-}
-
 String _bytesToHex(List<int> bytes) {
   return bytes.map((b) => b.toRadixString(16).padLeft(2, '0')).join('');
 }

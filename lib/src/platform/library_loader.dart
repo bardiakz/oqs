@@ -444,6 +444,14 @@ class LibOQSLoader {
   static DynamicLibrary? _cachedLibrary;
   static LibraryPaths? _customPaths;
 
+  /// When `true`, [loadLibrary] fails closed on explicitly configured paths
+  /// instead of falling back to `LIBOQS_PATH` or CWD-relative search paths,
+  /// and omits CWD-relative / environment-variable strategies when no explicit
+  /// path is configured (loading only from trusted OS system locations).
+  ///
+  /// Defaults to `false` to preserve backward compatibility.
+  static bool strictMode = false;
+
   /// Deprecated: use [customPaths] instead.
   @Deprecated(
     'Use LibOQSLoader.customPaths instead for better platform support',
@@ -481,7 +489,15 @@ class LibOQSLoader {
   /// 8. System loader default name
   /// 9. Legacy paths (backward compat)
   ///
-  /// Throws [LibraryLoadException] if all strategies fail.
+  /// If [strict] (or [strictMode]) is `true`:
+  /// - When any explicit path configuration ([explicitPath], [customPaths],
+  ///   [customPath], [releaseArchiveRoot], or [binaryRoot]) is provided, only
+  ///   those configured strategies are attempted (failing closed instead of
+  ///   falling back to environment variables or CWD-relative directories).
+  /// - When no explicit path is configured, only [SystemLocationStrategy] is
+  ///   attempted (skipping `LIBOQS_PATH` and CWD-relative directories).
+  ///
+  /// Throws [LibraryLoadException] if all attempted strategies fail.
   static DynamicLibrary loadLibrary({
     String? explicitPath,
     bool useCache = true,
@@ -493,22 +509,42 @@ class LibOQSLoader {
       'Will be removed in a future major version.',
     )
     String? binaryRoot,
+    bool? strict,
   }) {
     if (useCache && _cachedLibrary != null) return _cachedLibrary!;
 
-    final strategies = <LibraryLoadStrategy>[
+    final isStrict = strict ?? strictMode;
+    final configuredStrategies = <LibraryLoadStrategy>[
       if (explicitPath != null) ExplicitPathStrategy(explicitPath),
       if (_customPaths != null) ConfiguredPathsStrategy(_customPaths!),
       // ignore: deprecated_member_use_from_same_package
       if (customPath != null) ExplicitPathStrategy(customPath!),
-      EnvironmentVariableStrategy(envVarName),
       if (releaseArchiveRoot != null)
         ReleaseArchiveStrategy(releaseArchiveRoot),
       // ignore: deprecated_member_use_from_same_package
       if (binaryRoot != null) BinaryReleaseStrategy(binaryRoot),
-      PackageRelativeStrategy(),
-      SystemLocationStrategy(),
-      DefaultLocationStrategy(),
+    ];
+
+    final strategies = <LibraryLoadStrategy>[
+      if (isStrict) ...[
+        if (configuredStrategies.isNotEmpty)
+          ...configuredStrategies
+        else
+          SystemLocationStrategy(),
+      ] else ...[
+        if (explicitPath != null) ExplicitPathStrategy(explicitPath),
+        if (_customPaths != null) ConfiguredPathsStrategy(_customPaths!),
+        // ignore: deprecated_member_use_from_same_package
+        if (customPath != null) ExplicitPathStrategy(customPath!),
+        EnvironmentVariableStrategy(envVarName),
+        if (releaseArchiveRoot != null)
+          ReleaseArchiveStrategy(releaseArchiveRoot),
+        // ignore: deprecated_member_use_from_same_package
+        if (binaryRoot != null) BinaryReleaseStrategy(binaryRoot),
+        PackageRelativeStrategy(),
+        SystemLocationStrategy(),
+        DefaultLocationStrategy(),
+      ],
     ];
 
     final attemptedStrategies = <String>[];
