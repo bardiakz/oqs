@@ -1,0 +1,65 @@
+name: GitHub Release
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Extract changelog notes
+        id: changelog
+        shell: bash
+        run: |
+          TAG="${GITHUB_REF_NAME}"
+          VERSION="${TAG#v}"
+          NOTES_FILE="$(mktemp)"
+
+          awk -v ver="$VERSION" '
+            BEGIN { in_section = 0 }
+            /^## / {
+              if (in_section) exit
+              line = $0
+              sub(/^## /, "", line)
+              if (line == ver || index(line, ver " ") == 1 || index(line, "[" ver "]") == 1) {
+                in_section = 1
+                next
+              }
+            }
+            in_section { print }
+          ' CHANGELOG.md > "$NOTES_FILE"
+
+          if grep -q '[^[:space:]]' "$NOTES_FILE"; then
+            echo "has_notes=true" >> "$GITHUB_OUTPUT"
+            echo "notes_file=$NOTES_FILE" >> "$GITHUB_OUTPUT"
+          else
+            echo "has_notes=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Create GitHub release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TAG="${GITHUB_REF_NAME}"
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            echo "Release $TAG already exists; skipping creation."
+            exit 0
+          fi
+
+          if [ "${{ steps.changelog.outputs.has_notes }}" = "true" ]; then
+            gh release create "$TAG" \
+              --title "$TAG" \
+              --notes-file "${{ steps.changelog.outputs.notes_file }}"
+          else
+            gh release create "$TAG" \
+              --title "$TAG" \
+              --generate-notes
+          fi
