@@ -22,7 +22,7 @@ upgrading.
 
 ```yaml
 dependencies:
-  oqs: ^4.3.0
+  oqs: ^4.4.0
 ```
 
 ## Native Library Setup

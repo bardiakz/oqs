@@ -1,3 +1,11 @@
+## [4.4.0] - 2026-12-03
+
+### Added
+- `Signature.isSufCmaSecure` getter exposing `OQS_SIG.suf_cma` (strong unforgeability under chosen message attacks).
+- Deterministic KEM encapsulation support via `KEM.encapsSeedLength`, `KEM.supportsDeterministicEncapsulation`, and `KEM.encapsulateDerand(Uint8List publicKey, Uint8List seed)` wrapping `OQS_KEM_encaps_derand` with secure cleansing of native seed and shared-secret buffers.
+- Runtime CPU hardware acceleration diagnostics via the `OQSCPUExtension` enum (exported from `package:oqs/oqs.dart`), `LibOQS.hasCPUExtension(OQSCPUExtension)`, and `LibOQS.getSupportedCPUExtensions()` wrapping `OQS_CPU_has_extension`.
+- Unit tests covering deterministic KEM encapsulation, `isSufCmaSecure`, and CPU extension diagnostics in `test/kem_deterministic_test.dart`, `test/liboqs_test.dart`, and `test/security_guards_test.dart`.
+
 ## [4.3.0] - 2026-11-24
 
 ### Added

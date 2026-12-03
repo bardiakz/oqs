@@ -2,10 +2,12 @@ library;
 
 import 'dart:typed_data';
 
+import 'package:oqs/src/cpu.dart';
 import 'package:oqs/src/kem.dart';
 import 'package:oqs/src/oqs_base.dart';
 import 'package:oqs/src/signature.dart';
 
+export 'src/cpu.dart' show OQSCPUExtension;
 export 'src/kem.dart';
 export 'src/oqs_base.dart' show LibOQSException, LibOQSUtils;
 export 'src/platform/library_loader.dart'
@@ -72,5 +74,15 @@ class LibOQS {
   /// Returns `true` if [a] and [b] have identical lengths and contents, `false` otherwise.
   static bool secureCompare(Uint8List a, Uint8List b) {
     return LibOQSUtils.secureCompare(a, b);
+  }
+
+  /// Checks whether the host CPU and loaded `liboqs` build support [extension].
+  static bool hasCPUExtension(OQSCPUExtension extension) {
+    return OQSCPU.hasExtension(extension);
+  }
+
+  /// Returns all CPU hardware acceleration extensions reported as supported by `liboqs`.
+  static List<OQSCPUExtension> getSupportedCPUExtensions() {
+    return OQSCPU.getSupportedExtensions();
   }
 }

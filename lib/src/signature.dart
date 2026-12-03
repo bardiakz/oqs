@@ -44,6 +44,13 @@ class Signature {
     return _sigPtr.ref.euf_cma;
   }
 
+  /// Whether this signature algorithm offers SUF-CMA (strong unforgeability
+  /// under chosen message attacks) security.
+  bool get isSufCmaSecure {
+    _checkDisposed();
+    return _sigPtr.ref.suf_cma;
+  }
+
   /// Whether this signature algorithm supports signing with a context string.
   bool get supportsContextString {
     _checkDisposed();

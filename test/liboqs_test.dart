@@ -91,8 +91,19 @@ void main() {
 
       final isValid = sig.verify(message, signature, keyPair.publicKey);
       expect(isValid, isTrue);
+      expect(sig.isSufCmaSecure, isA<bool>());
 
       sig.dispose();
+    });
+  });
+
+  group('CPU Extension Diagnostics', () {
+    test('reports CPU extension flags without throwing', () {
+      final supported = LibOQS.getSupportedCPUExtensions();
+      expect(supported, isA<List<OQSCPUExtension>>());
+      for (final ext in supported) {
+        expect(LibOQS.hasCPUExtension(ext), isTrue);
+      }
     });
   });
 }

@@ -159,6 +159,19 @@ class KEM {
     return _kemPtr.ref.keypair_derand != nullptr && seedLength != null;
   }
 
+  /// Get the seed length required for deterministic encapsulation
+  int? get encapsSeedLength {
+    _checkDisposed();
+    final length = _kemPtr.ref.length_encaps_seed;
+    return length > 0 ? length : null;
+  }
+
+  /// Check if this KEM supports deterministic encapsulation
+  bool get supportsDeterministicEncapsulation {
+    _checkDisposed();
+    return _kemPtr.ref.encaps_derand != nullptr && encapsSeedLength != null;
+  }
+
   /// Generate a key pair deterministically from a seed
   ///
   /// The [seed] must be exactly [seedLength] bytes long. Returns a [KEMKeyPair]
@@ -291,6 +304,90 @@ class KEM {
       LibOQSUtils.freePointer(ciphertext);
       LibOQSUtils.freeSecure(sharedSecret, sharedSecretLength);
       LibOQSUtils.freePointer(publicKeyPtr);
+    }
+  }
+
+  /// Encapsulate a shared secret deterministically using [publicKey] and [seed].
+  ///
+  /// The [seed] must be exactly [encapsSeedLength] bytes long. Throws
+  /// [LibOQSException] if the algorithm does not support deterministic
+  /// encapsulation or if [publicKey] or [seed] lengths are invalid.
+  ///
+  /// **Security warning:** Intended for NIST Known Answer Tests (KATs),
+  /// reproducible testing, or protocols that supply fresh high-entropy seeds.
+  /// Reusing a [seed] with the same [publicKey] produces the exact same
+  /// ciphertext and shared secret.
+  KEMEncapsulationResult encapsulateDerand(
+    Uint8List publicKey,
+    Uint8List seed,
+  ) {
+    _checkDisposed();
+
+    if (!supportsDeterministicEncapsulation) {
+      throw LibOQSException(
+        'Algorithm $algorithmName does not support deterministic encapsulation',
+      );
+    }
+
+    final requiredSeedLength = encapsSeedLength;
+    if (requiredSeedLength == null) {
+      throw LibOQSException(
+        'Cannot determine required encapsulation seed length for $algorithmName',
+      );
+    }
+
+    if (publicKey.length != publicKeyLength) {
+      throw LibOQSException(
+        'Invalid public key length: expected $publicKeyLength, got ${publicKey.length}',
+      );
+    }
+
+    if (seed.length != requiredSeedLength) {
+      throw LibOQSException(
+        'Invalid seed length: expected $requiredSeedLength, got ${seed.length}',
+      );
+    }
+
+    Pointer<Uint8>? ciphertext;
+    Pointer<Uint8>? sharedSecret;
+    Pointer<Uint8>? publicKeyPtr;
+    Pointer<Uint8>? seedPtr;
+
+    try {
+      ciphertext = LibOQSUtils.allocateBytes(ciphertextLength);
+      sharedSecret = LibOQSUtils.allocateBytes(sharedSecretLength);
+      publicKeyPtr = LibOQSUtils.uint8ListToPointer(publicKey);
+      seedPtr = LibOQSUtils.uint8ListToPointer(seed);
+
+      final status = LibOQSBase.bindings.OQS_KEM_encaps_derand(
+        _kemPtr,
+        ciphertext,
+        sharedSecret,
+        publicKeyPtr,
+        seedPtr,
+      );
+      if (status != OQS_STATUS.OQS_SUCCESS) {
+        throw LibOQSException(
+          'Failed to deterministically encapsulate',
+          status.value,
+        );
+      }
+
+      return KEMEncapsulationResult(
+        ciphertext: LibOQSUtils.pointerToUint8List(
+          ciphertext,
+          ciphertextLength,
+        ),
+        sharedSecret: LibOQSUtils.pointerToUint8List(
+          sharedSecret,
+          sharedSecretLength,
+        ),
+      );
+    } finally {
+      LibOQSUtils.freePointer(ciphertext);
+      LibOQSUtils.freeSecure(sharedSecret, sharedSecretLength);
+      LibOQSUtils.freePointer(publicKeyPtr);
+      LibOQSUtils.freeSecure(seedPtr, seed.length);
     }
   }
 

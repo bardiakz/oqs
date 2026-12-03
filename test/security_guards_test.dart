@@ -131,5 +131,14 @@ void main() {
         throwsA(isA<ArgumentError>()),
       );
     });
+
+    test(
+      'OQSCPUExtension exposes hardware flags without internal sentinels',
+      () {
+        expect(OQSCPUExtension.values.length, equals(17));
+        expect(OQSCPUExtension.values, contains(OQSCPUExtension.avx2));
+        expect(OQSCPUExtension.values, contains(OQSCPUExtension.armNeon));
+      },
+    );
   });
 }
