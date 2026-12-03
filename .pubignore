@@ -4,6 +4,7 @@
 .DS_Store
 
 bin/
+build/
 headers/
 headers_0.15.0/
 oldbin/

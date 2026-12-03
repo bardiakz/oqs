@@ -324,7 +324,7 @@ class LibOQSUtils {
     return diff == 0;
   }
 
-  /// Constant-time comparison of native memory buffers using liboqs's [OQS_MEM_secure_bcmp].
+  /// Constant-time comparison of native memory buffers using liboqs's `OQS_MEM_secure_bcmp`.
   ///
   /// Returns `true` if the first [length] bytes of [a] and [b] match, `false` otherwise.
   static bool secureNativeCompare(
