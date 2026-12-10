@@ -1,6 +1,6 @@
 import 'package:oqs/oqs.dart';
 
-const _liboqsArchiveRoot = 'liboqs-0.16.0';
+const _liboqsArchiveRoot = 'liboqs-0.17.0';
 
 void initTestLibOQS() {
   LibOQSLoader.customPaths = LibraryPaths.fromReleaseArchive(

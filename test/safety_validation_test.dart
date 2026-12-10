@@ -178,6 +178,72 @@ void main() {
 
       sig.dispose();
     });
+
+    test('ML-DSA External-mu signs and verifies 64-byte mu when enabled', () {
+      final enabled = LibOQS.getSupportedSignatureAlgorithms();
+      final extMuAlg = [
+        'ML-DSA-44-extmu',
+        'ML-DSA-65-extmu',
+        'ML-DSA-87-extmu',
+      ].firstWhere(enabled.contains, orElse: () => '');
+      if (extMuAlg.isEmpty) {
+        return;
+      }
+
+      final sig = Signature.create(extMuAlg);
+      try {
+        final keyPair = sig.generateKeyPair();
+        final mu = Uint8List.fromList(List.generate(64, (i) => i));
+        final signature = sig.sign(mu, keyPair.secretKey);
+        expect(sig.verify(mu, signature, keyPair.publicKey), isTrue);
+
+        final wrongMu = Uint8List.fromList(mu);
+        wrongMu[0] ^= 0x01;
+        expect(sig.verify(wrongMu, signature, keyPair.publicKey), isFalse);
+
+        expect(
+          () => sig.sign(Uint8List(32), keyPair.secretKey),
+          throwsA(isA<LibOQSException>()),
+        );
+        keyPair.dispose();
+      } finally {
+        sig.dispose();
+      }
+    });
+
+    test('NIST round 3 signature families round-trip when enabled', () {
+      final enabled = LibOQS.getSupportedSignatureAlgorithms();
+      const prefixes = [
+        'SQIsign-',
+        'SDitH3-',
+        'QRUOV-',
+        'FAEST-',
+        'mqom3_',
+        'SNOVA_',
+      ];
+      final msg = Uint8List.fromList('round 3 check'.codeUnits);
+      for (final prefix in prefixes) {
+        final alg = enabled.firstWhere(
+          (name) => name.startsWith(prefix),
+          orElse: () => '',
+        );
+        if (alg.isEmpty) continue;
+
+        final sig = Signature.create(alg);
+        try {
+          final keyPair = sig.generateKeyPair();
+          final signature = sig.sign(msg, keyPair.secretKey);
+          expect(
+            sig.verify(msg, signature, keyPair.publicKey),
+            isTrue,
+            reason: '$alg failed round-trip verification',
+          );
+          keyPair.dispose();
+        } finally {
+          sig.dispose();
+        }
+      }
+    });
   });
 
   group('Random API Contracts', () {

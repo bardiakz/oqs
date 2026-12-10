@@ -1,3 +1,19 @@
+## [5.0.0] - 2026-12-11
+
+### Breaking
+- Aligned with `liboqs 0.17.0`. Native binaries must be upgraded to `0.17.x` to match (`LibOQSBase.expectedLibOQSVersionPrefix` updated from `'0.16.'` to `'0.17.'`).
+- **Classic McEliece disabled by default & deprecated upstream:** `OQS_ENABLE_KEM_CLASSIC_MCELIECE` now defaults to `OFF` in `liboqs 0.17.0` (and is scheduled for removal in `0.18.0`).
+- **MQOM v2 replaced by MQOM v3:** `mqom2_*` identifiers are removed and replaced by incompatible NIST round 3 `mqom3_*` parameter sets.
+- **UOV, MAYO, and SNOVA updated to NIST round 3:** SNOVA identifiers changed (e.g. `SNOVA_I_K`, `SNOVA_III_K`, `SNOVA_V_K`), and keys/signatures from `0.16.0` for UOV (`OV-Ip`, `OV-III`, `OV-V`; `OV-Is` is unchanged), MAYO, and SNOVA are not interoperable.
+- **libjade Kyber implementations removed upstream:** `Kyber512` and `Kyber768` remain available via `pq-crystals` with unchanged outputs.
+
+### Changed
+- Regenerated `lib/src/bindings/liboqs_bindings.dart` against `liboqs 0.17.0` headers (adding `ML-DSA-*-extmu`, `SQIsign`, `SDitH3`, `QRUOV`, `FAEST`, `mqom3_*`, updated `SNOVA_*`, `OQS_AES192_*` ops, and `const` updates to `OQS_SIG_STFL_SECRET_KEY_lock`/`unlock`).
+- Updated `LibOQSBase.expectedLibOQSVersionPrefix` to `'0.17.'`, `OQSCPUExtension` documentation, and `README.md`.
+
+### Added
+- Capability-based tests in `test/safety_validation_test.dart` covering `ML-DSA-*-extmu` External-μ signing/verification and NIST round 3 signature families (`SQIsign`, `SDitH3`, `QRUOV`, `FAEST`, `mqom3`, `SNOVA`) when enabled.
+
 ## [4.4.0] - 2026-12-03
 
 ### Added

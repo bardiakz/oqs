@@ -9,9 +9,12 @@ Dart FFI bindings for [liboqs](https://github.com/open-quantum-safe/liboqs), pro
 
 | `oqs` package | `liboqs`   |
 |---|---|
+| `5.x` | `0.17.x` |
 | `4.x` | `0.16.x` |
 | `3.x` | `0.15.x` |
 | `2.x` | `0.14.x` (legacy) |
+
+`5.0.0` is a breaking release aligned to `liboqs 0.17.0` (Classic McEliece disabled by default, MQOM v2 replaced by MQOM v3, UOV/MAYO/SNOVA updated to NIST round 3, and new round 3 on-ramp signatures and `ML-DSA-*-extmu` variants).
 
 `4.0.0` is a breaking release aligned to `liboqs 0.16.0` (a major bump to force a re-read of the **FrodoKEM naming change** below before
 upgrading.
@@ -22,7 +25,7 @@ upgrading.
 
 ```yaml
 dependencies:
-  oqs: ^4.4.0
+  oqs: ^5.0.0
 ```
 
 ## Native Library Setup
@@ -45,16 +48,16 @@ Download pre-built binaries from:
 
 ```bash
 # Extract the combined archive
-tar -xzf liboqs-0.16.0-all-platforms.tar.gz
+tar -xzf liboqs-0.17.0-all-platforms.tar.gz
 
 # Use in your Dart code
-LibOQSLoader.customPaths = LibraryPaths.fromReleaseArchive('/path/to/liboqs-0.16.0');
+LibOQSLoader.customPaths = LibraryPaths.fromReleaseArchive('/path/to/liboqs-0.17.0');
 LibOQS.init();
 ```
 
 The all-platforms archive keeps every platform/architecture in its own subfolder:
 ```
-liboqs-0.16.0/
+liboqs-0.17.0/
   linux/x86_64/liboqs.so
   linux/aarch64/liboqs.so
   macos/x86_64/liboqs.dylib
@@ -151,7 +154,7 @@ LibOQSLoader.customPaths = LibraryPaths(
 Or extracted release root:
 
 ```dart
-final lib = LibOQSLoader.loadLibrary(releaseArchiveRoot: '/opt/liboqs-0.16.0');
+final lib = LibOQSLoader.loadLibrary(releaseArchiveRoot: '/opt/liboqs-0.17.0');
 ```
 
 ### Cache Behavior
@@ -234,6 +237,14 @@ void main() {
 1. Replace fixed algorithm assumptions (`Kyber*`, `Dilithium*`) with runtime discovery.
 2. Remove hard-coded size assertions and read lengths from each algorithm instance.
 3. Re-run tests against every target platform binary you ship.
+
+## Migration to 5.x (`liboqs 0.17.0`)
+1. Upgrade native `liboqs` binaries to `0.17.x`. `LibOQSBase.init()` now warns if the loaded binary does not match `0.17.x`.
+2. **Classic McEliece disabled by default & deprecated:** `OQS_ENABLE_KEM_CLASSIC_MCELIECE` defaults to `OFF` in `0.17.0` (and is planned for removal in `0.18.0`). Rebuild `liboqs` with `-DOQS_ENABLE_KEM_CLASSIC_MCELIECE=ON` if required, or migrate to `ML-KEM-*`.
+3. **MQOM v2 replaced by MQOM v3:** `mqom2_*` identifiers are removed and replaced by incompatible NIST round 3 `mqom3_*` parameter sets.
+4. **UOV, MAYO, and SNOVA updated to NIST round 3:** SNOVA identifiers changed (`SNOVA_I_K`, `SNOVA_III_K`, `SNOVA_V_K`, etc.), and keys/signatures from `0.16.0` for UOV (`OV-Ip`, `OV-III`, `OV-V`; `OV-Is` is unchanged), MAYO, and SNOVA are not interoperable.
+5. **New algorithms available:** NIST round 3 on-ramp signatures (`SQIsign-*`, `SDitH3-*`, `QRUOV-*`, `FAEST-*`) and FIPS 204 External-μ (`ML-DSA-44-extmu`, `ML-DSA-65-extmu`, `ML-DSA-87-extmu`, which take a precomputed 64-byte `mu` as the message argument to `Signature.sign`/`Signature.verify`).
+6. **libjade Kyber removed:** `Kyber512` and `Kyber768` remain available through `pq-crystals` with unchanged outputs.
 
 ## Migration to 4.x (`liboqs 0.16.0`)
 1. **Read the FrodoKEM section below before upgrading if you use FrodoKEM.**

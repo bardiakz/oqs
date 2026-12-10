@@ -572,1701 +572,17 @@ class LibOQSBindings {
   late final _OQS_KEM_bike_l5_new =
       _OQS_KEM_bike_l5_newPtr.asFunction<ffi.Pointer<OQS_KEM> Function()>();
 
-  OQS_STATUS OQS_KEM_classic_mceliece_348864_decaps(
-    ffi.Pointer<ffi.Uint8> shared_secret,
-    ffi.Pointer<ffi.Uint8> ciphertext,
-    ffi.Pointer<ffi.Uint8> secret_key,
-  ) {
-    return OQS_STATUS.fromValue(
-      _OQS_KEM_classic_mceliece_348864_decaps(
-        shared_secret,
-        ciphertext,
-        secret_key,
-      ),
-    );
-  }
-
-  late final _OQS_KEM_classic_mceliece_348864_decapsPtr =
-      _lookup<
-        ffi.NativeFunction<
-          ffi.Int Function(
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-          )
-        >
-      >('OQS_KEM_classic_mceliece_348864_decaps');
-  late final _OQS_KEM_classic_mceliece_348864_decaps =
-      _OQS_KEM_classic_mceliece_348864_decapsPtr.asFunction<
-        int Function(
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-        )
-      >();
-
-  OQS_STATUS OQS_KEM_classic_mceliece_348864_encaps(
-    ffi.Pointer<ffi.Uint8> ciphertext,
-    ffi.Pointer<ffi.Uint8> shared_secret,
-    ffi.Pointer<ffi.Uint8> public_key,
-  ) {
-    return OQS_STATUS.fromValue(
-      _OQS_KEM_classic_mceliece_348864_encaps(
-        ciphertext,
-        shared_secret,
-        public_key,
-      ),
-    );
-  }
-
-  late final _OQS_KEM_classic_mceliece_348864_encapsPtr =
-      _lookup<
-        ffi.NativeFunction<
-          ffi.Int Function(
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-          )
-        >
-      >('OQS_KEM_classic_mceliece_348864_encaps');
-  late final _OQS_KEM_classic_mceliece_348864_encaps =
-      _OQS_KEM_classic_mceliece_348864_encapsPtr.asFunction<
-        int Function(
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-        )
-      >();
-
-  OQS_STATUS OQS_KEM_classic_mceliece_348864_encaps_derand(
-    ffi.Pointer<ffi.Uint8> ciphertext,
-    ffi.Pointer<ffi.Uint8> shared_secret,
-    ffi.Pointer<ffi.Uint8> public_key,
-    ffi.Pointer<ffi.Uint8> seed,
-  ) {
-    return OQS_STATUS.fromValue(
-      _OQS_KEM_classic_mceliece_348864_encaps_derand(
-        ciphertext,
-        shared_secret,
-        public_key,
-        seed,
-      ),
-    );
-  }
-
-  late final _OQS_KEM_classic_mceliece_348864_encaps_derandPtr =
-      _lookup<
-        ffi.NativeFunction<
-          ffi.Int Function(
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-          )
-        >
-      >('OQS_KEM_classic_mceliece_348864_encaps_derand');
-  late final _OQS_KEM_classic_mceliece_348864_encaps_derand =
-      _OQS_KEM_classic_mceliece_348864_encaps_derandPtr.asFunction<
-        int Function(
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-        )
-      >();
-
-  OQS_STATUS OQS_KEM_classic_mceliece_348864_keypair(
-    ffi.Pointer<ffi.Uint8> public_key,
-    ffi.Pointer<ffi.Uint8> secret_key,
-  ) {
-    return OQS_STATUS.fromValue(
-      _OQS_KEM_classic_mceliece_348864_keypair(public_key, secret_key),
-    );
-  }
-
-  late final _OQS_KEM_classic_mceliece_348864_keypairPtr =
-      _lookup<
-        ffi.NativeFunction<
-          ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
-        >
-      >('OQS_KEM_classic_mceliece_348864_keypair');
-  late final _OQS_KEM_classic_mceliece_348864_keypair =
-      _OQS_KEM_classic_mceliece_348864_keypairPtr.asFunction<
-        int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
-      >();
-
-  OQS_STATUS OQS_KEM_classic_mceliece_348864_keypair_derand(
-    ffi.Pointer<ffi.Uint8> public_key,
-    ffi.Pointer<ffi.Uint8> secret_key,
-    ffi.Pointer<ffi.Uint8> seed,
-  ) {
-    return OQS_STATUS.fromValue(
-      _OQS_KEM_classic_mceliece_348864_keypair_derand(
-        public_key,
-        secret_key,
-        seed,
-      ),
-    );
-  }
-
-  late final _OQS_KEM_classic_mceliece_348864_keypair_derandPtr =
-      _lookup<
-        ffi.NativeFunction<
-          ffi.Int Function(
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-          )
-        >
-      >('OQS_KEM_classic_mceliece_348864_keypair_derand');
-  late final _OQS_KEM_classic_mceliece_348864_keypair_derand =
-      _OQS_KEM_classic_mceliece_348864_keypair_derandPtr.asFunction<
-        int Function(
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-        )
-      >();
-
-  ffi.Pointer<OQS_KEM> OQS_KEM_classic_mceliece_348864_new() {
-    return _OQS_KEM_classic_mceliece_348864_new();
-  }
-
-  late final _OQS_KEM_classic_mceliece_348864_newPtr =
-      _lookup<ffi.NativeFunction<ffi.Pointer<OQS_KEM> Function()>>(
-        'OQS_KEM_classic_mceliece_348864_new',
-      );
-  late final _OQS_KEM_classic_mceliece_348864_new =
-      _OQS_KEM_classic_mceliece_348864_newPtr.asFunction<
-        ffi.Pointer<OQS_KEM> Function()
-      >();
-
-  OQS_STATUS OQS_KEM_classic_mceliece_348864f_decaps(
-    ffi.Pointer<ffi.Uint8> shared_secret,
-    ffi.Pointer<ffi.Uint8> ciphertext,
-    ffi.Pointer<ffi.Uint8> secret_key,
-  ) {
-    return OQS_STATUS.fromValue(
-      _OQS_KEM_classic_mceliece_348864f_decaps(
-        shared_secret,
-        ciphertext,
-        secret_key,
-      ),
-    );
-  }
-
-  late final _OQS_KEM_classic_mceliece_348864f_decapsPtr =
-      _lookup<
-        ffi.NativeFunction<
-          ffi.Int Function(
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-          )
-        >
-      >('OQS_KEM_classic_mceliece_348864f_decaps');
-  late final _OQS_KEM_classic_mceliece_348864f_decaps =
-      _OQS_KEM_classic_mceliece_348864f_decapsPtr.asFunction<
-        int Function(
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-        )
-      >();
-
-  OQS_STATUS OQS_KEM_classic_mceliece_348864f_encaps(
-    ffi.Pointer<ffi.Uint8> ciphertext,
-    ffi.Pointer<ffi.Uint8> shared_secret,
-    ffi.Pointer<ffi.Uint8> public_key,
-  ) {
-    return OQS_STATUS.fromValue(
-      _OQS_KEM_classic_mceliece_348864f_encaps(
-        ciphertext,
-        shared_secret,
-        public_key,
-      ),
-    );
-  }
-
-  late final _OQS_KEM_classic_mceliece_348864f_encapsPtr =
-      _lookup<
-        ffi.NativeFunction<
-          ffi.Int Function(
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-          )
-        >
-      >('OQS_KEM_classic_mceliece_348864f_encaps');
-  late final _OQS_KEM_classic_mceliece_348864f_encaps =
-      _OQS_KEM_classic_mceliece_348864f_encapsPtr.asFunction<
-        int Function(
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-        )
-      >();
-
-  OQS_STATUS OQS_KEM_classic_mceliece_348864f_encaps_derand(
-    ffi.Pointer<ffi.Uint8> ciphertext,
-    ffi.Pointer<ffi.Uint8> shared_secret,
-    ffi.Pointer<ffi.Uint8> public_key,
-    ffi.Pointer<ffi.Uint8> seed,
-  ) {
-    return OQS_STATUS.fromValue(
-      _OQS_KEM_classic_mceliece_348864f_encaps_derand(
-        ciphertext,
-        shared_secret,
-        public_key,
-        seed,
-      ),
-    );
-  }
-
-  late final _OQS_KEM_classic_mceliece_348864f_encaps_derandPtr =
-      _lookup<
-        ffi.NativeFunction<
-          ffi.Int Function(
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-          )
-        >
-      >('OQS_KEM_classic_mceliece_348864f_encaps_derand');
-  late final _OQS_KEM_classic_mceliece_348864f_encaps_derand =
-      _OQS_KEM_classic_mceliece_348864f_encaps_derandPtr.asFunction<
-        int Function(
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-        )
-      >();
-
-  OQS_STATUS OQS_KEM_classic_mceliece_348864f_keypair(
-    ffi.Pointer<ffi.Uint8> public_key,
-    ffi.Pointer<ffi.Uint8> secret_key,
-  ) {
-    return OQS_STATUS.fromValue(
-      _OQS_KEM_classic_mceliece_348864f_keypair(public_key, secret_key),
-    );
-  }
-
-  late final _OQS_KEM_classic_mceliece_348864f_keypairPtr =
-      _lookup<
-        ffi.NativeFunction<
-          ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
-        >
-      >('OQS_KEM_classic_mceliece_348864f_keypair');
-  late final _OQS_KEM_classic_mceliece_348864f_keypair =
-      _OQS_KEM_classic_mceliece_348864f_keypairPtr.asFunction<
-        int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
-      >();
-
-  OQS_STATUS OQS_KEM_classic_mceliece_348864f_keypair_derand(
-    ffi.Pointer<ffi.Uint8> public_key,
-    ffi.Pointer<ffi.Uint8> secret_key,
-    ffi.Pointer<ffi.Uint8> seed,
-  ) {
-    return OQS_STATUS.fromValue(
-      _OQS_KEM_classic_mceliece_348864f_keypair_derand(
-        public_key,
-        secret_key,
-        seed,
-      ),
-    );
-  }
-
-  late final _OQS_KEM_classic_mceliece_348864f_keypair_derandPtr =
-      _lookup<
-        ffi.NativeFunction<
-          ffi.Int Function(
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-          )
-        >
-      >('OQS_KEM_classic_mceliece_348864f_keypair_derand');
-  late final _OQS_KEM_classic_mceliece_348864f_keypair_derand =
-      _OQS_KEM_classic_mceliece_348864f_keypair_derandPtr.asFunction<
-        int Function(
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-        )
-      >();
-
-  ffi.Pointer<OQS_KEM> OQS_KEM_classic_mceliece_348864f_new() {
-    return _OQS_KEM_classic_mceliece_348864f_new();
-  }
-
-  late final _OQS_KEM_classic_mceliece_348864f_newPtr =
-      _lookup<ffi.NativeFunction<ffi.Pointer<OQS_KEM> Function()>>(
-        'OQS_KEM_classic_mceliece_348864f_new',
-      );
-  late final _OQS_KEM_classic_mceliece_348864f_new =
-      _OQS_KEM_classic_mceliece_348864f_newPtr.asFunction<
-        ffi.Pointer<OQS_KEM> Function()
-      >();
-
-  OQS_STATUS OQS_KEM_classic_mceliece_460896_decaps(
-    ffi.Pointer<ffi.Uint8> shared_secret,
-    ffi.Pointer<ffi.Uint8> ciphertext,
-    ffi.Pointer<ffi.Uint8> secret_key,
-  ) {
-    return OQS_STATUS.fromValue(
-      _OQS_KEM_classic_mceliece_460896_decaps(
-        shared_secret,
-        ciphertext,
-        secret_key,
-      ),
-    );
-  }
-
-  late final _OQS_KEM_classic_mceliece_460896_decapsPtr =
-      _lookup<
-        ffi.NativeFunction<
-          ffi.Int Function(
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-          )
-        >
-      >('OQS_KEM_classic_mceliece_460896_decaps');
-  late final _OQS_KEM_classic_mceliece_460896_decaps =
-      _OQS_KEM_classic_mceliece_460896_decapsPtr.asFunction<
-        int Function(
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-        )
-      >();
-
-  OQS_STATUS OQS_KEM_classic_mceliece_460896_encaps(
-    ffi.Pointer<ffi.Uint8> ciphertext,
-    ffi.Pointer<ffi.Uint8> shared_secret,
-    ffi.Pointer<ffi.Uint8> public_key,
-  ) {
-    return OQS_STATUS.fromValue(
-      _OQS_KEM_classic_mceliece_460896_encaps(
-        ciphertext,
-        shared_secret,
-        public_key,
-      ),
-    );
-  }
-
-  late final _OQS_KEM_classic_mceliece_460896_encapsPtr =
-      _lookup<
-        ffi.NativeFunction<
-          ffi.Int Function(
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-          )
-        >
-      >('OQS_KEM_classic_mceliece_460896_encaps');
-  late final _OQS_KEM_classic_mceliece_460896_encaps =
-      _OQS_KEM_classic_mceliece_460896_encapsPtr.asFunction<
-        int Function(
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-        )
-      >();
-
-  OQS_STATUS OQS_KEM_classic_mceliece_460896_encaps_derand(
-    ffi.Pointer<ffi.Uint8> ciphertext,
-    ffi.Pointer<ffi.Uint8> shared_secret,
-    ffi.Pointer<ffi.Uint8> public_key,
-    ffi.Pointer<ffi.Uint8> seed,
-  ) {
-    return OQS_STATUS.fromValue(
-      _OQS_KEM_classic_mceliece_460896_encaps_derand(
-        ciphertext,
-        shared_secret,
-        public_key,
-        seed,
-      ),
-    );
-  }
-
-  late final _OQS_KEM_classic_mceliece_460896_encaps_derandPtr =
-      _lookup<
-        ffi.NativeFunction<
-          ffi.Int Function(
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-          )
-        >
-      >('OQS_KEM_classic_mceliece_460896_encaps_derand');
-  late final _OQS_KEM_classic_mceliece_460896_encaps_derand =
-      _OQS_KEM_classic_mceliece_460896_encaps_derandPtr.asFunction<
-        int Function(
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-        )
-      >();
-
-  OQS_STATUS OQS_KEM_classic_mceliece_460896_keypair(
-    ffi.Pointer<ffi.Uint8> public_key,
-    ffi.Pointer<ffi.Uint8> secret_key,
-  ) {
-    return OQS_STATUS.fromValue(
-      _OQS_KEM_classic_mceliece_460896_keypair(public_key, secret_key),
-    );
-  }
-
-  late final _OQS_KEM_classic_mceliece_460896_keypairPtr =
-      _lookup<
-        ffi.NativeFunction<
-          ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
-        >
-      >('OQS_KEM_classic_mceliece_460896_keypair');
-  late final _OQS_KEM_classic_mceliece_460896_keypair =
-      _OQS_KEM_classic_mceliece_460896_keypairPtr.asFunction<
-        int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
-      >();
-
-  OQS_STATUS OQS_KEM_classic_mceliece_460896_keypair_derand(
-    ffi.Pointer<ffi.Uint8> public_key,
-    ffi.Pointer<ffi.Uint8> secret_key,
-    ffi.Pointer<ffi.Uint8> seed,
-  ) {
-    return OQS_STATUS.fromValue(
-      _OQS_KEM_classic_mceliece_460896_keypair_derand(
-        public_key,
-        secret_key,
-        seed,
-      ),
-    );
-  }
-
-  late final _OQS_KEM_classic_mceliece_460896_keypair_derandPtr =
-      _lookup<
-        ffi.NativeFunction<
-          ffi.Int Function(
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-          )
-        >
-      >('OQS_KEM_classic_mceliece_460896_keypair_derand');
-  late final _OQS_KEM_classic_mceliece_460896_keypair_derand =
-      _OQS_KEM_classic_mceliece_460896_keypair_derandPtr.asFunction<
-        int Function(
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-        )
-      >();
-
-  ffi.Pointer<OQS_KEM> OQS_KEM_classic_mceliece_460896_new() {
-    return _OQS_KEM_classic_mceliece_460896_new();
-  }
-
-  late final _OQS_KEM_classic_mceliece_460896_newPtr =
-      _lookup<ffi.NativeFunction<ffi.Pointer<OQS_KEM> Function()>>(
-        'OQS_KEM_classic_mceliece_460896_new',
-      );
-  late final _OQS_KEM_classic_mceliece_460896_new =
-      _OQS_KEM_classic_mceliece_460896_newPtr.asFunction<
-        ffi.Pointer<OQS_KEM> Function()
-      >();
-
-  OQS_STATUS OQS_KEM_classic_mceliece_460896f_decaps(
-    ffi.Pointer<ffi.Uint8> shared_secret,
-    ffi.Pointer<ffi.Uint8> ciphertext,
-    ffi.Pointer<ffi.Uint8> secret_key,
-  ) {
-    return OQS_STATUS.fromValue(
-      _OQS_KEM_classic_mceliece_460896f_decaps(
-        shared_secret,
-        ciphertext,
-        secret_key,
-      ),
-    );
-  }
-
-  late final _OQS_KEM_classic_mceliece_460896f_decapsPtr =
-      _lookup<
-        ffi.NativeFunction<
-          ffi.Int Function(
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-          )
-        >
-      >('OQS_KEM_classic_mceliece_460896f_decaps');
-  late final _OQS_KEM_classic_mceliece_460896f_decaps =
-      _OQS_KEM_classic_mceliece_460896f_decapsPtr.asFunction<
-        int Function(
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-        )
-      >();
-
-  OQS_STATUS OQS_KEM_classic_mceliece_460896f_encaps(
-    ffi.Pointer<ffi.Uint8> ciphertext,
-    ffi.Pointer<ffi.Uint8> shared_secret,
-    ffi.Pointer<ffi.Uint8> public_key,
-  ) {
-    return OQS_STATUS.fromValue(
-      _OQS_KEM_classic_mceliece_460896f_encaps(
-        ciphertext,
-        shared_secret,
-        public_key,
-      ),
-    );
-  }
-
-  late final _OQS_KEM_classic_mceliece_460896f_encapsPtr =
-      _lookup<
-        ffi.NativeFunction<
-          ffi.Int Function(
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-          )
-        >
-      >('OQS_KEM_classic_mceliece_460896f_encaps');
-  late final _OQS_KEM_classic_mceliece_460896f_encaps =
-      _OQS_KEM_classic_mceliece_460896f_encapsPtr.asFunction<
-        int Function(
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-        )
-      >();
-
-  OQS_STATUS OQS_KEM_classic_mceliece_460896f_encaps_derand(
-    ffi.Pointer<ffi.Uint8> ciphertext,
-    ffi.Pointer<ffi.Uint8> shared_secret,
-    ffi.Pointer<ffi.Uint8> public_key,
-    ffi.Pointer<ffi.Uint8> seed,
-  ) {
-    return OQS_STATUS.fromValue(
-      _OQS_KEM_classic_mceliece_460896f_encaps_derand(
-        ciphertext,
-        shared_secret,
-        public_key,
-        seed,
-      ),
-    );
-  }
-
-  late final _OQS_KEM_classic_mceliece_460896f_encaps_derandPtr =
-      _lookup<
-        ffi.NativeFunction<
-          ffi.Int Function(
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-          )
-        >
-      >('OQS_KEM_classic_mceliece_460896f_encaps_derand');
-  late final _OQS_KEM_classic_mceliece_460896f_encaps_derand =
-      _OQS_KEM_classic_mceliece_460896f_encaps_derandPtr.asFunction<
-        int Function(
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-        )
-      >();
-
-  OQS_STATUS OQS_KEM_classic_mceliece_460896f_keypair(
-    ffi.Pointer<ffi.Uint8> public_key,
-    ffi.Pointer<ffi.Uint8> secret_key,
-  ) {
-    return OQS_STATUS.fromValue(
-      _OQS_KEM_classic_mceliece_460896f_keypair(public_key, secret_key),
-    );
-  }
-
-  late final _OQS_KEM_classic_mceliece_460896f_keypairPtr =
-      _lookup<
-        ffi.NativeFunction<
-          ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
-        >
-      >('OQS_KEM_classic_mceliece_460896f_keypair');
-  late final _OQS_KEM_classic_mceliece_460896f_keypair =
-      _OQS_KEM_classic_mceliece_460896f_keypairPtr.asFunction<
-        int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
-      >();
-
-  OQS_STATUS OQS_KEM_classic_mceliece_460896f_keypair_derand(
-    ffi.Pointer<ffi.Uint8> public_key,
-    ffi.Pointer<ffi.Uint8> secret_key,
-    ffi.Pointer<ffi.Uint8> seed,
-  ) {
-    return OQS_STATUS.fromValue(
-      _OQS_KEM_classic_mceliece_460896f_keypair_derand(
-        public_key,
-        secret_key,
-        seed,
-      ),
-    );
-  }
-
-  late final _OQS_KEM_classic_mceliece_460896f_keypair_derandPtr =
-      _lookup<
-        ffi.NativeFunction<
-          ffi.Int Function(
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-          )
-        >
-      >('OQS_KEM_classic_mceliece_460896f_keypair_derand');
-  late final _OQS_KEM_classic_mceliece_460896f_keypair_derand =
-      _OQS_KEM_classic_mceliece_460896f_keypair_derandPtr.asFunction<
-        int Function(
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-        )
-      >();
-
-  ffi.Pointer<OQS_KEM> OQS_KEM_classic_mceliece_460896f_new() {
-    return _OQS_KEM_classic_mceliece_460896f_new();
-  }
-
-  late final _OQS_KEM_classic_mceliece_460896f_newPtr =
-      _lookup<ffi.NativeFunction<ffi.Pointer<OQS_KEM> Function()>>(
-        'OQS_KEM_classic_mceliece_460896f_new',
-      );
-  late final _OQS_KEM_classic_mceliece_460896f_new =
-      _OQS_KEM_classic_mceliece_460896f_newPtr.asFunction<
-        ffi.Pointer<OQS_KEM> Function()
-      >();
-
-  OQS_STATUS OQS_KEM_classic_mceliece_6688128_decaps(
-    ffi.Pointer<ffi.Uint8> shared_secret,
-    ffi.Pointer<ffi.Uint8> ciphertext,
-    ffi.Pointer<ffi.Uint8> secret_key,
-  ) {
-    return OQS_STATUS.fromValue(
-      _OQS_KEM_classic_mceliece_6688128_decaps(
-        shared_secret,
-        ciphertext,
-        secret_key,
-      ),
-    );
-  }
-
-  late final _OQS_KEM_classic_mceliece_6688128_decapsPtr =
-      _lookup<
-        ffi.NativeFunction<
-          ffi.Int Function(
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-          )
-        >
-      >('OQS_KEM_classic_mceliece_6688128_decaps');
-  late final _OQS_KEM_classic_mceliece_6688128_decaps =
-      _OQS_KEM_classic_mceliece_6688128_decapsPtr.asFunction<
-        int Function(
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-        )
-      >();
-
-  OQS_STATUS OQS_KEM_classic_mceliece_6688128_encaps(
-    ffi.Pointer<ffi.Uint8> ciphertext,
-    ffi.Pointer<ffi.Uint8> shared_secret,
-    ffi.Pointer<ffi.Uint8> public_key,
-  ) {
-    return OQS_STATUS.fromValue(
-      _OQS_KEM_classic_mceliece_6688128_encaps(
-        ciphertext,
-        shared_secret,
-        public_key,
-      ),
-    );
-  }
-
-  late final _OQS_KEM_classic_mceliece_6688128_encapsPtr =
-      _lookup<
-        ffi.NativeFunction<
-          ffi.Int Function(
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-          )
-        >
-      >('OQS_KEM_classic_mceliece_6688128_encaps');
-  late final _OQS_KEM_classic_mceliece_6688128_encaps =
-      _OQS_KEM_classic_mceliece_6688128_encapsPtr.asFunction<
-        int Function(
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-        )
-      >();
-
-  OQS_STATUS OQS_KEM_classic_mceliece_6688128_encaps_derand(
-    ffi.Pointer<ffi.Uint8> ciphertext,
-    ffi.Pointer<ffi.Uint8> shared_secret,
-    ffi.Pointer<ffi.Uint8> public_key,
-    ffi.Pointer<ffi.Uint8> seed,
-  ) {
-    return OQS_STATUS.fromValue(
-      _OQS_KEM_classic_mceliece_6688128_encaps_derand(
-        ciphertext,
-        shared_secret,
-        public_key,
-        seed,
-      ),
-    );
-  }
-
-  late final _OQS_KEM_classic_mceliece_6688128_encaps_derandPtr =
-      _lookup<
-        ffi.NativeFunction<
-          ffi.Int Function(
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-          )
-        >
-      >('OQS_KEM_classic_mceliece_6688128_encaps_derand');
-  late final _OQS_KEM_classic_mceliece_6688128_encaps_derand =
-      _OQS_KEM_classic_mceliece_6688128_encaps_derandPtr.asFunction<
-        int Function(
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-        )
-      >();
-
-  OQS_STATUS OQS_KEM_classic_mceliece_6688128_keypair(
-    ffi.Pointer<ffi.Uint8> public_key,
-    ffi.Pointer<ffi.Uint8> secret_key,
-  ) {
-    return OQS_STATUS.fromValue(
-      _OQS_KEM_classic_mceliece_6688128_keypair(public_key, secret_key),
-    );
-  }
-
-  late final _OQS_KEM_classic_mceliece_6688128_keypairPtr =
-      _lookup<
-        ffi.NativeFunction<
-          ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
-        >
-      >('OQS_KEM_classic_mceliece_6688128_keypair');
-  late final _OQS_KEM_classic_mceliece_6688128_keypair =
-      _OQS_KEM_classic_mceliece_6688128_keypairPtr.asFunction<
-        int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
-      >();
-
-  OQS_STATUS OQS_KEM_classic_mceliece_6688128_keypair_derand(
-    ffi.Pointer<ffi.Uint8> public_key,
-    ffi.Pointer<ffi.Uint8> secret_key,
-    ffi.Pointer<ffi.Uint8> seed,
-  ) {
-    return OQS_STATUS.fromValue(
-      _OQS_KEM_classic_mceliece_6688128_keypair_derand(
-        public_key,
-        secret_key,
-        seed,
-      ),
-    );
-  }
-
-  late final _OQS_KEM_classic_mceliece_6688128_keypair_derandPtr =
-      _lookup<
-        ffi.NativeFunction<
-          ffi.Int Function(
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-          )
-        >
-      >('OQS_KEM_classic_mceliece_6688128_keypair_derand');
-  late final _OQS_KEM_classic_mceliece_6688128_keypair_derand =
-      _OQS_KEM_classic_mceliece_6688128_keypair_derandPtr.asFunction<
-        int Function(
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-        )
-      >();
-
-  ffi.Pointer<OQS_KEM> OQS_KEM_classic_mceliece_6688128_new() {
-    return _OQS_KEM_classic_mceliece_6688128_new();
-  }
-
-  late final _OQS_KEM_classic_mceliece_6688128_newPtr =
-      _lookup<ffi.NativeFunction<ffi.Pointer<OQS_KEM> Function()>>(
-        'OQS_KEM_classic_mceliece_6688128_new',
-      );
-  late final _OQS_KEM_classic_mceliece_6688128_new =
-      _OQS_KEM_classic_mceliece_6688128_newPtr.asFunction<
-        ffi.Pointer<OQS_KEM> Function()
-      >();
-
-  OQS_STATUS OQS_KEM_classic_mceliece_6688128f_decaps(
-    ffi.Pointer<ffi.Uint8> shared_secret,
-    ffi.Pointer<ffi.Uint8> ciphertext,
-    ffi.Pointer<ffi.Uint8> secret_key,
-  ) {
-    return OQS_STATUS.fromValue(
-      _OQS_KEM_classic_mceliece_6688128f_decaps(
-        shared_secret,
-        ciphertext,
-        secret_key,
-      ),
-    );
-  }
-
-  late final _OQS_KEM_classic_mceliece_6688128f_decapsPtr =
-      _lookup<
-        ffi.NativeFunction<
-          ffi.Int Function(
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-          )
-        >
-      >('OQS_KEM_classic_mceliece_6688128f_decaps');
-  late final _OQS_KEM_classic_mceliece_6688128f_decaps =
-      _OQS_KEM_classic_mceliece_6688128f_decapsPtr.asFunction<
-        int Function(
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-        )
-      >();
-
-  OQS_STATUS OQS_KEM_classic_mceliece_6688128f_encaps(
-    ffi.Pointer<ffi.Uint8> ciphertext,
-    ffi.Pointer<ffi.Uint8> shared_secret,
-    ffi.Pointer<ffi.Uint8> public_key,
-  ) {
-    return OQS_STATUS.fromValue(
-      _OQS_KEM_classic_mceliece_6688128f_encaps(
-        ciphertext,
-        shared_secret,
-        public_key,
-      ),
-    );
-  }
-
-  late final _OQS_KEM_classic_mceliece_6688128f_encapsPtr =
-      _lookup<
-        ffi.NativeFunction<
-          ffi.Int Function(
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-          )
-        >
-      >('OQS_KEM_classic_mceliece_6688128f_encaps');
-  late final _OQS_KEM_classic_mceliece_6688128f_encaps =
-      _OQS_KEM_classic_mceliece_6688128f_encapsPtr.asFunction<
-        int Function(
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-        )
-      >();
-
-  OQS_STATUS OQS_KEM_classic_mceliece_6688128f_encaps_derand(
-    ffi.Pointer<ffi.Uint8> ciphertext,
-    ffi.Pointer<ffi.Uint8> shared_secret,
-    ffi.Pointer<ffi.Uint8> public_key,
-    ffi.Pointer<ffi.Uint8> seed,
-  ) {
-    return OQS_STATUS.fromValue(
-      _OQS_KEM_classic_mceliece_6688128f_encaps_derand(
-        ciphertext,
-        shared_secret,
-        public_key,
-        seed,
-      ),
-    );
-  }
-
-  late final _OQS_KEM_classic_mceliece_6688128f_encaps_derandPtr =
-      _lookup<
-        ffi.NativeFunction<
-          ffi.Int Function(
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-          )
-        >
-      >('OQS_KEM_classic_mceliece_6688128f_encaps_derand');
-  late final _OQS_KEM_classic_mceliece_6688128f_encaps_derand =
-      _OQS_KEM_classic_mceliece_6688128f_encaps_derandPtr.asFunction<
-        int Function(
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-        )
-      >();
-
-  OQS_STATUS OQS_KEM_classic_mceliece_6688128f_keypair(
-    ffi.Pointer<ffi.Uint8> public_key,
-    ffi.Pointer<ffi.Uint8> secret_key,
-  ) {
-    return OQS_STATUS.fromValue(
-      _OQS_KEM_classic_mceliece_6688128f_keypair(public_key, secret_key),
-    );
-  }
-
-  late final _OQS_KEM_classic_mceliece_6688128f_keypairPtr =
-      _lookup<
-        ffi.NativeFunction<
-          ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
-        >
-      >('OQS_KEM_classic_mceliece_6688128f_keypair');
-  late final _OQS_KEM_classic_mceliece_6688128f_keypair =
-      _OQS_KEM_classic_mceliece_6688128f_keypairPtr.asFunction<
-        int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
-      >();
-
-  OQS_STATUS OQS_KEM_classic_mceliece_6688128f_keypair_derand(
-    ffi.Pointer<ffi.Uint8> public_key,
-    ffi.Pointer<ffi.Uint8> secret_key,
-    ffi.Pointer<ffi.Uint8> seed,
-  ) {
-    return OQS_STATUS.fromValue(
-      _OQS_KEM_classic_mceliece_6688128f_keypair_derand(
-        public_key,
-        secret_key,
-        seed,
-      ),
-    );
-  }
-
-  late final _OQS_KEM_classic_mceliece_6688128f_keypair_derandPtr =
-      _lookup<
-        ffi.NativeFunction<
-          ffi.Int Function(
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-          )
-        >
-      >('OQS_KEM_classic_mceliece_6688128f_keypair_derand');
-  late final _OQS_KEM_classic_mceliece_6688128f_keypair_derand =
-      _OQS_KEM_classic_mceliece_6688128f_keypair_derandPtr.asFunction<
-        int Function(
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-        )
-      >();
-
-  ffi.Pointer<OQS_KEM> OQS_KEM_classic_mceliece_6688128f_new() {
-    return _OQS_KEM_classic_mceliece_6688128f_new();
-  }
-
-  late final _OQS_KEM_classic_mceliece_6688128f_newPtr =
-      _lookup<ffi.NativeFunction<ffi.Pointer<OQS_KEM> Function()>>(
-        'OQS_KEM_classic_mceliece_6688128f_new',
-      );
-  late final _OQS_KEM_classic_mceliece_6688128f_new =
-      _OQS_KEM_classic_mceliece_6688128f_newPtr.asFunction<
-        ffi.Pointer<OQS_KEM> Function()
-      >();
-
-  OQS_STATUS OQS_KEM_classic_mceliece_6960119_decaps(
-    ffi.Pointer<ffi.Uint8> shared_secret,
-    ffi.Pointer<ffi.Uint8> ciphertext,
-    ffi.Pointer<ffi.Uint8> secret_key,
-  ) {
-    return OQS_STATUS.fromValue(
-      _OQS_KEM_classic_mceliece_6960119_decaps(
-        shared_secret,
-        ciphertext,
-        secret_key,
-      ),
-    );
-  }
-
-  late final _OQS_KEM_classic_mceliece_6960119_decapsPtr =
-      _lookup<
-        ffi.NativeFunction<
-          ffi.Int Function(
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-          )
-        >
-      >('OQS_KEM_classic_mceliece_6960119_decaps');
-  late final _OQS_KEM_classic_mceliece_6960119_decaps =
-      _OQS_KEM_classic_mceliece_6960119_decapsPtr.asFunction<
-        int Function(
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-        )
-      >();
-
-  OQS_STATUS OQS_KEM_classic_mceliece_6960119_encaps(
-    ffi.Pointer<ffi.Uint8> ciphertext,
-    ffi.Pointer<ffi.Uint8> shared_secret,
-    ffi.Pointer<ffi.Uint8> public_key,
-  ) {
-    return OQS_STATUS.fromValue(
-      _OQS_KEM_classic_mceliece_6960119_encaps(
-        ciphertext,
-        shared_secret,
-        public_key,
-      ),
-    );
-  }
-
-  late final _OQS_KEM_classic_mceliece_6960119_encapsPtr =
-      _lookup<
-        ffi.NativeFunction<
-          ffi.Int Function(
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-          )
-        >
-      >('OQS_KEM_classic_mceliece_6960119_encaps');
-  late final _OQS_KEM_classic_mceliece_6960119_encaps =
-      _OQS_KEM_classic_mceliece_6960119_encapsPtr.asFunction<
-        int Function(
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-        )
-      >();
-
-  OQS_STATUS OQS_KEM_classic_mceliece_6960119_encaps_derand(
-    ffi.Pointer<ffi.Uint8> ciphertext,
-    ffi.Pointer<ffi.Uint8> shared_secret,
-    ffi.Pointer<ffi.Uint8> public_key,
-    ffi.Pointer<ffi.Uint8> seed,
-  ) {
-    return OQS_STATUS.fromValue(
-      _OQS_KEM_classic_mceliece_6960119_encaps_derand(
-        ciphertext,
-        shared_secret,
-        public_key,
-        seed,
-      ),
-    );
-  }
-
-  late final _OQS_KEM_classic_mceliece_6960119_encaps_derandPtr =
-      _lookup<
-        ffi.NativeFunction<
-          ffi.Int Function(
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-          )
-        >
-      >('OQS_KEM_classic_mceliece_6960119_encaps_derand');
-  late final _OQS_KEM_classic_mceliece_6960119_encaps_derand =
-      _OQS_KEM_classic_mceliece_6960119_encaps_derandPtr.asFunction<
-        int Function(
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-        )
-      >();
-
-  OQS_STATUS OQS_KEM_classic_mceliece_6960119_keypair(
-    ffi.Pointer<ffi.Uint8> public_key,
-    ffi.Pointer<ffi.Uint8> secret_key,
-  ) {
-    return OQS_STATUS.fromValue(
-      _OQS_KEM_classic_mceliece_6960119_keypair(public_key, secret_key),
-    );
-  }
-
-  late final _OQS_KEM_classic_mceliece_6960119_keypairPtr =
-      _lookup<
-        ffi.NativeFunction<
-          ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
-        >
-      >('OQS_KEM_classic_mceliece_6960119_keypair');
-  late final _OQS_KEM_classic_mceliece_6960119_keypair =
-      _OQS_KEM_classic_mceliece_6960119_keypairPtr.asFunction<
-        int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
-      >();
-
-  OQS_STATUS OQS_KEM_classic_mceliece_6960119_keypair_derand(
-    ffi.Pointer<ffi.Uint8> public_key,
-    ffi.Pointer<ffi.Uint8> secret_key,
-    ffi.Pointer<ffi.Uint8> seed,
-  ) {
-    return OQS_STATUS.fromValue(
-      _OQS_KEM_classic_mceliece_6960119_keypair_derand(
-        public_key,
-        secret_key,
-        seed,
-      ),
-    );
-  }
-
-  late final _OQS_KEM_classic_mceliece_6960119_keypair_derandPtr =
-      _lookup<
-        ffi.NativeFunction<
-          ffi.Int Function(
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-          )
-        >
-      >('OQS_KEM_classic_mceliece_6960119_keypair_derand');
-  late final _OQS_KEM_classic_mceliece_6960119_keypair_derand =
-      _OQS_KEM_classic_mceliece_6960119_keypair_derandPtr.asFunction<
-        int Function(
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-        )
-      >();
-
-  ffi.Pointer<OQS_KEM> OQS_KEM_classic_mceliece_6960119_new() {
-    return _OQS_KEM_classic_mceliece_6960119_new();
-  }
-
-  late final _OQS_KEM_classic_mceliece_6960119_newPtr =
-      _lookup<ffi.NativeFunction<ffi.Pointer<OQS_KEM> Function()>>(
-        'OQS_KEM_classic_mceliece_6960119_new',
-      );
-  late final _OQS_KEM_classic_mceliece_6960119_new =
-      _OQS_KEM_classic_mceliece_6960119_newPtr.asFunction<
-        ffi.Pointer<OQS_KEM> Function()
-      >();
-
-  OQS_STATUS OQS_KEM_classic_mceliece_6960119f_decaps(
-    ffi.Pointer<ffi.Uint8> shared_secret,
-    ffi.Pointer<ffi.Uint8> ciphertext,
-    ffi.Pointer<ffi.Uint8> secret_key,
-  ) {
-    return OQS_STATUS.fromValue(
-      _OQS_KEM_classic_mceliece_6960119f_decaps(
-        shared_secret,
-        ciphertext,
-        secret_key,
-      ),
-    );
-  }
-
-  late final _OQS_KEM_classic_mceliece_6960119f_decapsPtr =
-      _lookup<
-        ffi.NativeFunction<
-          ffi.Int Function(
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-          )
-        >
-      >('OQS_KEM_classic_mceliece_6960119f_decaps');
-  late final _OQS_KEM_classic_mceliece_6960119f_decaps =
-      _OQS_KEM_classic_mceliece_6960119f_decapsPtr.asFunction<
-        int Function(
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-        )
-      >();
-
-  OQS_STATUS OQS_KEM_classic_mceliece_6960119f_encaps(
-    ffi.Pointer<ffi.Uint8> ciphertext,
-    ffi.Pointer<ffi.Uint8> shared_secret,
-    ffi.Pointer<ffi.Uint8> public_key,
-  ) {
-    return OQS_STATUS.fromValue(
-      _OQS_KEM_classic_mceliece_6960119f_encaps(
-        ciphertext,
-        shared_secret,
-        public_key,
-      ),
-    );
-  }
-
-  late final _OQS_KEM_classic_mceliece_6960119f_encapsPtr =
-      _lookup<
-        ffi.NativeFunction<
-          ffi.Int Function(
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-          )
-        >
-      >('OQS_KEM_classic_mceliece_6960119f_encaps');
-  late final _OQS_KEM_classic_mceliece_6960119f_encaps =
-      _OQS_KEM_classic_mceliece_6960119f_encapsPtr.asFunction<
-        int Function(
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-        )
-      >();
-
-  OQS_STATUS OQS_KEM_classic_mceliece_6960119f_encaps_derand(
-    ffi.Pointer<ffi.Uint8> ciphertext,
-    ffi.Pointer<ffi.Uint8> shared_secret,
-    ffi.Pointer<ffi.Uint8> public_key,
-    ffi.Pointer<ffi.Uint8> seed,
-  ) {
-    return OQS_STATUS.fromValue(
-      _OQS_KEM_classic_mceliece_6960119f_encaps_derand(
-        ciphertext,
-        shared_secret,
-        public_key,
-        seed,
-      ),
-    );
-  }
-
-  late final _OQS_KEM_classic_mceliece_6960119f_encaps_derandPtr =
-      _lookup<
-        ffi.NativeFunction<
-          ffi.Int Function(
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-          )
-        >
-      >('OQS_KEM_classic_mceliece_6960119f_encaps_derand');
-  late final _OQS_KEM_classic_mceliece_6960119f_encaps_derand =
-      _OQS_KEM_classic_mceliece_6960119f_encaps_derandPtr.asFunction<
-        int Function(
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-        )
-      >();
-
-  OQS_STATUS OQS_KEM_classic_mceliece_6960119f_keypair(
-    ffi.Pointer<ffi.Uint8> public_key,
-    ffi.Pointer<ffi.Uint8> secret_key,
-  ) {
-    return OQS_STATUS.fromValue(
-      _OQS_KEM_classic_mceliece_6960119f_keypair(public_key, secret_key),
-    );
-  }
-
-  late final _OQS_KEM_classic_mceliece_6960119f_keypairPtr =
-      _lookup<
-        ffi.NativeFunction<
-          ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
-        >
-      >('OQS_KEM_classic_mceliece_6960119f_keypair');
-  late final _OQS_KEM_classic_mceliece_6960119f_keypair =
-      _OQS_KEM_classic_mceliece_6960119f_keypairPtr.asFunction<
-        int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
-      >();
-
-  OQS_STATUS OQS_KEM_classic_mceliece_6960119f_keypair_derand(
-    ffi.Pointer<ffi.Uint8> public_key,
-    ffi.Pointer<ffi.Uint8> secret_key,
-    ffi.Pointer<ffi.Uint8> seed,
-  ) {
-    return OQS_STATUS.fromValue(
-      _OQS_KEM_classic_mceliece_6960119f_keypair_derand(
-        public_key,
-        secret_key,
-        seed,
-      ),
-    );
-  }
-
-  late final _OQS_KEM_classic_mceliece_6960119f_keypair_derandPtr =
-      _lookup<
-        ffi.NativeFunction<
-          ffi.Int Function(
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-          )
-        >
-      >('OQS_KEM_classic_mceliece_6960119f_keypair_derand');
-  late final _OQS_KEM_classic_mceliece_6960119f_keypair_derand =
-      _OQS_KEM_classic_mceliece_6960119f_keypair_derandPtr.asFunction<
-        int Function(
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-        )
-      >();
-
-  ffi.Pointer<OQS_KEM> OQS_KEM_classic_mceliece_6960119f_new() {
-    return _OQS_KEM_classic_mceliece_6960119f_new();
-  }
-
-  late final _OQS_KEM_classic_mceliece_6960119f_newPtr =
-      _lookup<ffi.NativeFunction<ffi.Pointer<OQS_KEM> Function()>>(
-        'OQS_KEM_classic_mceliece_6960119f_new',
-      );
-  late final _OQS_KEM_classic_mceliece_6960119f_new =
-      _OQS_KEM_classic_mceliece_6960119f_newPtr.asFunction<
-        ffi.Pointer<OQS_KEM> Function()
-      >();
-
-  OQS_STATUS OQS_KEM_classic_mceliece_8192128_decaps(
-    ffi.Pointer<ffi.Uint8> shared_secret,
-    ffi.Pointer<ffi.Uint8> ciphertext,
-    ffi.Pointer<ffi.Uint8> secret_key,
-  ) {
-    return OQS_STATUS.fromValue(
-      _OQS_KEM_classic_mceliece_8192128_decaps(
-        shared_secret,
-        ciphertext,
-        secret_key,
-      ),
-    );
-  }
-
-  late final _OQS_KEM_classic_mceliece_8192128_decapsPtr =
-      _lookup<
-        ffi.NativeFunction<
-          ffi.Int Function(
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-          )
-        >
-      >('OQS_KEM_classic_mceliece_8192128_decaps');
-  late final _OQS_KEM_classic_mceliece_8192128_decaps =
-      _OQS_KEM_classic_mceliece_8192128_decapsPtr.asFunction<
-        int Function(
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-        )
-      >();
-
-  OQS_STATUS OQS_KEM_classic_mceliece_8192128_encaps(
-    ffi.Pointer<ffi.Uint8> ciphertext,
-    ffi.Pointer<ffi.Uint8> shared_secret,
-    ffi.Pointer<ffi.Uint8> public_key,
-  ) {
-    return OQS_STATUS.fromValue(
-      _OQS_KEM_classic_mceliece_8192128_encaps(
-        ciphertext,
-        shared_secret,
-        public_key,
-      ),
-    );
-  }
-
-  late final _OQS_KEM_classic_mceliece_8192128_encapsPtr =
-      _lookup<
-        ffi.NativeFunction<
-          ffi.Int Function(
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-          )
-        >
-      >('OQS_KEM_classic_mceliece_8192128_encaps');
-  late final _OQS_KEM_classic_mceliece_8192128_encaps =
-      _OQS_KEM_classic_mceliece_8192128_encapsPtr.asFunction<
-        int Function(
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-        )
-      >();
-
-  OQS_STATUS OQS_KEM_classic_mceliece_8192128_encaps_derand(
-    ffi.Pointer<ffi.Uint8> ciphertext,
-    ffi.Pointer<ffi.Uint8> shared_secret,
-    ffi.Pointer<ffi.Uint8> public_key,
-    ffi.Pointer<ffi.Uint8> seed,
-  ) {
-    return OQS_STATUS.fromValue(
-      _OQS_KEM_classic_mceliece_8192128_encaps_derand(
-        ciphertext,
-        shared_secret,
-        public_key,
-        seed,
-      ),
-    );
-  }
-
-  late final _OQS_KEM_classic_mceliece_8192128_encaps_derandPtr =
-      _lookup<
-        ffi.NativeFunction<
-          ffi.Int Function(
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-          )
-        >
-      >('OQS_KEM_classic_mceliece_8192128_encaps_derand');
-  late final _OQS_KEM_classic_mceliece_8192128_encaps_derand =
-      _OQS_KEM_classic_mceliece_8192128_encaps_derandPtr.asFunction<
-        int Function(
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-        )
-      >();
-
-  OQS_STATUS OQS_KEM_classic_mceliece_8192128_keypair(
-    ffi.Pointer<ffi.Uint8> public_key,
-    ffi.Pointer<ffi.Uint8> secret_key,
-  ) {
-    return OQS_STATUS.fromValue(
-      _OQS_KEM_classic_mceliece_8192128_keypair(public_key, secret_key),
-    );
-  }
-
-  late final _OQS_KEM_classic_mceliece_8192128_keypairPtr =
-      _lookup<
-        ffi.NativeFunction<
-          ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
-        >
-      >('OQS_KEM_classic_mceliece_8192128_keypair');
-  late final _OQS_KEM_classic_mceliece_8192128_keypair =
-      _OQS_KEM_classic_mceliece_8192128_keypairPtr.asFunction<
-        int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
-      >();
-
-  OQS_STATUS OQS_KEM_classic_mceliece_8192128_keypair_derand(
-    ffi.Pointer<ffi.Uint8> public_key,
-    ffi.Pointer<ffi.Uint8> secret_key,
-    ffi.Pointer<ffi.Uint8> seed,
-  ) {
-    return OQS_STATUS.fromValue(
-      _OQS_KEM_classic_mceliece_8192128_keypair_derand(
-        public_key,
-        secret_key,
-        seed,
-      ),
-    );
-  }
-
-  late final _OQS_KEM_classic_mceliece_8192128_keypair_derandPtr =
-      _lookup<
-        ffi.NativeFunction<
-          ffi.Int Function(
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-          )
-        >
-      >('OQS_KEM_classic_mceliece_8192128_keypair_derand');
-  late final _OQS_KEM_classic_mceliece_8192128_keypair_derand =
-      _OQS_KEM_classic_mceliece_8192128_keypair_derandPtr.asFunction<
-        int Function(
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-        )
-      >();
-
-  ffi.Pointer<OQS_KEM> OQS_KEM_classic_mceliece_8192128_new() {
-    return _OQS_KEM_classic_mceliece_8192128_new();
-  }
-
-  late final _OQS_KEM_classic_mceliece_8192128_newPtr =
-      _lookup<ffi.NativeFunction<ffi.Pointer<OQS_KEM> Function()>>(
-        'OQS_KEM_classic_mceliece_8192128_new',
-      );
-  late final _OQS_KEM_classic_mceliece_8192128_new =
-      _OQS_KEM_classic_mceliece_8192128_newPtr.asFunction<
-        ffi.Pointer<OQS_KEM> Function()
-      >();
-
-  OQS_STATUS OQS_KEM_classic_mceliece_8192128f_decaps(
-    ffi.Pointer<ffi.Uint8> shared_secret,
-    ffi.Pointer<ffi.Uint8> ciphertext,
-    ffi.Pointer<ffi.Uint8> secret_key,
-  ) {
-    return OQS_STATUS.fromValue(
-      _OQS_KEM_classic_mceliece_8192128f_decaps(
-        shared_secret,
-        ciphertext,
-        secret_key,
-      ),
-    );
-  }
-
-  late final _OQS_KEM_classic_mceliece_8192128f_decapsPtr =
-      _lookup<
-        ffi.NativeFunction<
-          ffi.Int Function(
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-          )
-        >
-      >('OQS_KEM_classic_mceliece_8192128f_decaps');
-  late final _OQS_KEM_classic_mceliece_8192128f_decaps =
-      _OQS_KEM_classic_mceliece_8192128f_decapsPtr.asFunction<
-        int Function(
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-        )
-      >();
-
-  OQS_STATUS OQS_KEM_classic_mceliece_8192128f_encaps(
-    ffi.Pointer<ffi.Uint8> ciphertext,
-    ffi.Pointer<ffi.Uint8> shared_secret,
-    ffi.Pointer<ffi.Uint8> public_key,
-  ) {
-    return OQS_STATUS.fromValue(
-      _OQS_KEM_classic_mceliece_8192128f_encaps(
-        ciphertext,
-        shared_secret,
-        public_key,
-      ),
-    );
-  }
-
-  late final _OQS_KEM_classic_mceliece_8192128f_encapsPtr =
-      _lookup<
-        ffi.NativeFunction<
-          ffi.Int Function(
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-          )
-        >
-      >('OQS_KEM_classic_mceliece_8192128f_encaps');
-  late final _OQS_KEM_classic_mceliece_8192128f_encaps =
-      _OQS_KEM_classic_mceliece_8192128f_encapsPtr.asFunction<
-        int Function(
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-        )
-      >();
-
-  OQS_STATUS OQS_KEM_classic_mceliece_8192128f_encaps_derand(
-    ffi.Pointer<ffi.Uint8> ciphertext,
-    ffi.Pointer<ffi.Uint8> shared_secret,
-    ffi.Pointer<ffi.Uint8> public_key,
-    ffi.Pointer<ffi.Uint8> seed,
-  ) {
-    return OQS_STATUS.fromValue(
-      _OQS_KEM_classic_mceliece_8192128f_encaps_derand(
-        ciphertext,
-        shared_secret,
-        public_key,
-        seed,
-      ),
-    );
-  }
-
-  late final _OQS_KEM_classic_mceliece_8192128f_encaps_derandPtr =
-      _lookup<
-        ffi.NativeFunction<
-          ffi.Int Function(
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-          )
-        >
-      >('OQS_KEM_classic_mceliece_8192128f_encaps_derand');
-  late final _OQS_KEM_classic_mceliece_8192128f_encaps_derand =
-      _OQS_KEM_classic_mceliece_8192128f_encaps_derandPtr.asFunction<
-        int Function(
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-        )
-      >();
-
-  OQS_STATUS OQS_KEM_classic_mceliece_8192128f_keypair(
-    ffi.Pointer<ffi.Uint8> public_key,
-    ffi.Pointer<ffi.Uint8> secret_key,
-  ) {
-    return OQS_STATUS.fromValue(
-      _OQS_KEM_classic_mceliece_8192128f_keypair(public_key, secret_key),
-    );
-  }
-
-  late final _OQS_KEM_classic_mceliece_8192128f_keypairPtr =
-      _lookup<
-        ffi.NativeFunction<
-          ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
-        >
-      >('OQS_KEM_classic_mceliece_8192128f_keypair');
-  late final _OQS_KEM_classic_mceliece_8192128f_keypair =
-      _OQS_KEM_classic_mceliece_8192128f_keypairPtr.asFunction<
-        int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
-      >();
-
-  OQS_STATUS OQS_KEM_classic_mceliece_8192128f_keypair_derand(
-    ffi.Pointer<ffi.Uint8> public_key,
-    ffi.Pointer<ffi.Uint8> secret_key,
-    ffi.Pointer<ffi.Uint8> seed,
-  ) {
-    return OQS_STATUS.fromValue(
-      _OQS_KEM_classic_mceliece_8192128f_keypair_derand(
-        public_key,
-        secret_key,
-        seed,
-      ),
-    );
-  }
-
-  late final _OQS_KEM_classic_mceliece_8192128f_keypair_derandPtr =
-      _lookup<
-        ffi.NativeFunction<
-          ffi.Int Function(
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-            ffi.Pointer<ffi.Uint8>,
-          )
-        >
-      >('OQS_KEM_classic_mceliece_8192128f_keypair_derand');
-  late final _OQS_KEM_classic_mceliece_8192128f_keypair_derand =
-      _OQS_KEM_classic_mceliece_8192128f_keypair_derandPtr.asFunction<
-        int Function(
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-          ffi.Pointer<ffi.Uint8>,
-        )
-      >();
-
-  ffi.Pointer<OQS_KEM> OQS_KEM_classic_mceliece_8192128f_new() {
-    return _OQS_KEM_classic_mceliece_8192128f_new();
-  }
-
-  late final _OQS_KEM_classic_mceliece_8192128f_newPtr =
-      _lookup<ffi.NativeFunction<ffi.Pointer<OQS_KEM> Function()>>(
-        'OQS_KEM_classic_mceliece_8192128f_new',
-      );
-  late final _OQS_KEM_classic_mceliece_8192128f_new =
-      _OQS_KEM_classic_mceliece_8192128f_newPtr.asFunction<
-        ffi.Pointer<OQS_KEM> Function()
-      >();
-
   /// Decapsulation algorithm.
   ///
   /// Caller is responsible for allocating sufficient memory for `shared_secret`, based
   /// on the `length_*` members in this object or the per-scheme compile-time macros
   /// `OQS_KEM_*_length_*`.
+  ///
+  /// Caller is also responsible for ensuring that `ciphertext` is exactly
+  /// `length_ciphertext` bytes long and `secret_key` is exactly `length_secret_key`
+  /// bytes long. This function cannot check these lengths: a shorter buffer causes
+  /// an out-of-bounds read, and a ciphertext or secret key of the wrong length (for
+  /// example, one for a different parameter set) may not be detected.
   ///
   /// @param[in] kem The OQS_KEM object representing the KEM.
   /// @param[out] shared_secret The shared secret represented as a byte string.
@@ -3281,6 +1597,12 @@ class LibOQSBindings {
   /// `shared_secret`, based on the `length_*` members in this object or the per-scheme
   /// compile-time macros `OQS_KEM_*_length_*`.
   ///
+  /// Caller is also responsible for ensuring that `public_key` is exactly
+  /// `length_public_key` bytes long. This function cannot check the length of
+  /// `public_key`: a shorter buffer causes an out-of-bounds read, and a public key
+  /// of the wrong length (for example, one for a different parameter set) may not
+  /// be detected.
+  ///
   /// @param[in] kem The OQS_KEM object representing the KEM.
   /// @param[out] ciphertext The ciphertext (encapsulation) represented as a byte string.
   /// @param[out] shared_secret The shared secret represented as a byte string.
@@ -3323,6 +1645,12 @@ class LibOQSBindings {
   /// Caller is responsible for allocating sufficient memory for `ciphertext` and
   /// `shared_secret`, based on the `length_*` members in this object or the per-scheme
   /// compile-time macros `OQS_KEM_*_length_*`.
+  ///
+  /// Caller is also responsible for ensuring that `public_key` is exactly
+  /// `length_public_key` bytes long and `seed` is exactly `length_encaps_seed` bytes
+  /// long. This function cannot check these lengths: a shorter buffer causes an
+  /// out-of-bounds read, and a public key of the wrong length (for example, one for
+  /// a different parameter set) may not be detected.
   ///
   /// @param[in] kem The OQS_KEM object representing the KEM.
   /// @param[out] ciphertext The ciphertext (encapsulation) represented as a byte string.
@@ -4815,6 +3143,10 @@ class LibOQSBindings {
   /// Caller is responsible for allocating sufficient memory for `public_key` and
   /// `secret_key`, based on the `length_*` members in this object or the per-scheme
   /// compile-time macros `OQS_KEM_*_length_*`.
+  ///
+  /// Caller is also responsible for ensuring that `seed` is exactly
+  /// `length_keypair_seed` bytes long. This function cannot check the length of
+  /// `seed`: a shorter buffer causes an out-of-bounds read.
   ///
   /// @param[in] kem The OQS_KEM object representing the KEM.
   /// @param[out] public_key The public key represented as a byte string.
@@ -7363,11 +5695,11 @@ class LibOQSBindings {
 
   /// Lock the secret key to ensure exclusive access in a concurrent environment.
   ///
-  /// If the `mutex` is not set, this lock operation will fail.
+  /// If only part of the `lock`, `unlock`, and `mutex` tuple is set, this lock operation will fail.
   /// This lock operation is essential in multi-threaded or multi-process contexts
   /// to prevent simultaneous Signing operations that could compromise the stateful signature security.
   ///
-  /// @warning If the `lock` function is set and `mutex` is not set, this lock operation will fail.
+  /// @warning If only part of the `lock`, `unlock`, and `mutex` tuple is set, this lock operation will fail.
   ///
   /// @param[in] sk Pointer to the secret key to be locked.
   /// @return OQS_SUCCESS if the lock is successfully applied; OQS_ERROR otherwise.
@@ -7376,7 +5708,7 @@ class LibOQSBindings {
   /// In a concurrent environment, the user is responsible for locking and unlocking the private key,
   /// to make sure that only one thread can access the private key during a Signing operation.
   ///
-  /// @note If the `lock` function and `mutex` are both set, proceed to lock the private key.
+  /// @note If the `lock`, `unlock`, and `mutex` tuple is set, proceed to lock the private key.
   OQS_STATUS OQS_SIG_STFL_SECRET_KEY_lock(
     ffi.Pointer<OQS_SIG_STFL_SECRET_KEY> sk,
   ) {
@@ -7463,7 +5795,7 @@ class LibOQSBindings {
   /// the secret key, as it allows a process to signal that it has finished using the key, so
   /// others can safely use it.
   ///
-  /// @warning If the `unlock` function is set and `mutex` is not set, this unlock operation will fail.
+  /// @warning If only part of the `lock`, `unlock`, and `mutex` tuple is set, this unlock operation will fail.
   ///
   /// @param[in] sk Pointer to the secret key whose lock should be released.
   /// @return OQS_SUCCESS if the lock was successfully released; otherwise, OQS_ERROR.
@@ -7472,7 +5804,7 @@ class LibOQSBindings {
   /// In a concurrent environment, the user is responsible for locking and unlocking the private key,
   /// to make sure that only one thread can access the private key during a Signing operation.
   ///
-  /// @note If the `unlock` function and `mutex` are both set, proceed to unlock the private key.
+  /// @note If the `lock`, `unlock`, and `mutex` tuple is set, proceed to unlock the private key.
   OQS_STATUS OQS_SIG_STFL_SECRET_KEY_unlock(
     ffi.Pointer<OQS_SIG_STFL_SECRET_KEY> sk,
   ) {
@@ -7775,6 +6107,13 @@ class LibOQSBindings {
       >();
 
   /// Signature verification algorithm.
+  ///
+  /// Caller is responsible for ensuring that `public_key` is exactly
+  /// `length_public_key` bytes long, based on the `length_*` members in this object
+  /// or the per-scheme compile-time macros `OQS_SIG_STFL_*_length_*`. This function
+  /// cannot check the length of `public_key`: a shorter buffer causes an
+  /// out-of-bounds read, and a public key of the wrong length (for example, one for
+  /// a different parameter set) may not be detected.
   ///
   /// @param[in] sig The OQS_SIG_STFL object representing the signature scheme.
   /// @param[in] message The message is represented as a byte string.
@@ -11714,6 +10053,2550 @@ class LibOQSBindings {
         )
       >();
 
+  OQS_STATUS OQS_SIG_faest_128f_keypair(
+    ffi.Pointer<ffi.Uint8> public_key,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_faest_128f_keypair(public_key, secret_key),
+    );
+  }
+
+  late final _OQS_SIG_faest_128f_keypairPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+        >
+      >('OQS_SIG_faest_128f_keypair');
+  late final _OQS_SIG_faest_128f_keypair =
+      _OQS_SIG_faest_128f_keypairPtr.asFunction<
+        int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+      >();
+
+  ffi.Pointer<OQS_SIG> OQS_SIG_faest_128f_new() {
+    return _OQS_SIG_faest_128f_new();
+  }
+
+  late final _OQS_SIG_faest_128f_newPtr =
+      _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
+        'OQS_SIG_faest_128f_new',
+      );
+  late final _OQS_SIG_faest_128f_new =
+      _OQS_SIG_faest_128f_newPtr.asFunction<ffi.Pointer<OQS_SIG> Function()>();
+
+  OQS_STATUS OQS_SIG_faest_128f_sign(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_faest_128f_sign(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_faest_128f_signPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_faest_128f_sign');
+  late final _OQS_SIG_faest_128f_sign =
+      _OQS_SIG_faest_128f_signPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_faest_128f_sign_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_faest_128f_sign_with_ctx_str(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        ctx,
+        ctxlen,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_faest_128f_sign_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_faest_128f_sign_with_ctx_str');
+  late final _OQS_SIG_faest_128f_sign_with_ctx_str =
+      _OQS_SIG_faest_128f_sign_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_faest_128f_verify(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_faest_128f_verify(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_faest_128f_verifyPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_faest_128f_verify');
+  late final _OQS_SIG_faest_128f_verify =
+      _OQS_SIG_faest_128f_verifyPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_faest_128f_verify_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_faest_128f_verify_with_ctx_str(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        ctx,
+        ctxlen,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_faest_128f_verify_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_faest_128f_verify_with_ctx_str');
+  late final _OQS_SIG_faest_128f_verify_with_ctx_str =
+      _OQS_SIG_faest_128f_verify_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_faest_128s_keypair(
+    ffi.Pointer<ffi.Uint8> public_key,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_faest_128s_keypair(public_key, secret_key),
+    );
+  }
+
+  late final _OQS_SIG_faest_128s_keypairPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+        >
+      >('OQS_SIG_faest_128s_keypair');
+  late final _OQS_SIG_faest_128s_keypair =
+      _OQS_SIG_faest_128s_keypairPtr.asFunction<
+        int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+      >();
+
+  ffi.Pointer<OQS_SIG> OQS_SIG_faest_128s_new() {
+    return _OQS_SIG_faest_128s_new();
+  }
+
+  late final _OQS_SIG_faest_128s_newPtr =
+      _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
+        'OQS_SIG_faest_128s_new',
+      );
+  late final _OQS_SIG_faest_128s_new =
+      _OQS_SIG_faest_128s_newPtr.asFunction<ffi.Pointer<OQS_SIG> Function()>();
+
+  OQS_STATUS OQS_SIG_faest_128s_sign(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_faest_128s_sign(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_faest_128s_signPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_faest_128s_sign');
+  late final _OQS_SIG_faest_128s_sign =
+      _OQS_SIG_faest_128s_signPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_faest_128s_sign_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_faest_128s_sign_with_ctx_str(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        ctx,
+        ctxlen,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_faest_128s_sign_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_faest_128s_sign_with_ctx_str');
+  late final _OQS_SIG_faest_128s_sign_with_ctx_str =
+      _OQS_SIG_faest_128s_sign_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_faest_128s_verify(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_faest_128s_verify(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_faest_128s_verifyPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_faest_128s_verify');
+  late final _OQS_SIG_faest_128s_verify =
+      _OQS_SIG_faest_128s_verifyPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_faest_128s_verify_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_faest_128s_verify_with_ctx_str(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        ctx,
+        ctxlen,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_faest_128s_verify_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_faest_128s_verify_with_ctx_str');
+  late final _OQS_SIG_faest_128s_verify_with_ctx_str =
+      _OQS_SIG_faest_128s_verify_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_faest_192f_keypair(
+    ffi.Pointer<ffi.Uint8> public_key,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_faest_192f_keypair(public_key, secret_key),
+    );
+  }
+
+  late final _OQS_SIG_faest_192f_keypairPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+        >
+      >('OQS_SIG_faest_192f_keypair');
+  late final _OQS_SIG_faest_192f_keypair =
+      _OQS_SIG_faest_192f_keypairPtr.asFunction<
+        int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+      >();
+
+  ffi.Pointer<OQS_SIG> OQS_SIG_faest_192f_new() {
+    return _OQS_SIG_faest_192f_new();
+  }
+
+  late final _OQS_SIG_faest_192f_newPtr =
+      _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
+        'OQS_SIG_faest_192f_new',
+      );
+  late final _OQS_SIG_faest_192f_new =
+      _OQS_SIG_faest_192f_newPtr.asFunction<ffi.Pointer<OQS_SIG> Function()>();
+
+  OQS_STATUS OQS_SIG_faest_192f_sign(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_faest_192f_sign(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_faest_192f_signPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_faest_192f_sign');
+  late final _OQS_SIG_faest_192f_sign =
+      _OQS_SIG_faest_192f_signPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_faest_192f_sign_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_faest_192f_sign_with_ctx_str(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        ctx,
+        ctxlen,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_faest_192f_sign_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_faest_192f_sign_with_ctx_str');
+  late final _OQS_SIG_faest_192f_sign_with_ctx_str =
+      _OQS_SIG_faest_192f_sign_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_faest_192f_verify(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_faest_192f_verify(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_faest_192f_verifyPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_faest_192f_verify');
+  late final _OQS_SIG_faest_192f_verify =
+      _OQS_SIG_faest_192f_verifyPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_faest_192f_verify_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_faest_192f_verify_with_ctx_str(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        ctx,
+        ctxlen,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_faest_192f_verify_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_faest_192f_verify_with_ctx_str');
+  late final _OQS_SIG_faest_192f_verify_with_ctx_str =
+      _OQS_SIG_faest_192f_verify_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_faest_192s_keypair(
+    ffi.Pointer<ffi.Uint8> public_key,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_faest_192s_keypair(public_key, secret_key),
+    );
+  }
+
+  late final _OQS_SIG_faest_192s_keypairPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+        >
+      >('OQS_SIG_faest_192s_keypair');
+  late final _OQS_SIG_faest_192s_keypair =
+      _OQS_SIG_faest_192s_keypairPtr.asFunction<
+        int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+      >();
+
+  ffi.Pointer<OQS_SIG> OQS_SIG_faest_192s_new() {
+    return _OQS_SIG_faest_192s_new();
+  }
+
+  late final _OQS_SIG_faest_192s_newPtr =
+      _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
+        'OQS_SIG_faest_192s_new',
+      );
+  late final _OQS_SIG_faest_192s_new =
+      _OQS_SIG_faest_192s_newPtr.asFunction<ffi.Pointer<OQS_SIG> Function()>();
+
+  OQS_STATUS OQS_SIG_faest_192s_sign(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_faest_192s_sign(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_faest_192s_signPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_faest_192s_sign');
+  late final _OQS_SIG_faest_192s_sign =
+      _OQS_SIG_faest_192s_signPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_faest_192s_sign_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_faest_192s_sign_with_ctx_str(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        ctx,
+        ctxlen,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_faest_192s_sign_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_faest_192s_sign_with_ctx_str');
+  late final _OQS_SIG_faest_192s_sign_with_ctx_str =
+      _OQS_SIG_faest_192s_sign_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_faest_192s_verify(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_faest_192s_verify(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_faest_192s_verifyPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_faest_192s_verify');
+  late final _OQS_SIG_faest_192s_verify =
+      _OQS_SIG_faest_192s_verifyPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_faest_192s_verify_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_faest_192s_verify_with_ctx_str(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        ctx,
+        ctxlen,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_faest_192s_verify_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_faest_192s_verify_with_ctx_str');
+  late final _OQS_SIG_faest_192s_verify_with_ctx_str =
+      _OQS_SIG_faest_192s_verify_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_faest_256f_keypair(
+    ffi.Pointer<ffi.Uint8> public_key,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_faest_256f_keypair(public_key, secret_key),
+    );
+  }
+
+  late final _OQS_SIG_faest_256f_keypairPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+        >
+      >('OQS_SIG_faest_256f_keypair');
+  late final _OQS_SIG_faest_256f_keypair =
+      _OQS_SIG_faest_256f_keypairPtr.asFunction<
+        int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+      >();
+
+  ffi.Pointer<OQS_SIG> OQS_SIG_faest_256f_new() {
+    return _OQS_SIG_faest_256f_new();
+  }
+
+  late final _OQS_SIG_faest_256f_newPtr =
+      _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
+        'OQS_SIG_faest_256f_new',
+      );
+  late final _OQS_SIG_faest_256f_new =
+      _OQS_SIG_faest_256f_newPtr.asFunction<ffi.Pointer<OQS_SIG> Function()>();
+
+  OQS_STATUS OQS_SIG_faest_256f_sign(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_faest_256f_sign(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_faest_256f_signPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_faest_256f_sign');
+  late final _OQS_SIG_faest_256f_sign =
+      _OQS_SIG_faest_256f_signPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_faest_256f_sign_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_faest_256f_sign_with_ctx_str(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        ctx,
+        ctxlen,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_faest_256f_sign_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_faest_256f_sign_with_ctx_str');
+  late final _OQS_SIG_faest_256f_sign_with_ctx_str =
+      _OQS_SIG_faest_256f_sign_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_faest_256f_verify(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_faest_256f_verify(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_faest_256f_verifyPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_faest_256f_verify');
+  late final _OQS_SIG_faest_256f_verify =
+      _OQS_SIG_faest_256f_verifyPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_faest_256f_verify_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_faest_256f_verify_with_ctx_str(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        ctx,
+        ctxlen,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_faest_256f_verify_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_faest_256f_verify_with_ctx_str');
+  late final _OQS_SIG_faest_256f_verify_with_ctx_str =
+      _OQS_SIG_faest_256f_verify_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_faest_256s_keypair(
+    ffi.Pointer<ffi.Uint8> public_key,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_faest_256s_keypair(public_key, secret_key),
+    );
+  }
+
+  late final _OQS_SIG_faest_256s_keypairPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+        >
+      >('OQS_SIG_faest_256s_keypair');
+  late final _OQS_SIG_faest_256s_keypair =
+      _OQS_SIG_faest_256s_keypairPtr.asFunction<
+        int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+      >();
+
+  ffi.Pointer<OQS_SIG> OQS_SIG_faest_256s_new() {
+    return _OQS_SIG_faest_256s_new();
+  }
+
+  late final _OQS_SIG_faest_256s_newPtr =
+      _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
+        'OQS_SIG_faest_256s_new',
+      );
+  late final _OQS_SIG_faest_256s_new =
+      _OQS_SIG_faest_256s_newPtr.asFunction<ffi.Pointer<OQS_SIG> Function()>();
+
+  OQS_STATUS OQS_SIG_faest_256s_sign(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_faest_256s_sign(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_faest_256s_signPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_faest_256s_sign');
+  late final _OQS_SIG_faest_256s_sign =
+      _OQS_SIG_faest_256s_signPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_faest_256s_sign_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_faest_256s_sign_with_ctx_str(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        ctx,
+        ctxlen,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_faest_256s_sign_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_faest_256s_sign_with_ctx_str');
+  late final _OQS_SIG_faest_256s_sign_with_ctx_str =
+      _OQS_SIG_faest_256s_sign_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_faest_256s_verify(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_faest_256s_verify(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_faest_256s_verifyPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_faest_256s_verify');
+  late final _OQS_SIG_faest_256s_verify =
+      _OQS_SIG_faest_256s_verifyPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_faest_256s_verify_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_faest_256s_verify_with_ctx_str(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        ctx,
+        ctxlen,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_faest_256s_verify_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_faest_256s_verify_with_ctx_str');
+  late final _OQS_SIG_faest_256s_verify_with_ctx_str =
+      _OQS_SIG_faest_256s_verify_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_faest_em_128f_keypair(
+    ffi.Pointer<ffi.Uint8> public_key,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_faest_em_128f_keypair(public_key, secret_key),
+    );
+  }
+
+  late final _OQS_SIG_faest_em_128f_keypairPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+        >
+      >('OQS_SIG_faest_em_128f_keypair');
+  late final _OQS_SIG_faest_em_128f_keypair =
+      _OQS_SIG_faest_em_128f_keypairPtr.asFunction<
+        int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+      >();
+
+  ffi.Pointer<OQS_SIG> OQS_SIG_faest_em_128f_new() {
+    return _OQS_SIG_faest_em_128f_new();
+  }
+
+  late final _OQS_SIG_faest_em_128f_newPtr =
+      _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
+        'OQS_SIG_faest_em_128f_new',
+      );
+  late final _OQS_SIG_faest_em_128f_new =
+      _OQS_SIG_faest_em_128f_newPtr.asFunction<
+        ffi.Pointer<OQS_SIG> Function()
+      >();
+
+  OQS_STATUS OQS_SIG_faest_em_128f_sign(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_faest_em_128f_sign(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_faest_em_128f_signPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_faest_em_128f_sign');
+  late final _OQS_SIG_faest_em_128f_sign =
+      _OQS_SIG_faest_em_128f_signPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_faest_em_128f_sign_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_faest_em_128f_sign_with_ctx_str(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        ctx,
+        ctxlen,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_faest_em_128f_sign_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_faest_em_128f_sign_with_ctx_str');
+  late final _OQS_SIG_faest_em_128f_sign_with_ctx_str =
+      _OQS_SIG_faest_em_128f_sign_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_faest_em_128f_verify(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_faest_em_128f_verify(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_faest_em_128f_verifyPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_faest_em_128f_verify');
+  late final _OQS_SIG_faest_em_128f_verify =
+      _OQS_SIG_faest_em_128f_verifyPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_faest_em_128f_verify_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_faest_em_128f_verify_with_ctx_str(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        ctx,
+        ctxlen,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_faest_em_128f_verify_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_faest_em_128f_verify_with_ctx_str');
+  late final _OQS_SIG_faest_em_128f_verify_with_ctx_str =
+      _OQS_SIG_faest_em_128f_verify_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_faest_em_128s_keypair(
+    ffi.Pointer<ffi.Uint8> public_key,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_faest_em_128s_keypair(public_key, secret_key),
+    );
+  }
+
+  late final _OQS_SIG_faest_em_128s_keypairPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+        >
+      >('OQS_SIG_faest_em_128s_keypair');
+  late final _OQS_SIG_faest_em_128s_keypair =
+      _OQS_SIG_faest_em_128s_keypairPtr.asFunction<
+        int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+      >();
+
+  ffi.Pointer<OQS_SIG> OQS_SIG_faest_em_128s_new() {
+    return _OQS_SIG_faest_em_128s_new();
+  }
+
+  late final _OQS_SIG_faest_em_128s_newPtr =
+      _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
+        'OQS_SIG_faest_em_128s_new',
+      );
+  late final _OQS_SIG_faest_em_128s_new =
+      _OQS_SIG_faest_em_128s_newPtr.asFunction<
+        ffi.Pointer<OQS_SIG> Function()
+      >();
+
+  OQS_STATUS OQS_SIG_faest_em_128s_sign(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_faest_em_128s_sign(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_faest_em_128s_signPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_faest_em_128s_sign');
+  late final _OQS_SIG_faest_em_128s_sign =
+      _OQS_SIG_faest_em_128s_signPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_faest_em_128s_sign_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_faest_em_128s_sign_with_ctx_str(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        ctx,
+        ctxlen,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_faest_em_128s_sign_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_faest_em_128s_sign_with_ctx_str');
+  late final _OQS_SIG_faest_em_128s_sign_with_ctx_str =
+      _OQS_SIG_faest_em_128s_sign_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_faest_em_128s_verify(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_faest_em_128s_verify(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_faest_em_128s_verifyPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_faest_em_128s_verify');
+  late final _OQS_SIG_faest_em_128s_verify =
+      _OQS_SIG_faest_em_128s_verifyPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_faest_em_128s_verify_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_faest_em_128s_verify_with_ctx_str(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        ctx,
+        ctxlen,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_faest_em_128s_verify_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_faest_em_128s_verify_with_ctx_str');
+  late final _OQS_SIG_faest_em_128s_verify_with_ctx_str =
+      _OQS_SIG_faest_em_128s_verify_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_faest_em_192f_keypair(
+    ffi.Pointer<ffi.Uint8> public_key,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_faest_em_192f_keypair(public_key, secret_key),
+    );
+  }
+
+  late final _OQS_SIG_faest_em_192f_keypairPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+        >
+      >('OQS_SIG_faest_em_192f_keypair');
+  late final _OQS_SIG_faest_em_192f_keypair =
+      _OQS_SIG_faest_em_192f_keypairPtr.asFunction<
+        int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+      >();
+
+  ffi.Pointer<OQS_SIG> OQS_SIG_faest_em_192f_new() {
+    return _OQS_SIG_faest_em_192f_new();
+  }
+
+  late final _OQS_SIG_faest_em_192f_newPtr =
+      _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
+        'OQS_SIG_faest_em_192f_new',
+      );
+  late final _OQS_SIG_faest_em_192f_new =
+      _OQS_SIG_faest_em_192f_newPtr.asFunction<
+        ffi.Pointer<OQS_SIG> Function()
+      >();
+
+  OQS_STATUS OQS_SIG_faest_em_192f_sign(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_faest_em_192f_sign(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_faest_em_192f_signPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_faest_em_192f_sign');
+  late final _OQS_SIG_faest_em_192f_sign =
+      _OQS_SIG_faest_em_192f_signPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_faest_em_192f_sign_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_faest_em_192f_sign_with_ctx_str(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        ctx,
+        ctxlen,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_faest_em_192f_sign_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_faest_em_192f_sign_with_ctx_str');
+  late final _OQS_SIG_faest_em_192f_sign_with_ctx_str =
+      _OQS_SIG_faest_em_192f_sign_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_faest_em_192f_verify(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_faest_em_192f_verify(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_faest_em_192f_verifyPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_faest_em_192f_verify');
+  late final _OQS_SIG_faest_em_192f_verify =
+      _OQS_SIG_faest_em_192f_verifyPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_faest_em_192f_verify_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_faest_em_192f_verify_with_ctx_str(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        ctx,
+        ctxlen,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_faest_em_192f_verify_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_faest_em_192f_verify_with_ctx_str');
+  late final _OQS_SIG_faest_em_192f_verify_with_ctx_str =
+      _OQS_SIG_faest_em_192f_verify_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_faest_em_192s_keypair(
+    ffi.Pointer<ffi.Uint8> public_key,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_faest_em_192s_keypair(public_key, secret_key),
+    );
+  }
+
+  late final _OQS_SIG_faest_em_192s_keypairPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+        >
+      >('OQS_SIG_faest_em_192s_keypair');
+  late final _OQS_SIG_faest_em_192s_keypair =
+      _OQS_SIG_faest_em_192s_keypairPtr.asFunction<
+        int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+      >();
+
+  ffi.Pointer<OQS_SIG> OQS_SIG_faest_em_192s_new() {
+    return _OQS_SIG_faest_em_192s_new();
+  }
+
+  late final _OQS_SIG_faest_em_192s_newPtr =
+      _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
+        'OQS_SIG_faest_em_192s_new',
+      );
+  late final _OQS_SIG_faest_em_192s_new =
+      _OQS_SIG_faest_em_192s_newPtr.asFunction<
+        ffi.Pointer<OQS_SIG> Function()
+      >();
+
+  OQS_STATUS OQS_SIG_faest_em_192s_sign(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_faest_em_192s_sign(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_faest_em_192s_signPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_faest_em_192s_sign');
+  late final _OQS_SIG_faest_em_192s_sign =
+      _OQS_SIG_faest_em_192s_signPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_faest_em_192s_sign_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_faest_em_192s_sign_with_ctx_str(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        ctx,
+        ctxlen,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_faest_em_192s_sign_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_faest_em_192s_sign_with_ctx_str');
+  late final _OQS_SIG_faest_em_192s_sign_with_ctx_str =
+      _OQS_SIG_faest_em_192s_sign_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_faest_em_192s_verify(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_faest_em_192s_verify(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_faest_em_192s_verifyPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_faest_em_192s_verify');
+  late final _OQS_SIG_faest_em_192s_verify =
+      _OQS_SIG_faest_em_192s_verifyPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_faest_em_192s_verify_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_faest_em_192s_verify_with_ctx_str(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        ctx,
+        ctxlen,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_faest_em_192s_verify_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_faest_em_192s_verify_with_ctx_str');
+  late final _OQS_SIG_faest_em_192s_verify_with_ctx_str =
+      _OQS_SIG_faest_em_192s_verify_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_faest_em_256f_keypair(
+    ffi.Pointer<ffi.Uint8> public_key,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_faest_em_256f_keypair(public_key, secret_key),
+    );
+  }
+
+  late final _OQS_SIG_faest_em_256f_keypairPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+        >
+      >('OQS_SIG_faest_em_256f_keypair');
+  late final _OQS_SIG_faest_em_256f_keypair =
+      _OQS_SIG_faest_em_256f_keypairPtr.asFunction<
+        int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+      >();
+
+  ffi.Pointer<OQS_SIG> OQS_SIG_faest_em_256f_new() {
+    return _OQS_SIG_faest_em_256f_new();
+  }
+
+  late final _OQS_SIG_faest_em_256f_newPtr =
+      _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
+        'OQS_SIG_faest_em_256f_new',
+      );
+  late final _OQS_SIG_faest_em_256f_new =
+      _OQS_SIG_faest_em_256f_newPtr.asFunction<
+        ffi.Pointer<OQS_SIG> Function()
+      >();
+
+  OQS_STATUS OQS_SIG_faest_em_256f_sign(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_faest_em_256f_sign(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_faest_em_256f_signPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_faest_em_256f_sign');
+  late final _OQS_SIG_faest_em_256f_sign =
+      _OQS_SIG_faest_em_256f_signPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_faest_em_256f_sign_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_faest_em_256f_sign_with_ctx_str(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        ctx,
+        ctxlen,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_faest_em_256f_sign_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_faest_em_256f_sign_with_ctx_str');
+  late final _OQS_SIG_faest_em_256f_sign_with_ctx_str =
+      _OQS_SIG_faest_em_256f_sign_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_faest_em_256f_verify(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_faest_em_256f_verify(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_faest_em_256f_verifyPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_faest_em_256f_verify');
+  late final _OQS_SIG_faest_em_256f_verify =
+      _OQS_SIG_faest_em_256f_verifyPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_faest_em_256f_verify_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_faest_em_256f_verify_with_ctx_str(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        ctx,
+        ctxlen,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_faest_em_256f_verify_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_faest_em_256f_verify_with_ctx_str');
+  late final _OQS_SIG_faest_em_256f_verify_with_ctx_str =
+      _OQS_SIG_faest_em_256f_verify_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_faest_em_256s_keypair(
+    ffi.Pointer<ffi.Uint8> public_key,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_faest_em_256s_keypair(public_key, secret_key),
+    );
+  }
+
+  late final _OQS_SIG_faest_em_256s_keypairPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+        >
+      >('OQS_SIG_faest_em_256s_keypair');
+  late final _OQS_SIG_faest_em_256s_keypair =
+      _OQS_SIG_faest_em_256s_keypairPtr.asFunction<
+        int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+      >();
+
+  ffi.Pointer<OQS_SIG> OQS_SIG_faest_em_256s_new() {
+    return _OQS_SIG_faest_em_256s_new();
+  }
+
+  late final _OQS_SIG_faest_em_256s_newPtr =
+      _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
+        'OQS_SIG_faest_em_256s_new',
+      );
+  late final _OQS_SIG_faest_em_256s_new =
+      _OQS_SIG_faest_em_256s_newPtr.asFunction<
+        ffi.Pointer<OQS_SIG> Function()
+      >();
+
+  OQS_STATUS OQS_SIG_faest_em_256s_sign(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_faest_em_256s_sign(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_faest_em_256s_signPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_faest_em_256s_sign');
+  late final _OQS_SIG_faest_em_256s_sign =
+      _OQS_SIG_faest_em_256s_signPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_faest_em_256s_sign_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_faest_em_256s_sign_with_ctx_str(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        ctx,
+        ctxlen,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_faest_em_256s_sign_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_faest_em_256s_sign_with_ctx_str');
+  late final _OQS_SIG_faest_em_256s_sign_with_ctx_str =
+      _OQS_SIG_faest_em_256s_sign_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_faest_em_256s_verify(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_faest_em_256s_verify(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_faest_em_256s_verifyPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_faest_em_256s_verify');
+  late final _OQS_SIG_faest_em_256s_verify =
+      _OQS_SIG_faest_em_256s_verifyPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_faest_em_256s_verify_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_faest_em_256s_verify_with_ctx_str(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        ctx,
+        ctxlen,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_faest_em_256s_verify_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_faest_em_256s_verify_with_ctx_str');
+  late final _OQS_SIG_faest_em_256s_verify_with_ctx_str =
+      _OQS_SIG_faest_em_256s_verify_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
   OQS_STATUS OQS_SIG_falcon_1024_keypair(
     ffi.Pointer<ffi.Uint8> public_key,
     ffi.Pointer<ffi.Uint8> secret_key,
@@ -13457,6 +14340,219 @@ class LibOQSBindings {
         )
       >();
 
+  OQS_STATUS OQS_SIG_ml_dsa_44_extmu_keypair(
+    ffi.Pointer<ffi.Uint8> public_key,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_ml_dsa_44_extmu_keypair(public_key, secret_key),
+    );
+  }
+
+  late final _OQS_SIG_ml_dsa_44_extmu_keypairPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+        >
+      >('OQS_SIG_ml_dsa_44_extmu_keypair');
+  late final _OQS_SIG_ml_dsa_44_extmu_keypair =
+      _OQS_SIG_ml_dsa_44_extmu_keypairPtr.asFunction<
+        int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+      >();
+
+  ffi.Pointer<OQS_SIG> OQS_SIG_ml_dsa_44_extmu_new() {
+    return _OQS_SIG_ml_dsa_44_extmu_new();
+  }
+
+  late final _OQS_SIG_ml_dsa_44_extmu_newPtr =
+      _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
+        'OQS_SIG_ml_dsa_44_extmu_new',
+      );
+  late final _OQS_SIG_ml_dsa_44_extmu_new =
+      _OQS_SIG_ml_dsa_44_extmu_newPtr.asFunction<
+        ffi.Pointer<OQS_SIG> Function()
+      >();
+
+  OQS_STATUS OQS_SIG_ml_dsa_44_extmu_sign(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_ml_dsa_44_extmu_sign(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_ml_dsa_44_extmu_signPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_ml_dsa_44_extmu_sign');
+  late final _OQS_SIG_ml_dsa_44_extmu_sign =
+      _OQS_SIG_ml_dsa_44_extmu_signPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_ml_dsa_44_extmu_sign_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_ml_dsa_44_extmu_sign_with_ctx_str(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        ctx,
+        ctxlen,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_ml_dsa_44_extmu_sign_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_ml_dsa_44_extmu_sign_with_ctx_str');
+  late final _OQS_SIG_ml_dsa_44_extmu_sign_with_ctx_str =
+      _OQS_SIG_ml_dsa_44_extmu_sign_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_ml_dsa_44_extmu_verify(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_ml_dsa_44_extmu_verify(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_ml_dsa_44_extmu_verifyPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_ml_dsa_44_extmu_verify');
+  late final _OQS_SIG_ml_dsa_44_extmu_verify =
+      _OQS_SIG_ml_dsa_44_extmu_verifyPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_ml_dsa_44_extmu_verify_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_ml_dsa_44_extmu_verify_with_ctx_str(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        ctx,
+        ctxlen,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_ml_dsa_44_extmu_verify_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_ml_dsa_44_extmu_verify_with_ctx_str');
+  late final _OQS_SIG_ml_dsa_44_extmu_verify_with_ctx_str =
+      _OQS_SIG_ml_dsa_44_extmu_verify_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
   OQS_STATUS OQS_SIG_ml_dsa_44_keypair(
     ffi.Pointer<ffi.Uint8> public_key,
     ffi.Pointer<ffi.Uint8> secret_key,
@@ -13657,6 +14753,219 @@ class LibOQSBindings {
       >('OQS_SIG_ml_dsa_44_verify_with_ctx_str');
   late final _OQS_SIG_ml_dsa_44_verify_with_ctx_str =
       _OQS_SIG_ml_dsa_44_verify_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_ml_dsa_65_extmu_keypair(
+    ffi.Pointer<ffi.Uint8> public_key,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_ml_dsa_65_extmu_keypair(public_key, secret_key),
+    );
+  }
+
+  late final _OQS_SIG_ml_dsa_65_extmu_keypairPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+        >
+      >('OQS_SIG_ml_dsa_65_extmu_keypair');
+  late final _OQS_SIG_ml_dsa_65_extmu_keypair =
+      _OQS_SIG_ml_dsa_65_extmu_keypairPtr.asFunction<
+        int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+      >();
+
+  ffi.Pointer<OQS_SIG> OQS_SIG_ml_dsa_65_extmu_new() {
+    return _OQS_SIG_ml_dsa_65_extmu_new();
+  }
+
+  late final _OQS_SIG_ml_dsa_65_extmu_newPtr =
+      _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
+        'OQS_SIG_ml_dsa_65_extmu_new',
+      );
+  late final _OQS_SIG_ml_dsa_65_extmu_new =
+      _OQS_SIG_ml_dsa_65_extmu_newPtr.asFunction<
+        ffi.Pointer<OQS_SIG> Function()
+      >();
+
+  OQS_STATUS OQS_SIG_ml_dsa_65_extmu_sign(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_ml_dsa_65_extmu_sign(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_ml_dsa_65_extmu_signPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_ml_dsa_65_extmu_sign');
+  late final _OQS_SIG_ml_dsa_65_extmu_sign =
+      _OQS_SIG_ml_dsa_65_extmu_signPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_ml_dsa_65_extmu_sign_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_ml_dsa_65_extmu_sign_with_ctx_str(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        ctx,
+        ctxlen,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_ml_dsa_65_extmu_sign_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_ml_dsa_65_extmu_sign_with_ctx_str');
+  late final _OQS_SIG_ml_dsa_65_extmu_sign_with_ctx_str =
+      _OQS_SIG_ml_dsa_65_extmu_sign_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_ml_dsa_65_extmu_verify(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_ml_dsa_65_extmu_verify(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_ml_dsa_65_extmu_verifyPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_ml_dsa_65_extmu_verify');
+  late final _OQS_SIG_ml_dsa_65_extmu_verify =
+      _OQS_SIG_ml_dsa_65_extmu_verifyPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_ml_dsa_65_extmu_verify_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_ml_dsa_65_extmu_verify_with_ctx_str(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        ctx,
+        ctxlen,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_ml_dsa_65_extmu_verify_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_ml_dsa_65_extmu_verify_with_ctx_str');
+  late final _OQS_SIG_ml_dsa_65_extmu_verify_with_ctx_str =
+      _OQS_SIG_ml_dsa_65_extmu_verify_with_ctx_strPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           int,
@@ -13879,6 +15188,219 @@ class LibOQSBindings {
         )
       >();
 
+  OQS_STATUS OQS_SIG_ml_dsa_87_extmu_keypair(
+    ffi.Pointer<ffi.Uint8> public_key,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_ml_dsa_87_extmu_keypair(public_key, secret_key),
+    );
+  }
+
+  late final _OQS_SIG_ml_dsa_87_extmu_keypairPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+        >
+      >('OQS_SIG_ml_dsa_87_extmu_keypair');
+  late final _OQS_SIG_ml_dsa_87_extmu_keypair =
+      _OQS_SIG_ml_dsa_87_extmu_keypairPtr.asFunction<
+        int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+      >();
+
+  ffi.Pointer<OQS_SIG> OQS_SIG_ml_dsa_87_extmu_new() {
+    return _OQS_SIG_ml_dsa_87_extmu_new();
+  }
+
+  late final _OQS_SIG_ml_dsa_87_extmu_newPtr =
+      _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
+        'OQS_SIG_ml_dsa_87_extmu_new',
+      );
+  late final _OQS_SIG_ml_dsa_87_extmu_new =
+      _OQS_SIG_ml_dsa_87_extmu_newPtr.asFunction<
+        ffi.Pointer<OQS_SIG> Function()
+      >();
+
+  OQS_STATUS OQS_SIG_ml_dsa_87_extmu_sign(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_ml_dsa_87_extmu_sign(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_ml_dsa_87_extmu_signPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_ml_dsa_87_extmu_sign');
+  late final _OQS_SIG_ml_dsa_87_extmu_sign =
+      _OQS_SIG_ml_dsa_87_extmu_signPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_ml_dsa_87_extmu_sign_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_ml_dsa_87_extmu_sign_with_ctx_str(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        ctx,
+        ctxlen,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_ml_dsa_87_extmu_sign_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_ml_dsa_87_extmu_sign_with_ctx_str');
+  late final _OQS_SIG_ml_dsa_87_extmu_sign_with_ctx_str =
+      _OQS_SIG_ml_dsa_87_extmu_sign_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_ml_dsa_87_extmu_verify(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_ml_dsa_87_extmu_verify(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_ml_dsa_87_extmu_verifyPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_ml_dsa_87_extmu_verify');
+  late final _OQS_SIG_ml_dsa_87_extmu_verify =
+      _OQS_SIG_ml_dsa_87_extmu_verifyPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_ml_dsa_87_extmu_verify_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_ml_dsa_87_extmu_verify_with_ctx_str(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        ctx,
+        ctxlen,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_ml_dsa_87_extmu_verify_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_ml_dsa_87_extmu_verify_with_ctx_str');
+  late final _OQS_SIG_ml_dsa_87_extmu_verify_with_ctx_str =
+      _OQS_SIG_ml_dsa_87_extmu_verify_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
   OQS_STATUS OQS_SIG_ml_dsa_87_keypair(
     ffi.Pointer<ffi.Uint8> public_key,
     ffi.Pointer<ffi.Uint8> secret_key,
@@ -14090,40 +15612,40 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_mqom_mqom2_cat1_gf16_fast_r3_keypair(
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat1_gf16_fast_ct_keypair(
     ffi.Pointer<ffi.Uint8> public_key,
     ffi.Pointer<ffi.Uint8> secret_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_mqom_mqom2_cat1_gf16_fast_r3_keypair(public_key, secret_key),
+      _OQS_SIG_mqom_mqom3_cat1_gf16_fast_ct_keypair(public_key, secret_key),
     );
   }
 
-  late final _OQS_SIG_mqom_mqom2_cat1_gf16_fast_r3_keypairPtr =
+  late final _OQS_SIG_mqom_mqom3_cat1_gf16_fast_ct_keypairPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
         >
-      >('OQS_SIG_mqom_mqom2_cat1_gf16_fast_r3_keypair');
-  late final _OQS_SIG_mqom_mqom2_cat1_gf16_fast_r3_keypair =
-      _OQS_SIG_mqom_mqom2_cat1_gf16_fast_r3_keypairPtr.asFunction<
+      >('OQS_SIG_mqom_mqom3_cat1_gf16_fast_ct_keypair');
+  late final _OQS_SIG_mqom_mqom3_cat1_gf16_fast_ct_keypair =
+      _OQS_SIG_mqom_mqom3_cat1_gf16_fast_ct_keypairPtr.asFunction<
         int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
       >();
 
-  ffi.Pointer<OQS_SIG> OQS_SIG_mqom_mqom2_cat1_gf16_fast_r3_new() {
-    return _OQS_SIG_mqom_mqom2_cat1_gf16_fast_r3_new();
+  ffi.Pointer<OQS_SIG> OQS_SIG_mqom_mqom3_cat1_gf16_fast_ct_new() {
+    return _OQS_SIG_mqom_mqom3_cat1_gf16_fast_ct_new();
   }
 
-  late final _OQS_SIG_mqom_mqom2_cat1_gf16_fast_r3_newPtr =
+  late final _OQS_SIG_mqom_mqom3_cat1_gf16_fast_ct_newPtr =
       _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
-        'OQS_SIG_mqom_mqom2_cat1_gf16_fast_r3_new',
+        'OQS_SIG_mqom_mqom3_cat1_gf16_fast_ct_new',
       );
-  late final _OQS_SIG_mqom_mqom2_cat1_gf16_fast_r3_new =
-      _OQS_SIG_mqom_mqom2_cat1_gf16_fast_r3_newPtr.asFunction<
+  late final _OQS_SIG_mqom_mqom3_cat1_gf16_fast_ct_new =
+      _OQS_SIG_mqom_mqom3_cat1_gf16_fast_ct_newPtr.asFunction<
         ffi.Pointer<OQS_SIG> Function()
       >();
 
-  OQS_STATUS OQS_SIG_mqom_mqom2_cat1_gf16_fast_r3_sign(
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat1_gf16_fast_ct_sign(
     ffi.Pointer<ffi.Uint8> signature,
     ffi.Pointer<ffi.Size> signature_len,
     ffi.Pointer<ffi.Uint8> message,
@@ -14131,7 +15653,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> secret_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_mqom_mqom2_cat1_gf16_fast_r3_sign(
+      _OQS_SIG_mqom_mqom3_cat1_gf16_fast_ct_sign(
         signature,
         signature_len,
         message,
@@ -14141,7 +15663,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_mqom_mqom2_cat1_gf16_fast_r3_signPtr =
+  late final _OQS_SIG_mqom_mqom3_cat1_gf16_fast_ct_signPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -14152,9 +15674,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_mqom_mqom2_cat1_gf16_fast_r3_sign');
-  late final _OQS_SIG_mqom_mqom2_cat1_gf16_fast_r3_sign =
-      _OQS_SIG_mqom_mqom2_cat1_gf16_fast_r3_signPtr.asFunction<
+      >('OQS_SIG_mqom_mqom3_cat1_gf16_fast_ct_sign');
+  late final _OQS_SIG_mqom_mqom3_cat1_gf16_fast_ct_sign =
+      _OQS_SIG_mqom_mqom3_cat1_gf16_fast_ct_signPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           ffi.Pointer<ffi.Size>,
@@ -14164,7 +15686,7 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_mqom_mqom2_cat1_gf16_fast_r3_sign_with_ctx_str(
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat1_gf16_fast_ct_sign_with_ctx_str(
     ffi.Pointer<ffi.Uint8> signature,
     ffi.Pointer<ffi.Size> signature_len,
     ffi.Pointer<ffi.Uint8> message,
@@ -14174,7 +15696,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> secret_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_mqom_mqom2_cat1_gf16_fast_r3_sign_with_ctx_str(
+      _OQS_SIG_mqom_mqom3_cat1_gf16_fast_ct_sign_with_ctx_str(
         signature,
         signature_len,
         message,
@@ -14186,7 +15708,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_mqom_mqom2_cat1_gf16_fast_r3_sign_with_ctx_strPtr =
+  late final _OQS_SIG_mqom_mqom3_cat1_gf16_fast_ct_sign_with_ctx_strPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -14199,9 +15721,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_mqom_mqom2_cat1_gf16_fast_r3_sign_with_ctx_str');
-  late final _OQS_SIG_mqom_mqom2_cat1_gf16_fast_r3_sign_with_ctx_str =
-      _OQS_SIG_mqom_mqom2_cat1_gf16_fast_r3_sign_with_ctx_strPtr.asFunction<
+      >('OQS_SIG_mqom_mqom3_cat1_gf16_fast_ct_sign_with_ctx_str');
+  late final _OQS_SIG_mqom_mqom3_cat1_gf16_fast_ct_sign_with_ctx_str =
+      _OQS_SIG_mqom_mqom3_cat1_gf16_fast_ct_sign_with_ctx_strPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           ffi.Pointer<ffi.Size>,
@@ -14213,7 +15735,7 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_mqom_mqom2_cat1_gf16_fast_r3_verify(
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat1_gf16_fast_ct_verify(
     ffi.Pointer<ffi.Uint8> message,
     int message_len,
     ffi.Pointer<ffi.Uint8> signature,
@@ -14221,7 +15743,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> public_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_mqom_mqom2_cat1_gf16_fast_r3_verify(
+      _OQS_SIG_mqom_mqom3_cat1_gf16_fast_ct_verify(
         message,
         message_len,
         signature,
@@ -14231,7 +15753,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_mqom_mqom2_cat1_gf16_fast_r3_verifyPtr =
+  late final _OQS_SIG_mqom_mqom3_cat1_gf16_fast_ct_verifyPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -14242,9 +15764,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_mqom_mqom2_cat1_gf16_fast_r3_verify');
-  late final _OQS_SIG_mqom_mqom2_cat1_gf16_fast_r3_verify =
-      _OQS_SIG_mqom_mqom2_cat1_gf16_fast_r3_verifyPtr.asFunction<
+      >('OQS_SIG_mqom_mqom3_cat1_gf16_fast_ct_verify');
+  late final _OQS_SIG_mqom_mqom3_cat1_gf16_fast_ct_verify =
+      _OQS_SIG_mqom_mqom3_cat1_gf16_fast_ct_verifyPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           int,
@@ -14254,7 +15776,7 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_mqom_mqom2_cat1_gf16_fast_r3_verify_with_ctx_str(
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat1_gf16_fast_ct_verify_with_ctx_str(
     ffi.Pointer<ffi.Uint8> message,
     int message_len,
     ffi.Pointer<ffi.Uint8> signature,
@@ -14264,7 +15786,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> public_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_mqom_mqom2_cat1_gf16_fast_r3_verify_with_ctx_str(
+      _OQS_SIG_mqom_mqom3_cat1_gf16_fast_ct_verify_with_ctx_str(
         message,
         message_len,
         signature,
@@ -14276,7 +15798,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_mqom_mqom2_cat1_gf16_fast_r3_verify_with_ctx_strPtr =
+  late final _OQS_SIG_mqom_mqom3_cat1_gf16_fast_ct_verify_with_ctx_strPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -14289,9 +15811,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_mqom_mqom2_cat1_gf16_fast_r3_verify_with_ctx_str');
-  late final _OQS_SIG_mqom_mqom2_cat1_gf16_fast_r3_verify_with_ctx_str =
-      _OQS_SIG_mqom_mqom2_cat1_gf16_fast_r3_verify_with_ctx_strPtr.asFunction<
+      >('OQS_SIG_mqom_mqom3_cat1_gf16_fast_ct_verify_with_ctx_str');
+  late final _OQS_SIG_mqom_mqom3_cat1_gf16_fast_ct_verify_with_ctx_str =
+      _OQS_SIG_mqom_mqom3_cat1_gf16_fast_ct_verify_with_ctx_strPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           int,
@@ -14303,40 +15825,40 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_mqom_mqom2_cat1_gf16_fast_r5_keypair(
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat1_gf16_fast_ot_keypair(
     ffi.Pointer<ffi.Uint8> public_key,
     ffi.Pointer<ffi.Uint8> secret_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_mqom_mqom2_cat1_gf16_fast_r5_keypair(public_key, secret_key),
+      _OQS_SIG_mqom_mqom3_cat1_gf16_fast_ot_keypair(public_key, secret_key),
     );
   }
 
-  late final _OQS_SIG_mqom_mqom2_cat1_gf16_fast_r5_keypairPtr =
+  late final _OQS_SIG_mqom_mqom3_cat1_gf16_fast_ot_keypairPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
         >
-      >('OQS_SIG_mqom_mqom2_cat1_gf16_fast_r5_keypair');
-  late final _OQS_SIG_mqom_mqom2_cat1_gf16_fast_r5_keypair =
-      _OQS_SIG_mqom_mqom2_cat1_gf16_fast_r5_keypairPtr.asFunction<
+      >('OQS_SIG_mqom_mqom3_cat1_gf16_fast_ot_keypair');
+  late final _OQS_SIG_mqom_mqom3_cat1_gf16_fast_ot_keypair =
+      _OQS_SIG_mqom_mqom3_cat1_gf16_fast_ot_keypairPtr.asFunction<
         int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
       >();
 
-  ffi.Pointer<OQS_SIG> OQS_SIG_mqom_mqom2_cat1_gf16_fast_r5_new() {
-    return _OQS_SIG_mqom_mqom2_cat1_gf16_fast_r5_new();
+  ffi.Pointer<OQS_SIG> OQS_SIG_mqom_mqom3_cat1_gf16_fast_ot_new() {
+    return _OQS_SIG_mqom_mqom3_cat1_gf16_fast_ot_new();
   }
 
-  late final _OQS_SIG_mqom_mqom2_cat1_gf16_fast_r5_newPtr =
+  late final _OQS_SIG_mqom_mqom3_cat1_gf16_fast_ot_newPtr =
       _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
-        'OQS_SIG_mqom_mqom2_cat1_gf16_fast_r5_new',
+        'OQS_SIG_mqom_mqom3_cat1_gf16_fast_ot_new',
       );
-  late final _OQS_SIG_mqom_mqom2_cat1_gf16_fast_r5_new =
-      _OQS_SIG_mqom_mqom2_cat1_gf16_fast_r5_newPtr.asFunction<
+  late final _OQS_SIG_mqom_mqom3_cat1_gf16_fast_ot_new =
+      _OQS_SIG_mqom_mqom3_cat1_gf16_fast_ot_newPtr.asFunction<
         ffi.Pointer<OQS_SIG> Function()
       >();
 
-  OQS_STATUS OQS_SIG_mqom_mqom2_cat1_gf16_fast_r5_sign(
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat1_gf16_fast_ot_sign(
     ffi.Pointer<ffi.Uint8> signature,
     ffi.Pointer<ffi.Size> signature_len,
     ffi.Pointer<ffi.Uint8> message,
@@ -14344,7 +15866,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> secret_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_mqom_mqom2_cat1_gf16_fast_r5_sign(
+      _OQS_SIG_mqom_mqom3_cat1_gf16_fast_ot_sign(
         signature,
         signature_len,
         message,
@@ -14354,7 +15876,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_mqom_mqom2_cat1_gf16_fast_r5_signPtr =
+  late final _OQS_SIG_mqom_mqom3_cat1_gf16_fast_ot_signPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -14365,9 +15887,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_mqom_mqom2_cat1_gf16_fast_r5_sign');
-  late final _OQS_SIG_mqom_mqom2_cat1_gf16_fast_r5_sign =
-      _OQS_SIG_mqom_mqom2_cat1_gf16_fast_r5_signPtr.asFunction<
+      >('OQS_SIG_mqom_mqom3_cat1_gf16_fast_ot_sign');
+  late final _OQS_SIG_mqom_mqom3_cat1_gf16_fast_ot_sign =
+      _OQS_SIG_mqom_mqom3_cat1_gf16_fast_ot_signPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           ffi.Pointer<ffi.Size>,
@@ -14377,7 +15899,7 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_mqom_mqom2_cat1_gf16_fast_r5_sign_with_ctx_str(
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat1_gf16_fast_ot_sign_with_ctx_str(
     ffi.Pointer<ffi.Uint8> signature,
     ffi.Pointer<ffi.Size> signature_len,
     ffi.Pointer<ffi.Uint8> message,
@@ -14387,7 +15909,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> secret_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_mqom_mqom2_cat1_gf16_fast_r5_sign_with_ctx_str(
+      _OQS_SIG_mqom_mqom3_cat1_gf16_fast_ot_sign_with_ctx_str(
         signature,
         signature_len,
         message,
@@ -14399,7 +15921,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_mqom_mqom2_cat1_gf16_fast_r5_sign_with_ctx_strPtr =
+  late final _OQS_SIG_mqom_mqom3_cat1_gf16_fast_ot_sign_with_ctx_strPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -14412,9 +15934,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_mqom_mqom2_cat1_gf16_fast_r5_sign_with_ctx_str');
-  late final _OQS_SIG_mqom_mqom2_cat1_gf16_fast_r5_sign_with_ctx_str =
-      _OQS_SIG_mqom_mqom2_cat1_gf16_fast_r5_sign_with_ctx_strPtr.asFunction<
+      >('OQS_SIG_mqom_mqom3_cat1_gf16_fast_ot_sign_with_ctx_str');
+  late final _OQS_SIG_mqom_mqom3_cat1_gf16_fast_ot_sign_with_ctx_str =
+      _OQS_SIG_mqom_mqom3_cat1_gf16_fast_ot_sign_with_ctx_strPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           ffi.Pointer<ffi.Size>,
@@ -14426,7 +15948,7 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_mqom_mqom2_cat1_gf16_fast_r5_verify(
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat1_gf16_fast_ot_verify(
     ffi.Pointer<ffi.Uint8> message,
     int message_len,
     ffi.Pointer<ffi.Uint8> signature,
@@ -14434,7 +15956,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> public_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_mqom_mqom2_cat1_gf16_fast_r5_verify(
+      _OQS_SIG_mqom_mqom3_cat1_gf16_fast_ot_verify(
         message,
         message_len,
         signature,
@@ -14444,7 +15966,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_mqom_mqom2_cat1_gf16_fast_r5_verifyPtr =
+  late final _OQS_SIG_mqom_mqom3_cat1_gf16_fast_ot_verifyPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -14455,9 +15977,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_mqom_mqom2_cat1_gf16_fast_r5_verify');
-  late final _OQS_SIG_mqom_mqom2_cat1_gf16_fast_r5_verify =
-      _OQS_SIG_mqom_mqom2_cat1_gf16_fast_r5_verifyPtr.asFunction<
+      >('OQS_SIG_mqom_mqom3_cat1_gf16_fast_ot_verify');
+  late final _OQS_SIG_mqom_mqom3_cat1_gf16_fast_ot_verify =
+      _OQS_SIG_mqom_mqom3_cat1_gf16_fast_ot_verifyPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           int,
@@ -14467,7 +15989,7 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_mqom_mqom2_cat1_gf16_fast_r5_verify_with_ctx_str(
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat1_gf16_fast_ot_verify_with_ctx_str(
     ffi.Pointer<ffi.Uint8> message,
     int message_len,
     ffi.Pointer<ffi.Uint8> signature,
@@ -14477,7 +15999,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> public_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_mqom_mqom2_cat1_gf16_fast_r5_verify_with_ctx_str(
+      _OQS_SIG_mqom_mqom3_cat1_gf16_fast_ot_verify_with_ctx_str(
         message,
         message_len,
         signature,
@@ -14489,7 +16011,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_mqom_mqom2_cat1_gf16_fast_r5_verify_with_ctx_strPtr =
+  late final _OQS_SIG_mqom_mqom3_cat1_gf16_fast_ot_verify_with_ctx_strPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -14502,9 +16024,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_mqom_mqom2_cat1_gf16_fast_r5_verify_with_ctx_str');
-  late final _OQS_SIG_mqom_mqom2_cat1_gf16_fast_r5_verify_with_ctx_str =
-      _OQS_SIG_mqom_mqom2_cat1_gf16_fast_r5_verify_with_ctx_strPtr.asFunction<
+      >('OQS_SIG_mqom_mqom3_cat1_gf16_fast_ot_verify_with_ctx_str');
+  late final _OQS_SIG_mqom_mqom3_cat1_gf16_fast_ot_verify_with_ctx_str =
+      _OQS_SIG_mqom_mqom3_cat1_gf16_fast_ot_verify_with_ctx_strPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           int,
@@ -14516,40 +16038,40 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_mqom_mqom2_cat1_gf16_short_r3_keypair(
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat1_gf16_short_ct_keypair(
     ffi.Pointer<ffi.Uint8> public_key,
     ffi.Pointer<ffi.Uint8> secret_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_mqom_mqom2_cat1_gf16_short_r3_keypair(public_key, secret_key),
+      _OQS_SIG_mqom_mqom3_cat1_gf16_short_ct_keypair(public_key, secret_key),
     );
   }
 
-  late final _OQS_SIG_mqom_mqom2_cat1_gf16_short_r3_keypairPtr =
+  late final _OQS_SIG_mqom_mqom3_cat1_gf16_short_ct_keypairPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
         >
-      >('OQS_SIG_mqom_mqom2_cat1_gf16_short_r3_keypair');
-  late final _OQS_SIG_mqom_mqom2_cat1_gf16_short_r3_keypair =
-      _OQS_SIG_mqom_mqom2_cat1_gf16_short_r3_keypairPtr.asFunction<
+      >('OQS_SIG_mqom_mqom3_cat1_gf16_short_ct_keypair');
+  late final _OQS_SIG_mqom_mqom3_cat1_gf16_short_ct_keypair =
+      _OQS_SIG_mqom_mqom3_cat1_gf16_short_ct_keypairPtr.asFunction<
         int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
       >();
 
-  ffi.Pointer<OQS_SIG> OQS_SIG_mqom_mqom2_cat1_gf16_short_r3_new() {
-    return _OQS_SIG_mqom_mqom2_cat1_gf16_short_r3_new();
+  ffi.Pointer<OQS_SIG> OQS_SIG_mqom_mqom3_cat1_gf16_short_ct_new() {
+    return _OQS_SIG_mqom_mqom3_cat1_gf16_short_ct_new();
   }
 
-  late final _OQS_SIG_mqom_mqom2_cat1_gf16_short_r3_newPtr =
+  late final _OQS_SIG_mqom_mqom3_cat1_gf16_short_ct_newPtr =
       _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
-        'OQS_SIG_mqom_mqom2_cat1_gf16_short_r3_new',
+        'OQS_SIG_mqom_mqom3_cat1_gf16_short_ct_new',
       );
-  late final _OQS_SIG_mqom_mqom2_cat1_gf16_short_r3_new =
-      _OQS_SIG_mqom_mqom2_cat1_gf16_short_r3_newPtr.asFunction<
+  late final _OQS_SIG_mqom_mqom3_cat1_gf16_short_ct_new =
+      _OQS_SIG_mqom_mqom3_cat1_gf16_short_ct_newPtr.asFunction<
         ffi.Pointer<OQS_SIG> Function()
       >();
 
-  OQS_STATUS OQS_SIG_mqom_mqom2_cat1_gf16_short_r3_sign(
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat1_gf16_short_ct_sign(
     ffi.Pointer<ffi.Uint8> signature,
     ffi.Pointer<ffi.Size> signature_len,
     ffi.Pointer<ffi.Uint8> message,
@@ -14557,7 +16079,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> secret_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_mqom_mqom2_cat1_gf16_short_r3_sign(
+      _OQS_SIG_mqom_mqom3_cat1_gf16_short_ct_sign(
         signature,
         signature_len,
         message,
@@ -14567,7 +16089,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_mqom_mqom2_cat1_gf16_short_r3_signPtr =
+  late final _OQS_SIG_mqom_mqom3_cat1_gf16_short_ct_signPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -14578,9 +16100,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_mqom_mqom2_cat1_gf16_short_r3_sign');
-  late final _OQS_SIG_mqom_mqom2_cat1_gf16_short_r3_sign =
-      _OQS_SIG_mqom_mqom2_cat1_gf16_short_r3_signPtr.asFunction<
+      >('OQS_SIG_mqom_mqom3_cat1_gf16_short_ct_sign');
+  late final _OQS_SIG_mqom_mqom3_cat1_gf16_short_ct_sign =
+      _OQS_SIG_mqom_mqom3_cat1_gf16_short_ct_signPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           ffi.Pointer<ffi.Size>,
@@ -14590,7 +16112,7 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_mqom_mqom2_cat1_gf16_short_r3_sign_with_ctx_str(
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat1_gf16_short_ct_sign_with_ctx_str(
     ffi.Pointer<ffi.Uint8> signature,
     ffi.Pointer<ffi.Size> signature_len,
     ffi.Pointer<ffi.Uint8> message,
@@ -14600,7 +16122,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> secret_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_mqom_mqom2_cat1_gf16_short_r3_sign_with_ctx_str(
+      _OQS_SIG_mqom_mqom3_cat1_gf16_short_ct_sign_with_ctx_str(
         signature,
         signature_len,
         message,
@@ -14612,7 +16134,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_mqom_mqom2_cat1_gf16_short_r3_sign_with_ctx_strPtr =
+  late final _OQS_SIG_mqom_mqom3_cat1_gf16_short_ct_sign_with_ctx_strPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -14625,9 +16147,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_mqom_mqom2_cat1_gf16_short_r3_sign_with_ctx_str');
-  late final _OQS_SIG_mqom_mqom2_cat1_gf16_short_r3_sign_with_ctx_str =
-      _OQS_SIG_mqom_mqom2_cat1_gf16_short_r3_sign_with_ctx_strPtr.asFunction<
+      >('OQS_SIG_mqom_mqom3_cat1_gf16_short_ct_sign_with_ctx_str');
+  late final _OQS_SIG_mqom_mqom3_cat1_gf16_short_ct_sign_with_ctx_str =
+      _OQS_SIG_mqom_mqom3_cat1_gf16_short_ct_sign_with_ctx_strPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           ffi.Pointer<ffi.Size>,
@@ -14639,7 +16161,7 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_mqom_mqom2_cat1_gf16_short_r3_verify(
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat1_gf16_short_ct_verify(
     ffi.Pointer<ffi.Uint8> message,
     int message_len,
     ffi.Pointer<ffi.Uint8> signature,
@@ -14647,7 +16169,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> public_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_mqom_mqom2_cat1_gf16_short_r3_verify(
+      _OQS_SIG_mqom_mqom3_cat1_gf16_short_ct_verify(
         message,
         message_len,
         signature,
@@ -14657,7 +16179,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_mqom_mqom2_cat1_gf16_short_r3_verifyPtr =
+  late final _OQS_SIG_mqom_mqom3_cat1_gf16_short_ct_verifyPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -14668,9 +16190,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_mqom_mqom2_cat1_gf16_short_r3_verify');
-  late final _OQS_SIG_mqom_mqom2_cat1_gf16_short_r3_verify =
-      _OQS_SIG_mqom_mqom2_cat1_gf16_short_r3_verifyPtr.asFunction<
+      >('OQS_SIG_mqom_mqom3_cat1_gf16_short_ct_verify');
+  late final _OQS_SIG_mqom_mqom3_cat1_gf16_short_ct_verify =
+      _OQS_SIG_mqom_mqom3_cat1_gf16_short_ct_verifyPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           int,
@@ -14680,7 +16202,7 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_mqom_mqom2_cat1_gf16_short_r3_verify_with_ctx_str(
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat1_gf16_short_ct_verify_with_ctx_str(
     ffi.Pointer<ffi.Uint8> message,
     int message_len,
     ffi.Pointer<ffi.Uint8> signature,
@@ -14690,7 +16212,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> public_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_mqom_mqom2_cat1_gf16_short_r3_verify_with_ctx_str(
+      _OQS_SIG_mqom_mqom3_cat1_gf16_short_ct_verify_with_ctx_str(
         message,
         message_len,
         signature,
@@ -14702,7 +16224,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_mqom_mqom2_cat1_gf16_short_r3_verify_with_ctx_strPtr =
+  late final _OQS_SIG_mqom_mqom3_cat1_gf16_short_ct_verify_with_ctx_strPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -14715,9 +16237,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_mqom_mqom2_cat1_gf16_short_r3_verify_with_ctx_str');
-  late final _OQS_SIG_mqom_mqom2_cat1_gf16_short_r3_verify_with_ctx_str =
-      _OQS_SIG_mqom_mqom2_cat1_gf16_short_r3_verify_with_ctx_strPtr.asFunction<
+      >('OQS_SIG_mqom_mqom3_cat1_gf16_short_ct_verify_with_ctx_str');
+  late final _OQS_SIG_mqom_mqom3_cat1_gf16_short_ct_verify_with_ctx_str =
+      _OQS_SIG_mqom_mqom3_cat1_gf16_short_ct_verify_with_ctx_strPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           int,
@@ -14729,40 +16251,40 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_mqom_mqom2_cat1_gf16_short_r5_keypair(
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat1_gf16_short_ot_keypair(
     ffi.Pointer<ffi.Uint8> public_key,
     ffi.Pointer<ffi.Uint8> secret_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_mqom_mqom2_cat1_gf16_short_r5_keypair(public_key, secret_key),
+      _OQS_SIG_mqom_mqom3_cat1_gf16_short_ot_keypair(public_key, secret_key),
     );
   }
 
-  late final _OQS_SIG_mqom_mqom2_cat1_gf16_short_r5_keypairPtr =
+  late final _OQS_SIG_mqom_mqom3_cat1_gf16_short_ot_keypairPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
         >
-      >('OQS_SIG_mqom_mqom2_cat1_gf16_short_r5_keypair');
-  late final _OQS_SIG_mqom_mqom2_cat1_gf16_short_r5_keypair =
-      _OQS_SIG_mqom_mqom2_cat1_gf16_short_r5_keypairPtr.asFunction<
+      >('OQS_SIG_mqom_mqom3_cat1_gf16_short_ot_keypair');
+  late final _OQS_SIG_mqom_mqom3_cat1_gf16_short_ot_keypair =
+      _OQS_SIG_mqom_mqom3_cat1_gf16_short_ot_keypairPtr.asFunction<
         int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
       >();
 
-  ffi.Pointer<OQS_SIG> OQS_SIG_mqom_mqom2_cat1_gf16_short_r5_new() {
-    return _OQS_SIG_mqom_mqom2_cat1_gf16_short_r5_new();
+  ffi.Pointer<OQS_SIG> OQS_SIG_mqom_mqom3_cat1_gf16_short_ot_new() {
+    return _OQS_SIG_mqom_mqom3_cat1_gf16_short_ot_new();
   }
 
-  late final _OQS_SIG_mqom_mqom2_cat1_gf16_short_r5_newPtr =
+  late final _OQS_SIG_mqom_mqom3_cat1_gf16_short_ot_newPtr =
       _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
-        'OQS_SIG_mqom_mqom2_cat1_gf16_short_r5_new',
+        'OQS_SIG_mqom_mqom3_cat1_gf16_short_ot_new',
       );
-  late final _OQS_SIG_mqom_mqom2_cat1_gf16_short_r5_new =
-      _OQS_SIG_mqom_mqom2_cat1_gf16_short_r5_newPtr.asFunction<
+  late final _OQS_SIG_mqom_mqom3_cat1_gf16_short_ot_new =
+      _OQS_SIG_mqom_mqom3_cat1_gf16_short_ot_newPtr.asFunction<
         ffi.Pointer<OQS_SIG> Function()
       >();
 
-  OQS_STATUS OQS_SIG_mqom_mqom2_cat1_gf16_short_r5_sign(
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat1_gf16_short_ot_sign(
     ffi.Pointer<ffi.Uint8> signature,
     ffi.Pointer<ffi.Size> signature_len,
     ffi.Pointer<ffi.Uint8> message,
@@ -14770,7 +16292,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> secret_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_mqom_mqom2_cat1_gf16_short_r5_sign(
+      _OQS_SIG_mqom_mqom3_cat1_gf16_short_ot_sign(
         signature,
         signature_len,
         message,
@@ -14780,7 +16302,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_mqom_mqom2_cat1_gf16_short_r5_signPtr =
+  late final _OQS_SIG_mqom_mqom3_cat1_gf16_short_ot_signPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -14791,9 +16313,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_mqom_mqom2_cat1_gf16_short_r5_sign');
-  late final _OQS_SIG_mqom_mqom2_cat1_gf16_short_r5_sign =
-      _OQS_SIG_mqom_mqom2_cat1_gf16_short_r5_signPtr.asFunction<
+      >('OQS_SIG_mqom_mqom3_cat1_gf16_short_ot_sign');
+  late final _OQS_SIG_mqom_mqom3_cat1_gf16_short_ot_sign =
+      _OQS_SIG_mqom_mqom3_cat1_gf16_short_ot_signPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           ffi.Pointer<ffi.Size>,
@@ -14803,7 +16325,7 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_mqom_mqom2_cat1_gf16_short_r5_sign_with_ctx_str(
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat1_gf16_short_ot_sign_with_ctx_str(
     ffi.Pointer<ffi.Uint8> signature,
     ffi.Pointer<ffi.Size> signature_len,
     ffi.Pointer<ffi.Uint8> message,
@@ -14813,7 +16335,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> secret_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_mqom_mqom2_cat1_gf16_short_r5_sign_with_ctx_str(
+      _OQS_SIG_mqom_mqom3_cat1_gf16_short_ot_sign_with_ctx_str(
         signature,
         signature_len,
         message,
@@ -14825,7 +16347,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_mqom_mqom2_cat1_gf16_short_r5_sign_with_ctx_strPtr =
+  late final _OQS_SIG_mqom_mqom3_cat1_gf16_short_ot_sign_with_ctx_strPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -14838,9 +16360,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_mqom_mqom2_cat1_gf16_short_r5_sign_with_ctx_str');
-  late final _OQS_SIG_mqom_mqom2_cat1_gf16_short_r5_sign_with_ctx_str =
-      _OQS_SIG_mqom_mqom2_cat1_gf16_short_r5_sign_with_ctx_strPtr.asFunction<
+      >('OQS_SIG_mqom_mqom3_cat1_gf16_short_ot_sign_with_ctx_str');
+  late final _OQS_SIG_mqom_mqom3_cat1_gf16_short_ot_sign_with_ctx_str =
+      _OQS_SIG_mqom_mqom3_cat1_gf16_short_ot_sign_with_ctx_strPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           ffi.Pointer<ffi.Size>,
@@ -14852,7 +16374,7 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_mqom_mqom2_cat1_gf16_short_r5_verify(
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat1_gf16_short_ot_verify(
     ffi.Pointer<ffi.Uint8> message,
     int message_len,
     ffi.Pointer<ffi.Uint8> signature,
@@ -14860,7 +16382,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> public_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_mqom_mqom2_cat1_gf16_short_r5_verify(
+      _OQS_SIG_mqom_mqom3_cat1_gf16_short_ot_verify(
         message,
         message_len,
         signature,
@@ -14870,7 +16392,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_mqom_mqom2_cat1_gf16_short_r5_verifyPtr =
+  late final _OQS_SIG_mqom_mqom3_cat1_gf16_short_ot_verifyPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -14881,9 +16403,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_mqom_mqom2_cat1_gf16_short_r5_verify');
-  late final _OQS_SIG_mqom_mqom2_cat1_gf16_short_r5_verify =
-      _OQS_SIG_mqom_mqom2_cat1_gf16_short_r5_verifyPtr.asFunction<
+      >('OQS_SIG_mqom_mqom3_cat1_gf16_short_ot_verify');
+  late final _OQS_SIG_mqom_mqom3_cat1_gf16_short_ot_verify =
+      _OQS_SIG_mqom_mqom3_cat1_gf16_short_ot_verifyPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           int,
@@ -14893,7 +16415,7 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_mqom_mqom2_cat1_gf16_short_r5_verify_with_ctx_str(
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat1_gf16_short_ot_verify_with_ctx_str(
     ffi.Pointer<ffi.Uint8> message,
     int message_len,
     ffi.Pointer<ffi.Uint8> signature,
@@ -14903,7 +16425,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> public_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_mqom_mqom2_cat1_gf16_short_r5_verify_with_ctx_str(
+      _OQS_SIG_mqom_mqom3_cat1_gf16_short_ot_verify_with_ctx_str(
         message,
         message_len,
         signature,
@@ -14915,7 +16437,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_mqom_mqom2_cat1_gf16_short_r5_verify_with_ctx_strPtr =
+  late final _OQS_SIG_mqom_mqom3_cat1_gf16_short_ot_verify_with_ctx_strPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -14928,9 +16450,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_mqom_mqom2_cat1_gf16_short_r5_verify_with_ctx_str');
-  late final _OQS_SIG_mqom_mqom2_cat1_gf16_short_r5_verify_with_ctx_str =
-      _OQS_SIG_mqom_mqom2_cat1_gf16_short_r5_verify_with_ctx_strPtr.asFunction<
+      >('OQS_SIG_mqom_mqom3_cat1_gf16_short_ot_verify_with_ctx_str');
+  late final _OQS_SIG_mqom_mqom3_cat1_gf16_short_ot_verify_with_ctx_str =
+      _OQS_SIG_mqom_mqom3_cat1_gf16_short_ot_verify_with_ctx_strPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           int,
@@ -14942,40 +16464,40 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_mqom_mqom2_cat3_gf16_fast_r3_keypair(
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat1_gf2_shorter_ct_keypair(
     ffi.Pointer<ffi.Uint8> public_key,
     ffi.Pointer<ffi.Uint8> secret_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_mqom_mqom2_cat3_gf16_fast_r3_keypair(public_key, secret_key),
+      _OQS_SIG_mqom_mqom3_cat1_gf2_shorter_ct_keypair(public_key, secret_key),
     );
   }
 
-  late final _OQS_SIG_mqom_mqom2_cat3_gf16_fast_r3_keypairPtr =
+  late final _OQS_SIG_mqom_mqom3_cat1_gf2_shorter_ct_keypairPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
         >
-      >('OQS_SIG_mqom_mqom2_cat3_gf16_fast_r3_keypair');
-  late final _OQS_SIG_mqom_mqom2_cat3_gf16_fast_r3_keypair =
-      _OQS_SIG_mqom_mqom2_cat3_gf16_fast_r3_keypairPtr.asFunction<
+      >('OQS_SIG_mqom_mqom3_cat1_gf2_shorter_ct_keypair');
+  late final _OQS_SIG_mqom_mqom3_cat1_gf2_shorter_ct_keypair =
+      _OQS_SIG_mqom_mqom3_cat1_gf2_shorter_ct_keypairPtr.asFunction<
         int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
       >();
 
-  ffi.Pointer<OQS_SIG> OQS_SIG_mqom_mqom2_cat3_gf16_fast_r3_new() {
-    return _OQS_SIG_mqom_mqom2_cat3_gf16_fast_r3_new();
+  ffi.Pointer<OQS_SIG> OQS_SIG_mqom_mqom3_cat1_gf2_shorter_ct_new() {
+    return _OQS_SIG_mqom_mqom3_cat1_gf2_shorter_ct_new();
   }
 
-  late final _OQS_SIG_mqom_mqom2_cat3_gf16_fast_r3_newPtr =
+  late final _OQS_SIG_mqom_mqom3_cat1_gf2_shorter_ct_newPtr =
       _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
-        'OQS_SIG_mqom_mqom2_cat3_gf16_fast_r3_new',
+        'OQS_SIG_mqom_mqom3_cat1_gf2_shorter_ct_new',
       );
-  late final _OQS_SIG_mqom_mqom2_cat3_gf16_fast_r3_new =
-      _OQS_SIG_mqom_mqom2_cat3_gf16_fast_r3_newPtr.asFunction<
+  late final _OQS_SIG_mqom_mqom3_cat1_gf2_shorter_ct_new =
+      _OQS_SIG_mqom_mqom3_cat1_gf2_shorter_ct_newPtr.asFunction<
         ffi.Pointer<OQS_SIG> Function()
       >();
 
-  OQS_STATUS OQS_SIG_mqom_mqom2_cat3_gf16_fast_r3_sign(
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat1_gf2_shorter_ct_sign(
     ffi.Pointer<ffi.Uint8> signature,
     ffi.Pointer<ffi.Size> signature_len,
     ffi.Pointer<ffi.Uint8> message,
@@ -14983,7 +16505,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> secret_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_mqom_mqom2_cat3_gf16_fast_r3_sign(
+      _OQS_SIG_mqom_mqom3_cat1_gf2_shorter_ct_sign(
         signature,
         signature_len,
         message,
@@ -14993,7 +16515,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_mqom_mqom2_cat3_gf16_fast_r3_signPtr =
+  late final _OQS_SIG_mqom_mqom3_cat1_gf2_shorter_ct_signPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -15004,9 +16526,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_mqom_mqom2_cat3_gf16_fast_r3_sign');
-  late final _OQS_SIG_mqom_mqom2_cat3_gf16_fast_r3_sign =
-      _OQS_SIG_mqom_mqom2_cat3_gf16_fast_r3_signPtr.asFunction<
+      >('OQS_SIG_mqom_mqom3_cat1_gf2_shorter_ct_sign');
+  late final _OQS_SIG_mqom_mqom3_cat1_gf2_shorter_ct_sign =
+      _OQS_SIG_mqom_mqom3_cat1_gf2_shorter_ct_signPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           ffi.Pointer<ffi.Size>,
@@ -15016,7 +16538,7 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_mqom_mqom2_cat3_gf16_fast_r3_sign_with_ctx_str(
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat1_gf2_shorter_ct_sign_with_ctx_str(
     ffi.Pointer<ffi.Uint8> signature,
     ffi.Pointer<ffi.Size> signature_len,
     ffi.Pointer<ffi.Uint8> message,
@@ -15026,7 +16548,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> secret_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_mqom_mqom2_cat3_gf16_fast_r3_sign_with_ctx_str(
+      _OQS_SIG_mqom_mqom3_cat1_gf2_shorter_ct_sign_with_ctx_str(
         signature,
         signature_len,
         message,
@@ -15038,7 +16560,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_mqom_mqom2_cat3_gf16_fast_r3_sign_with_ctx_strPtr =
+  late final _OQS_SIG_mqom_mqom3_cat1_gf2_shorter_ct_sign_with_ctx_strPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -15051,9 +16573,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_mqom_mqom2_cat3_gf16_fast_r3_sign_with_ctx_str');
-  late final _OQS_SIG_mqom_mqom2_cat3_gf16_fast_r3_sign_with_ctx_str =
-      _OQS_SIG_mqom_mqom2_cat3_gf16_fast_r3_sign_with_ctx_strPtr.asFunction<
+      >('OQS_SIG_mqom_mqom3_cat1_gf2_shorter_ct_sign_with_ctx_str');
+  late final _OQS_SIG_mqom_mqom3_cat1_gf2_shorter_ct_sign_with_ctx_str =
+      _OQS_SIG_mqom_mqom3_cat1_gf2_shorter_ct_sign_with_ctx_strPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           ffi.Pointer<ffi.Size>,
@@ -15065,7 +16587,7 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_mqom_mqom2_cat3_gf16_fast_r3_verify(
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat1_gf2_shorter_ct_verify(
     ffi.Pointer<ffi.Uint8> message,
     int message_len,
     ffi.Pointer<ffi.Uint8> signature,
@@ -15073,7 +16595,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> public_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_mqom_mqom2_cat3_gf16_fast_r3_verify(
+      _OQS_SIG_mqom_mqom3_cat1_gf2_shorter_ct_verify(
         message,
         message_len,
         signature,
@@ -15083,7 +16605,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_mqom_mqom2_cat3_gf16_fast_r3_verifyPtr =
+  late final _OQS_SIG_mqom_mqom3_cat1_gf2_shorter_ct_verifyPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -15094,9 +16616,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_mqom_mqom2_cat3_gf16_fast_r3_verify');
-  late final _OQS_SIG_mqom_mqom2_cat3_gf16_fast_r3_verify =
-      _OQS_SIG_mqom_mqom2_cat3_gf16_fast_r3_verifyPtr.asFunction<
+      >('OQS_SIG_mqom_mqom3_cat1_gf2_shorter_ct_verify');
+  late final _OQS_SIG_mqom_mqom3_cat1_gf2_shorter_ct_verify =
+      _OQS_SIG_mqom_mqom3_cat1_gf2_shorter_ct_verifyPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           int,
@@ -15106,7 +16628,7 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_mqom_mqom2_cat3_gf16_fast_r3_verify_with_ctx_str(
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat1_gf2_shorter_ct_verify_with_ctx_str(
     ffi.Pointer<ffi.Uint8> message,
     int message_len,
     ffi.Pointer<ffi.Uint8> signature,
@@ -15116,7 +16638,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> public_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_mqom_mqom2_cat3_gf16_fast_r3_verify_with_ctx_str(
+      _OQS_SIG_mqom_mqom3_cat1_gf2_shorter_ct_verify_with_ctx_str(
         message,
         message_len,
         signature,
@@ -15128,7 +16650,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_mqom_mqom2_cat3_gf16_fast_r3_verify_with_ctx_strPtr =
+  late final _OQS_SIG_mqom_mqom3_cat1_gf2_shorter_ct_verify_with_ctx_strPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -15141,9 +16663,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_mqom_mqom2_cat3_gf16_fast_r3_verify_with_ctx_str');
-  late final _OQS_SIG_mqom_mqom2_cat3_gf16_fast_r3_verify_with_ctx_str =
-      _OQS_SIG_mqom_mqom2_cat3_gf16_fast_r3_verify_with_ctx_strPtr.asFunction<
+      >('OQS_SIG_mqom_mqom3_cat1_gf2_shorter_ct_verify_with_ctx_str');
+  late final _OQS_SIG_mqom_mqom3_cat1_gf2_shorter_ct_verify_with_ctx_str =
+      _OQS_SIG_mqom_mqom3_cat1_gf2_shorter_ct_verify_with_ctx_strPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           int,
@@ -15155,40 +16677,40 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_mqom_mqom2_cat3_gf16_fast_r5_keypair(
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat1_gf2_shorter_ot_keypair(
     ffi.Pointer<ffi.Uint8> public_key,
     ffi.Pointer<ffi.Uint8> secret_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_mqom_mqom2_cat3_gf16_fast_r5_keypair(public_key, secret_key),
+      _OQS_SIG_mqom_mqom3_cat1_gf2_shorter_ot_keypair(public_key, secret_key),
     );
   }
 
-  late final _OQS_SIG_mqom_mqom2_cat3_gf16_fast_r5_keypairPtr =
+  late final _OQS_SIG_mqom_mqom3_cat1_gf2_shorter_ot_keypairPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
         >
-      >('OQS_SIG_mqom_mqom2_cat3_gf16_fast_r5_keypair');
-  late final _OQS_SIG_mqom_mqom2_cat3_gf16_fast_r5_keypair =
-      _OQS_SIG_mqom_mqom2_cat3_gf16_fast_r5_keypairPtr.asFunction<
+      >('OQS_SIG_mqom_mqom3_cat1_gf2_shorter_ot_keypair');
+  late final _OQS_SIG_mqom_mqom3_cat1_gf2_shorter_ot_keypair =
+      _OQS_SIG_mqom_mqom3_cat1_gf2_shorter_ot_keypairPtr.asFunction<
         int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
       >();
 
-  ffi.Pointer<OQS_SIG> OQS_SIG_mqom_mqom2_cat3_gf16_fast_r5_new() {
-    return _OQS_SIG_mqom_mqom2_cat3_gf16_fast_r5_new();
+  ffi.Pointer<OQS_SIG> OQS_SIG_mqom_mqom3_cat1_gf2_shorter_ot_new() {
+    return _OQS_SIG_mqom_mqom3_cat1_gf2_shorter_ot_new();
   }
 
-  late final _OQS_SIG_mqom_mqom2_cat3_gf16_fast_r5_newPtr =
+  late final _OQS_SIG_mqom_mqom3_cat1_gf2_shorter_ot_newPtr =
       _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
-        'OQS_SIG_mqom_mqom2_cat3_gf16_fast_r5_new',
+        'OQS_SIG_mqom_mqom3_cat1_gf2_shorter_ot_new',
       );
-  late final _OQS_SIG_mqom_mqom2_cat3_gf16_fast_r5_new =
-      _OQS_SIG_mqom_mqom2_cat3_gf16_fast_r5_newPtr.asFunction<
+  late final _OQS_SIG_mqom_mqom3_cat1_gf2_shorter_ot_new =
+      _OQS_SIG_mqom_mqom3_cat1_gf2_shorter_ot_newPtr.asFunction<
         ffi.Pointer<OQS_SIG> Function()
       >();
 
-  OQS_STATUS OQS_SIG_mqom_mqom2_cat3_gf16_fast_r5_sign(
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat1_gf2_shorter_ot_sign(
     ffi.Pointer<ffi.Uint8> signature,
     ffi.Pointer<ffi.Size> signature_len,
     ffi.Pointer<ffi.Uint8> message,
@@ -15196,7 +16718,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> secret_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_mqom_mqom2_cat3_gf16_fast_r5_sign(
+      _OQS_SIG_mqom_mqom3_cat1_gf2_shorter_ot_sign(
         signature,
         signature_len,
         message,
@@ -15206,7 +16728,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_mqom_mqom2_cat3_gf16_fast_r5_signPtr =
+  late final _OQS_SIG_mqom_mqom3_cat1_gf2_shorter_ot_signPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -15217,9 +16739,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_mqom_mqom2_cat3_gf16_fast_r5_sign');
-  late final _OQS_SIG_mqom_mqom2_cat3_gf16_fast_r5_sign =
-      _OQS_SIG_mqom_mqom2_cat3_gf16_fast_r5_signPtr.asFunction<
+      >('OQS_SIG_mqom_mqom3_cat1_gf2_shorter_ot_sign');
+  late final _OQS_SIG_mqom_mqom3_cat1_gf2_shorter_ot_sign =
+      _OQS_SIG_mqom_mqom3_cat1_gf2_shorter_ot_signPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           ffi.Pointer<ffi.Size>,
@@ -15229,7 +16751,7 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_mqom_mqom2_cat3_gf16_fast_r5_sign_with_ctx_str(
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat1_gf2_shorter_ot_sign_with_ctx_str(
     ffi.Pointer<ffi.Uint8> signature,
     ffi.Pointer<ffi.Size> signature_len,
     ffi.Pointer<ffi.Uint8> message,
@@ -15239,7 +16761,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> secret_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_mqom_mqom2_cat3_gf16_fast_r5_sign_with_ctx_str(
+      _OQS_SIG_mqom_mqom3_cat1_gf2_shorter_ot_sign_with_ctx_str(
         signature,
         signature_len,
         message,
@@ -15251,7 +16773,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_mqom_mqom2_cat3_gf16_fast_r5_sign_with_ctx_strPtr =
+  late final _OQS_SIG_mqom_mqom3_cat1_gf2_shorter_ot_sign_with_ctx_strPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -15264,9 +16786,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_mqom_mqom2_cat3_gf16_fast_r5_sign_with_ctx_str');
-  late final _OQS_SIG_mqom_mqom2_cat3_gf16_fast_r5_sign_with_ctx_str =
-      _OQS_SIG_mqom_mqom2_cat3_gf16_fast_r5_sign_with_ctx_strPtr.asFunction<
+      >('OQS_SIG_mqom_mqom3_cat1_gf2_shorter_ot_sign_with_ctx_str');
+  late final _OQS_SIG_mqom_mqom3_cat1_gf2_shorter_ot_sign_with_ctx_str =
+      _OQS_SIG_mqom_mqom3_cat1_gf2_shorter_ot_sign_with_ctx_strPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           ffi.Pointer<ffi.Size>,
@@ -15278,7 +16800,7 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_mqom_mqom2_cat3_gf16_fast_r5_verify(
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat1_gf2_shorter_ot_verify(
     ffi.Pointer<ffi.Uint8> message,
     int message_len,
     ffi.Pointer<ffi.Uint8> signature,
@@ -15286,7 +16808,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> public_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_mqom_mqom2_cat3_gf16_fast_r5_verify(
+      _OQS_SIG_mqom_mqom3_cat1_gf2_shorter_ot_verify(
         message,
         message_len,
         signature,
@@ -15296,7 +16818,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_mqom_mqom2_cat3_gf16_fast_r5_verifyPtr =
+  late final _OQS_SIG_mqom_mqom3_cat1_gf2_shorter_ot_verifyPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -15307,9 +16829,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_mqom_mqom2_cat3_gf16_fast_r5_verify');
-  late final _OQS_SIG_mqom_mqom2_cat3_gf16_fast_r5_verify =
-      _OQS_SIG_mqom_mqom2_cat3_gf16_fast_r5_verifyPtr.asFunction<
+      >('OQS_SIG_mqom_mqom3_cat1_gf2_shorter_ot_verify');
+  late final _OQS_SIG_mqom_mqom3_cat1_gf2_shorter_ot_verify =
+      _OQS_SIG_mqom_mqom3_cat1_gf2_shorter_ot_verifyPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           int,
@@ -15319,7 +16841,7 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_mqom_mqom2_cat3_gf16_fast_r5_verify_with_ctx_str(
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat1_gf2_shorter_ot_verify_with_ctx_str(
     ffi.Pointer<ffi.Uint8> message,
     int message_len,
     ffi.Pointer<ffi.Uint8> signature,
@@ -15329,7 +16851,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> public_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_mqom_mqom2_cat3_gf16_fast_r5_verify_with_ctx_str(
+      _OQS_SIG_mqom_mqom3_cat1_gf2_shorter_ot_verify_with_ctx_str(
         message,
         message_len,
         signature,
@@ -15341,7 +16863,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_mqom_mqom2_cat3_gf16_fast_r5_verify_with_ctx_strPtr =
+  late final _OQS_SIG_mqom_mqom3_cat1_gf2_shorter_ot_verify_with_ctx_strPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -15354,9 +16876,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_mqom_mqom2_cat3_gf16_fast_r5_verify_with_ctx_str');
-  late final _OQS_SIG_mqom_mqom2_cat3_gf16_fast_r5_verify_with_ctx_str =
-      _OQS_SIG_mqom_mqom2_cat3_gf16_fast_r5_verify_with_ctx_strPtr.asFunction<
+      >('OQS_SIG_mqom_mqom3_cat1_gf2_shorter_ot_verify_with_ctx_str');
+  late final _OQS_SIG_mqom_mqom3_cat1_gf2_shorter_ot_verify_with_ctx_str =
+      _OQS_SIG_mqom_mqom3_cat1_gf2_shorter_ot_verify_with_ctx_strPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           int,
@@ -15368,40 +16890,40 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_mqom_mqom2_cat3_gf16_short_r3_keypair(
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat3_gf16_fast_ct_keypair(
     ffi.Pointer<ffi.Uint8> public_key,
     ffi.Pointer<ffi.Uint8> secret_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_mqom_mqom2_cat3_gf16_short_r3_keypair(public_key, secret_key),
+      _OQS_SIG_mqom_mqom3_cat3_gf16_fast_ct_keypair(public_key, secret_key),
     );
   }
 
-  late final _OQS_SIG_mqom_mqom2_cat3_gf16_short_r3_keypairPtr =
+  late final _OQS_SIG_mqom_mqom3_cat3_gf16_fast_ct_keypairPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
         >
-      >('OQS_SIG_mqom_mqom2_cat3_gf16_short_r3_keypair');
-  late final _OQS_SIG_mqom_mqom2_cat3_gf16_short_r3_keypair =
-      _OQS_SIG_mqom_mqom2_cat3_gf16_short_r3_keypairPtr.asFunction<
+      >('OQS_SIG_mqom_mqom3_cat3_gf16_fast_ct_keypair');
+  late final _OQS_SIG_mqom_mqom3_cat3_gf16_fast_ct_keypair =
+      _OQS_SIG_mqom_mqom3_cat3_gf16_fast_ct_keypairPtr.asFunction<
         int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
       >();
 
-  ffi.Pointer<OQS_SIG> OQS_SIG_mqom_mqom2_cat3_gf16_short_r3_new() {
-    return _OQS_SIG_mqom_mqom2_cat3_gf16_short_r3_new();
+  ffi.Pointer<OQS_SIG> OQS_SIG_mqom_mqom3_cat3_gf16_fast_ct_new() {
+    return _OQS_SIG_mqom_mqom3_cat3_gf16_fast_ct_new();
   }
 
-  late final _OQS_SIG_mqom_mqom2_cat3_gf16_short_r3_newPtr =
+  late final _OQS_SIG_mqom_mqom3_cat3_gf16_fast_ct_newPtr =
       _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
-        'OQS_SIG_mqom_mqom2_cat3_gf16_short_r3_new',
+        'OQS_SIG_mqom_mqom3_cat3_gf16_fast_ct_new',
       );
-  late final _OQS_SIG_mqom_mqom2_cat3_gf16_short_r3_new =
-      _OQS_SIG_mqom_mqom2_cat3_gf16_short_r3_newPtr.asFunction<
+  late final _OQS_SIG_mqom_mqom3_cat3_gf16_fast_ct_new =
+      _OQS_SIG_mqom_mqom3_cat3_gf16_fast_ct_newPtr.asFunction<
         ffi.Pointer<OQS_SIG> Function()
       >();
 
-  OQS_STATUS OQS_SIG_mqom_mqom2_cat3_gf16_short_r3_sign(
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat3_gf16_fast_ct_sign(
     ffi.Pointer<ffi.Uint8> signature,
     ffi.Pointer<ffi.Size> signature_len,
     ffi.Pointer<ffi.Uint8> message,
@@ -15409,7 +16931,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> secret_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_mqom_mqom2_cat3_gf16_short_r3_sign(
+      _OQS_SIG_mqom_mqom3_cat3_gf16_fast_ct_sign(
         signature,
         signature_len,
         message,
@@ -15419,7 +16941,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_mqom_mqom2_cat3_gf16_short_r3_signPtr =
+  late final _OQS_SIG_mqom_mqom3_cat3_gf16_fast_ct_signPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -15430,9 +16952,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_mqom_mqom2_cat3_gf16_short_r3_sign');
-  late final _OQS_SIG_mqom_mqom2_cat3_gf16_short_r3_sign =
-      _OQS_SIG_mqom_mqom2_cat3_gf16_short_r3_signPtr.asFunction<
+      >('OQS_SIG_mqom_mqom3_cat3_gf16_fast_ct_sign');
+  late final _OQS_SIG_mqom_mqom3_cat3_gf16_fast_ct_sign =
+      _OQS_SIG_mqom_mqom3_cat3_gf16_fast_ct_signPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           ffi.Pointer<ffi.Size>,
@@ -15442,7 +16964,7 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_mqom_mqom2_cat3_gf16_short_r3_sign_with_ctx_str(
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat3_gf16_fast_ct_sign_with_ctx_str(
     ffi.Pointer<ffi.Uint8> signature,
     ffi.Pointer<ffi.Size> signature_len,
     ffi.Pointer<ffi.Uint8> message,
@@ -15452,7 +16974,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> secret_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_mqom_mqom2_cat3_gf16_short_r3_sign_with_ctx_str(
+      _OQS_SIG_mqom_mqom3_cat3_gf16_fast_ct_sign_with_ctx_str(
         signature,
         signature_len,
         message,
@@ -15464,7 +16986,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_mqom_mqom2_cat3_gf16_short_r3_sign_with_ctx_strPtr =
+  late final _OQS_SIG_mqom_mqom3_cat3_gf16_fast_ct_sign_with_ctx_strPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -15477,9 +16999,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_mqom_mqom2_cat3_gf16_short_r3_sign_with_ctx_str');
-  late final _OQS_SIG_mqom_mqom2_cat3_gf16_short_r3_sign_with_ctx_str =
-      _OQS_SIG_mqom_mqom2_cat3_gf16_short_r3_sign_with_ctx_strPtr.asFunction<
+      >('OQS_SIG_mqom_mqom3_cat3_gf16_fast_ct_sign_with_ctx_str');
+  late final _OQS_SIG_mqom_mqom3_cat3_gf16_fast_ct_sign_with_ctx_str =
+      _OQS_SIG_mqom_mqom3_cat3_gf16_fast_ct_sign_with_ctx_strPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           ffi.Pointer<ffi.Size>,
@@ -15491,7 +17013,7 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_mqom_mqom2_cat3_gf16_short_r3_verify(
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat3_gf16_fast_ct_verify(
     ffi.Pointer<ffi.Uint8> message,
     int message_len,
     ffi.Pointer<ffi.Uint8> signature,
@@ -15499,7 +17021,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> public_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_mqom_mqom2_cat3_gf16_short_r3_verify(
+      _OQS_SIG_mqom_mqom3_cat3_gf16_fast_ct_verify(
         message,
         message_len,
         signature,
@@ -15509,7 +17031,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_mqom_mqom2_cat3_gf16_short_r3_verifyPtr =
+  late final _OQS_SIG_mqom_mqom3_cat3_gf16_fast_ct_verifyPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -15520,9 +17042,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_mqom_mqom2_cat3_gf16_short_r3_verify');
-  late final _OQS_SIG_mqom_mqom2_cat3_gf16_short_r3_verify =
-      _OQS_SIG_mqom_mqom2_cat3_gf16_short_r3_verifyPtr.asFunction<
+      >('OQS_SIG_mqom_mqom3_cat3_gf16_fast_ct_verify');
+  late final _OQS_SIG_mqom_mqom3_cat3_gf16_fast_ct_verify =
+      _OQS_SIG_mqom_mqom3_cat3_gf16_fast_ct_verifyPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           int,
@@ -15532,7 +17054,7 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_mqom_mqom2_cat3_gf16_short_r3_verify_with_ctx_str(
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat3_gf16_fast_ct_verify_with_ctx_str(
     ffi.Pointer<ffi.Uint8> message,
     int message_len,
     ffi.Pointer<ffi.Uint8> signature,
@@ -15542,7 +17064,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> public_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_mqom_mqom2_cat3_gf16_short_r3_verify_with_ctx_str(
+      _OQS_SIG_mqom_mqom3_cat3_gf16_fast_ct_verify_with_ctx_str(
         message,
         message_len,
         signature,
@@ -15554,7 +17076,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_mqom_mqom2_cat3_gf16_short_r3_verify_with_ctx_strPtr =
+  late final _OQS_SIG_mqom_mqom3_cat3_gf16_fast_ct_verify_with_ctx_strPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -15567,9 +17089,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_mqom_mqom2_cat3_gf16_short_r3_verify_with_ctx_str');
-  late final _OQS_SIG_mqom_mqom2_cat3_gf16_short_r3_verify_with_ctx_str =
-      _OQS_SIG_mqom_mqom2_cat3_gf16_short_r3_verify_with_ctx_strPtr.asFunction<
+      >('OQS_SIG_mqom_mqom3_cat3_gf16_fast_ct_verify_with_ctx_str');
+  late final _OQS_SIG_mqom_mqom3_cat3_gf16_fast_ct_verify_with_ctx_str =
+      _OQS_SIG_mqom_mqom3_cat3_gf16_fast_ct_verify_with_ctx_strPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           int,
@@ -15581,40 +17103,40 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_mqom_mqom2_cat3_gf16_short_r5_keypair(
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat3_gf16_fast_ot_keypair(
     ffi.Pointer<ffi.Uint8> public_key,
     ffi.Pointer<ffi.Uint8> secret_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_mqom_mqom2_cat3_gf16_short_r5_keypair(public_key, secret_key),
+      _OQS_SIG_mqom_mqom3_cat3_gf16_fast_ot_keypair(public_key, secret_key),
     );
   }
 
-  late final _OQS_SIG_mqom_mqom2_cat3_gf16_short_r5_keypairPtr =
+  late final _OQS_SIG_mqom_mqom3_cat3_gf16_fast_ot_keypairPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
         >
-      >('OQS_SIG_mqom_mqom2_cat3_gf16_short_r5_keypair');
-  late final _OQS_SIG_mqom_mqom2_cat3_gf16_short_r5_keypair =
-      _OQS_SIG_mqom_mqom2_cat3_gf16_short_r5_keypairPtr.asFunction<
+      >('OQS_SIG_mqom_mqom3_cat3_gf16_fast_ot_keypair');
+  late final _OQS_SIG_mqom_mqom3_cat3_gf16_fast_ot_keypair =
+      _OQS_SIG_mqom_mqom3_cat3_gf16_fast_ot_keypairPtr.asFunction<
         int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
       >();
 
-  ffi.Pointer<OQS_SIG> OQS_SIG_mqom_mqom2_cat3_gf16_short_r5_new() {
-    return _OQS_SIG_mqom_mqom2_cat3_gf16_short_r5_new();
+  ffi.Pointer<OQS_SIG> OQS_SIG_mqom_mqom3_cat3_gf16_fast_ot_new() {
+    return _OQS_SIG_mqom_mqom3_cat3_gf16_fast_ot_new();
   }
 
-  late final _OQS_SIG_mqom_mqom2_cat3_gf16_short_r5_newPtr =
+  late final _OQS_SIG_mqom_mqom3_cat3_gf16_fast_ot_newPtr =
       _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
-        'OQS_SIG_mqom_mqom2_cat3_gf16_short_r5_new',
+        'OQS_SIG_mqom_mqom3_cat3_gf16_fast_ot_new',
       );
-  late final _OQS_SIG_mqom_mqom2_cat3_gf16_short_r5_new =
-      _OQS_SIG_mqom_mqom2_cat3_gf16_short_r5_newPtr.asFunction<
+  late final _OQS_SIG_mqom_mqom3_cat3_gf16_fast_ot_new =
+      _OQS_SIG_mqom_mqom3_cat3_gf16_fast_ot_newPtr.asFunction<
         ffi.Pointer<OQS_SIG> Function()
       >();
 
-  OQS_STATUS OQS_SIG_mqom_mqom2_cat3_gf16_short_r5_sign(
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat3_gf16_fast_ot_sign(
     ffi.Pointer<ffi.Uint8> signature,
     ffi.Pointer<ffi.Size> signature_len,
     ffi.Pointer<ffi.Uint8> message,
@@ -15622,7 +17144,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> secret_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_mqom_mqom2_cat3_gf16_short_r5_sign(
+      _OQS_SIG_mqom_mqom3_cat3_gf16_fast_ot_sign(
         signature,
         signature_len,
         message,
@@ -15632,7 +17154,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_mqom_mqom2_cat3_gf16_short_r5_signPtr =
+  late final _OQS_SIG_mqom_mqom3_cat3_gf16_fast_ot_signPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -15643,9 +17165,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_mqom_mqom2_cat3_gf16_short_r5_sign');
-  late final _OQS_SIG_mqom_mqom2_cat3_gf16_short_r5_sign =
-      _OQS_SIG_mqom_mqom2_cat3_gf16_short_r5_signPtr.asFunction<
+      >('OQS_SIG_mqom_mqom3_cat3_gf16_fast_ot_sign');
+  late final _OQS_SIG_mqom_mqom3_cat3_gf16_fast_ot_sign =
+      _OQS_SIG_mqom_mqom3_cat3_gf16_fast_ot_signPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           ffi.Pointer<ffi.Size>,
@@ -15655,7 +17177,7 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_mqom_mqom2_cat3_gf16_short_r5_sign_with_ctx_str(
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat3_gf16_fast_ot_sign_with_ctx_str(
     ffi.Pointer<ffi.Uint8> signature,
     ffi.Pointer<ffi.Size> signature_len,
     ffi.Pointer<ffi.Uint8> message,
@@ -15665,7 +17187,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> secret_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_mqom_mqom2_cat3_gf16_short_r5_sign_with_ctx_str(
+      _OQS_SIG_mqom_mqom3_cat3_gf16_fast_ot_sign_with_ctx_str(
         signature,
         signature_len,
         message,
@@ -15677,7 +17199,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_mqom_mqom2_cat3_gf16_short_r5_sign_with_ctx_strPtr =
+  late final _OQS_SIG_mqom_mqom3_cat3_gf16_fast_ot_sign_with_ctx_strPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -15690,9 +17212,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_mqom_mqom2_cat3_gf16_short_r5_sign_with_ctx_str');
-  late final _OQS_SIG_mqom_mqom2_cat3_gf16_short_r5_sign_with_ctx_str =
-      _OQS_SIG_mqom_mqom2_cat3_gf16_short_r5_sign_with_ctx_strPtr.asFunction<
+      >('OQS_SIG_mqom_mqom3_cat3_gf16_fast_ot_sign_with_ctx_str');
+  late final _OQS_SIG_mqom_mqom3_cat3_gf16_fast_ot_sign_with_ctx_str =
+      _OQS_SIG_mqom_mqom3_cat3_gf16_fast_ot_sign_with_ctx_strPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           ffi.Pointer<ffi.Size>,
@@ -15704,7 +17226,7 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_mqom_mqom2_cat3_gf16_short_r5_verify(
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat3_gf16_fast_ot_verify(
     ffi.Pointer<ffi.Uint8> message,
     int message_len,
     ffi.Pointer<ffi.Uint8> signature,
@@ -15712,7 +17234,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> public_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_mqom_mqom2_cat3_gf16_short_r5_verify(
+      _OQS_SIG_mqom_mqom3_cat3_gf16_fast_ot_verify(
         message,
         message_len,
         signature,
@@ -15722,7 +17244,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_mqom_mqom2_cat3_gf16_short_r5_verifyPtr =
+  late final _OQS_SIG_mqom_mqom3_cat3_gf16_fast_ot_verifyPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -15733,9 +17255,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_mqom_mqom2_cat3_gf16_short_r5_verify');
-  late final _OQS_SIG_mqom_mqom2_cat3_gf16_short_r5_verify =
-      _OQS_SIG_mqom_mqom2_cat3_gf16_short_r5_verifyPtr.asFunction<
+      >('OQS_SIG_mqom_mqom3_cat3_gf16_fast_ot_verify');
+  late final _OQS_SIG_mqom_mqom3_cat3_gf16_fast_ot_verify =
+      _OQS_SIG_mqom_mqom3_cat3_gf16_fast_ot_verifyPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           int,
@@ -15745,7 +17267,7 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_mqom_mqom2_cat3_gf16_short_r5_verify_with_ctx_str(
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat3_gf16_fast_ot_verify_with_ctx_str(
     ffi.Pointer<ffi.Uint8> message,
     int message_len,
     ffi.Pointer<ffi.Uint8> signature,
@@ -15755,7 +17277,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> public_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_mqom_mqom2_cat3_gf16_short_r5_verify_with_ctx_str(
+      _OQS_SIG_mqom_mqom3_cat3_gf16_fast_ot_verify_with_ctx_str(
         message,
         message_len,
         signature,
@@ -15767,7 +17289,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_mqom_mqom2_cat3_gf16_short_r5_verify_with_ctx_strPtr =
+  late final _OQS_SIG_mqom_mqom3_cat3_gf16_fast_ot_verify_with_ctx_strPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -15780,9 +17302,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_mqom_mqom2_cat3_gf16_short_r5_verify_with_ctx_str');
-  late final _OQS_SIG_mqom_mqom2_cat3_gf16_short_r5_verify_with_ctx_str =
-      _OQS_SIG_mqom_mqom2_cat3_gf16_short_r5_verify_with_ctx_strPtr.asFunction<
+      >('OQS_SIG_mqom_mqom3_cat3_gf16_fast_ot_verify_with_ctx_str');
+  late final _OQS_SIG_mqom_mqom3_cat3_gf16_fast_ot_verify_with_ctx_str =
+      _OQS_SIG_mqom_mqom3_cat3_gf16_fast_ot_verify_with_ctx_strPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           int,
@@ -15794,40 +17316,40 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_mqom_mqom2_cat5_gf16_fast_r3_keypair(
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat3_gf16_short_ct_keypair(
     ffi.Pointer<ffi.Uint8> public_key,
     ffi.Pointer<ffi.Uint8> secret_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_mqom_mqom2_cat5_gf16_fast_r3_keypair(public_key, secret_key),
+      _OQS_SIG_mqom_mqom3_cat3_gf16_short_ct_keypair(public_key, secret_key),
     );
   }
 
-  late final _OQS_SIG_mqom_mqom2_cat5_gf16_fast_r3_keypairPtr =
+  late final _OQS_SIG_mqom_mqom3_cat3_gf16_short_ct_keypairPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
         >
-      >('OQS_SIG_mqom_mqom2_cat5_gf16_fast_r3_keypair');
-  late final _OQS_SIG_mqom_mqom2_cat5_gf16_fast_r3_keypair =
-      _OQS_SIG_mqom_mqom2_cat5_gf16_fast_r3_keypairPtr.asFunction<
+      >('OQS_SIG_mqom_mqom3_cat3_gf16_short_ct_keypair');
+  late final _OQS_SIG_mqom_mqom3_cat3_gf16_short_ct_keypair =
+      _OQS_SIG_mqom_mqom3_cat3_gf16_short_ct_keypairPtr.asFunction<
         int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
       >();
 
-  ffi.Pointer<OQS_SIG> OQS_SIG_mqom_mqom2_cat5_gf16_fast_r3_new() {
-    return _OQS_SIG_mqom_mqom2_cat5_gf16_fast_r3_new();
+  ffi.Pointer<OQS_SIG> OQS_SIG_mqom_mqom3_cat3_gf16_short_ct_new() {
+    return _OQS_SIG_mqom_mqom3_cat3_gf16_short_ct_new();
   }
 
-  late final _OQS_SIG_mqom_mqom2_cat5_gf16_fast_r3_newPtr =
+  late final _OQS_SIG_mqom_mqom3_cat3_gf16_short_ct_newPtr =
       _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
-        'OQS_SIG_mqom_mqom2_cat5_gf16_fast_r3_new',
+        'OQS_SIG_mqom_mqom3_cat3_gf16_short_ct_new',
       );
-  late final _OQS_SIG_mqom_mqom2_cat5_gf16_fast_r3_new =
-      _OQS_SIG_mqom_mqom2_cat5_gf16_fast_r3_newPtr.asFunction<
+  late final _OQS_SIG_mqom_mqom3_cat3_gf16_short_ct_new =
+      _OQS_SIG_mqom_mqom3_cat3_gf16_short_ct_newPtr.asFunction<
         ffi.Pointer<OQS_SIG> Function()
       >();
 
-  OQS_STATUS OQS_SIG_mqom_mqom2_cat5_gf16_fast_r3_sign(
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat3_gf16_short_ct_sign(
     ffi.Pointer<ffi.Uint8> signature,
     ffi.Pointer<ffi.Size> signature_len,
     ffi.Pointer<ffi.Uint8> message,
@@ -15835,7 +17357,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> secret_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_mqom_mqom2_cat5_gf16_fast_r3_sign(
+      _OQS_SIG_mqom_mqom3_cat3_gf16_short_ct_sign(
         signature,
         signature_len,
         message,
@@ -15845,7 +17367,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_mqom_mqom2_cat5_gf16_fast_r3_signPtr =
+  late final _OQS_SIG_mqom_mqom3_cat3_gf16_short_ct_signPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -15856,9 +17378,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_mqom_mqom2_cat5_gf16_fast_r3_sign');
-  late final _OQS_SIG_mqom_mqom2_cat5_gf16_fast_r3_sign =
-      _OQS_SIG_mqom_mqom2_cat5_gf16_fast_r3_signPtr.asFunction<
+      >('OQS_SIG_mqom_mqom3_cat3_gf16_short_ct_sign');
+  late final _OQS_SIG_mqom_mqom3_cat3_gf16_short_ct_sign =
+      _OQS_SIG_mqom_mqom3_cat3_gf16_short_ct_signPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           ffi.Pointer<ffi.Size>,
@@ -15868,7 +17390,7 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_mqom_mqom2_cat5_gf16_fast_r3_sign_with_ctx_str(
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat3_gf16_short_ct_sign_with_ctx_str(
     ffi.Pointer<ffi.Uint8> signature,
     ffi.Pointer<ffi.Size> signature_len,
     ffi.Pointer<ffi.Uint8> message,
@@ -15878,7 +17400,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> secret_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_mqom_mqom2_cat5_gf16_fast_r3_sign_with_ctx_str(
+      _OQS_SIG_mqom_mqom3_cat3_gf16_short_ct_sign_with_ctx_str(
         signature,
         signature_len,
         message,
@@ -15890,7 +17412,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_mqom_mqom2_cat5_gf16_fast_r3_sign_with_ctx_strPtr =
+  late final _OQS_SIG_mqom_mqom3_cat3_gf16_short_ct_sign_with_ctx_strPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -15903,9 +17425,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_mqom_mqom2_cat5_gf16_fast_r3_sign_with_ctx_str');
-  late final _OQS_SIG_mqom_mqom2_cat5_gf16_fast_r3_sign_with_ctx_str =
-      _OQS_SIG_mqom_mqom2_cat5_gf16_fast_r3_sign_with_ctx_strPtr.asFunction<
+      >('OQS_SIG_mqom_mqom3_cat3_gf16_short_ct_sign_with_ctx_str');
+  late final _OQS_SIG_mqom_mqom3_cat3_gf16_short_ct_sign_with_ctx_str =
+      _OQS_SIG_mqom_mqom3_cat3_gf16_short_ct_sign_with_ctx_strPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           ffi.Pointer<ffi.Size>,
@@ -15917,7 +17439,7 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_mqom_mqom2_cat5_gf16_fast_r3_verify(
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat3_gf16_short_ct_verify(
     ffi.Pointer<ffi.Uint8> message,
     int message_len,
     ffi.Pointer<ffi.Uint8> signature,
@@ -15925,7 +17447,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> public_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_mqom_mqom2_cat5_gf16_fast_r3_verify(
+      _OQS_SIG_mqom_mqom3_cat3_gf16_short_ct_verify(
         message,
         message_len,
         signature,
@@ -15935,7 +17457,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_mqom_mqom2_cat5_gf16_fast_r3_verifyPtr =
+  late final _OQS_SIG_mqom_mqom3_cat3_gf16_short_ct_verifyPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -15946,9 +17468,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_mqom_mqom2_cat5_gf16_fast_r3_verify');
-  late final _OQS_SIG_mqom_mqom2_cat5_gf16_fast_r3_verify =
-      _OQS_SIG_mqom_mqom2_cat5_gf16_fast_r3_verifyPtr.asFunction<
+      >('OQS_SIG_mqom_mqom3_cat3_gf16_short_ct_verify');
+  late final _OQS_SIG_mqom_mqom3_cat3_gf16_short_ct_verify =
+      _OQS_SIG_mqom_mqom3_cat3_gf16_short_ct_verifyPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           int,
@@ -15958,7 +17480,7 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_mqom_mqom2_cat5_gf16_fast_r3_verify_with_ctx_str(
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat3_gf16_short_ct_verify_with_ctx_str(
     ffi.Pointer<ffi.Uint8> message,
     int message_len,
     ffi.Pointer<ffi.Uint8> signature,
@@ -15968,7 +17490,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> public_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_mqom_mqom2_cat5_gf16_fast_r3_verify_with_ctx_str(
+      _OQS_SIG_mqom_mqom3_cat3_gf16_short_ct_verify_with_ctx_str(
         message,
         message_len,
         signature,
@@ -15980,7 +17502,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_mqom_mqom2_cat5_gf16_fast_r3_verify_with_ctx_strPtr =
+  late final _OQS_SIG_mqom_mqom3_cat3_gf16_short_ct_verify_with_ctx_strPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -15993,9 +17515,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_mqom_mqom2_cat5_gf16_fast_r3_verify_with_ctx_str');
-  late final _OQS_SIG_mqom_mqom2_cat5_gf16_fast_r3_verify_with_ctx_str =
-      _OQS_SIG_mqom_mqom2_cat5_gf16_fast_r3_verify_with_ctx_strPtr.asFunction<
+      >('OQS_SIG_mqom_mqom3_cat3_gf16_short_ct_verify_with_ctx_str');
+  late final _OQS_SIG_mqom_mqom3_cat3_gf16_short_ct_verify_with_ctx_str =
+      _OQS_SIG_mqom_mqom3_cat3_gf16_short_ct_verify_with_ctx_strPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           int,
@@ -16007,40 +17529,40 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_mqom_mqom2_cat5_gf16_fast_r5_keypair(
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat3_gf16_short_ot_keypair(
     ffi.Pointer<ffi.Uint8> public_key,
     ffi.Pointer<ffi.Uint8> secret_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_mqom_mqom2_cat5_gf16_fast_r5_keypair(public_key, secret_key),
+      _OQS_SIG_mqom_mqom3_cat3_gf16_short_ot_keypair(public_key, secret_key),
     );
   }
 
-  late final _OQS_SIG_mqom_mqom2_cat5_gf16_fast_r5_keypairPtr =
+  late final _OQS_SIG_mqom_mqom3_cat3_gf16_short_ot_keypairPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
         >
-      >('OQS_SIG_mqom_mqom2_cat5_gf16_fast_r5_keypair');
-  late final _OQS_SIG_mqom_mqom2_cat5_gf16_fast_r5_keypair =
-      _OQS_SIG_mqom_mqom2_cat5_gf16_fast_r5_keypairPtr.asFunction<
+      >('OQS_SIG_mqom_mqom3_cat3_gf16_short_ot_keypair');
+  late final _OQS_SIG_mqom_mqom3_cat3_gf16_short_ot_keypair =
+      _OQS_SIG_mqom_mqom3_cat3_gf16_short_ot_keypairPtr.asFunction<
         int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
       >();
 
-  ffi.Pointer<OQS_SIG> OQS_SIG_mqom_mqom2_cat5_gf16_fast_r5_new() {
-    return _OQS_SIG_mqom_mqom2_cat5_gf16_fast_r5_new();
+  ffi.Pointer<OQS_SIG> OQS_SIG_mqom_mqom3_cat3_gf16_short_ot_new() {
+    return _OQS_SIG_mqom_mqom3_cat3_gf16_short_ot_new();
   }
 
-  late final _OQS_SIG_mqom_mqom2_cat5_gf16_fast_r5_newPtr =
+  late final _OQS_SIG_mqom_mqom3_cat3_gf16_short_ot_newPtr =
       _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
-        'OQS_SIG_mqom_mqom2_cat5_gf16_fast_r5_new',
+        'OQS_SIG_mqom_mqom3_cat3_gf16_short_ot_new',
       );
-  late final _OQS_SIG_mqom_mqom2_cat5_gf16_fast_r5_new =
-      _OQS_SIG_mqom_mqom2_cat5_gf16_fast_r5_newPtr.asFunction<
+  late final _OQS_SIG_mqom_mqom3_cat3_gf16_short_ot_new =
+      _OQS_SIG_mqom_mqom3_cat3_gf16_short_ot_newPtr.asFunction<
         ffi.Pointer<OQS_SIG> Function()
       >();
 
-  OQS_STATUS OQS_SIG_mqom_mqom2_cat5_gf16_fast_r5_sign(
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat3_gf16_short_ot_sign(
     ffi.Pointer<ffi.Uint8> signature,
     ffi.Pointer<ffi.Size> signature_len,
     ffi.Pointer<ffi.Uint8> message,
@@ -16048,7 +17570,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> secret_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_mqom_mqom2_cat5_gf16_fast_r5_sign(
+      _OQS_SIG_mqom_mqom3_cat3_gf16_short_ot_sign(
         signature,
         signature_len,
         message,
@@ -16058,7 +17580,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_mqom_mqom2_cat5_gf16_fast_r5_signPtr =
+  late final _OQS_SIG_mqom_mqom3_cat3_gf16_short_ot_signPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -16069,9 +17591,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_mqom_mqom2_cat5_gf16_fast_r5_sign');
-  late final _OQS_SIG_mqom_mqom2_cat5_gf16_fast_r5_sign =
-      _OQS_SIG_mqom_mqom2_cat5_gf16_fast_r5_signPtr.asFunction<
+      >('OQS_SIG_mqom_mqom3_cat3_gf16_short_ot_sign');
+  late final _OQS_SIG_mqom_mqom3_cat3_gf16_short_ot_sign =
+      _OQS_SIG_mqom_mqom3_cat3_gf16_short_ot_signPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           ffi.Pointer<ffi.Size>,
@@ -16081,7 +17603,7 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_mqom_mqom2_cat5_gf16_fast_r5_sign_with_ctx_str(
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat3_gf16_short_ot_sign_with_ctx_str(
     ffi.Pointer<ffi.Uint8> signature,
     ffi.Pointer<ffi.Size> signature_len,
     ffi.Pointer<ffi.Uint8> message,
@@ -16091,7 +17613,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> secret_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_mqom_mqom2_cat5_gf16_fast_r5_sign_with_ctx_str(
+      _OQS_SIG_mqom_mqom3_cat3_gf16_short_ot_sign_with_ctx_str(
         signature,
         signature_len,
         message,
@@ -16103,7 +17625,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_mqom_mqom2_cat5_gf16_fast_r5_sign_with_ctx_strPtr =
+  late final _OQS_SIG_mqom_mqom3_cat3_gf16_short_ot_sign_with_ctx_strPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -16116,9 +17638,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_mqom_mqom2_cat5_gf16_fast_r5_sign_with_ctx_str');
-  late final _OQS_SIG_mqom_mqom2_cat5_gf16_fast_r5_sign_with_ctx_str =
-      _OQS_SIG_mqom_mqom2_cat5_gf16_fast_r5_sign_with_ctx_strPtr.asFunction<
+      >('OQS_SIG_mqom_mqom3_cat3_gf16_short_ot_sign_with_ctx_str');
+  late final _OQS_SIG_mqom_mqom3_cat3_gf16_short_ot_sign_with_ctx_str =
+      _OQS_SIG_mqom_mqom3_cat3_gf16_short_ot_sign_with_ctx_strPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           ffi.Pointer<ffi.Size>,
@@ -16130,7 +17652,7 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_mqom_mqom2_cat5_gf16_fast_r5_verify(
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat3_gf16_short_ot_verify(
     ffi.Pointer<ffi.Uint8> message,
     int message_len,
     ffi.Pointer<ffi.Uint8> signature,
@@ -16138,7 +17660,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> public_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_mqom_mqom2_cat5_gf16_fast_r5_verify(
+      _OQS_SIG_mqom_mqom3_cat3_gf16_short_ot_verify(
         message,
         message_len,
         signature,
@@ -16148,7 +17670,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_mqom_mqom2_cat5_gf16_fast_r5_verifyPtr =
+  late final _OQS_SIG_mqom_mqom3_cat3_gf16_short_ot_verifyPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -16159,9 +17681,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_mqom_mqom2_cat5_gf16_fast_r5_verify');
-  late final _OQS_SIG_mqom_mqom2_cat5_gf16_fast_r5_verify =
-      _OQS_SIG_mqom_mqom2_cat5_gf16_fast_r5_verifyPtr.asFunction<
+      >('OQS_SIG_mqom_mqom3_cat3_gf16_short_ot_verify');
+  late final _OQS_SIG_mqom_mqom3_cat3_gf16_short_ot_verify =
+      _OQS_SIG_mqom_mqom3_cat3_gf16_short_ot_verifyPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           int,
@@ -16171,7 +17693,7 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_mqom_mqom2_cat5_gf16_fast_r5_verify_with_ctx_str(
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat3_gf16_short_ot_verify_with_ctx_str(
     ffi.Pointer<ffi.Uint8> message,
     int message_len,
     ffi.Pointer<ffi.Uint8> signature,
@@ -16181,7 +17703,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> public_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_mqom_mqom2_cat5_gf16_fast_r5_verify_with_ctx_str(
+      _OQS_SIG_mqom_mqom3_cat3_gf16_short_ot_verify_with_ctx_str(
         message,
         message_len,
         signature,
@@ -16193,7 +17715,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_mqom_mqom2_cat5_gf16_fast_r5_verify_with_ctx_strPtr =
+  late final _OQS_SIG_mqom_mqom3_cat3_gf16_short_ot_verify_with_ctx_strPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -16206,9 +17728,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_mqom_mqom2_cat5_gf16_fast_r5_verify_with_ctx_str');
-  late final _OQS_SIG_mqom_mqom2_cat5_gf16_fast_r5_verify_with_ctx_str =
-      _OQS_SIG_mqom_mqom2_cat5_gf16_fast_r5_verify_with_ctx_strPtr.asFunction<
+      >('OQS_SIG_mqom_mqom3_cat3_gf16_short_ot_verify_with_ctx_str');
+  late final _OQS_SIG_mqom_mqom3_cat3_gf16_short_ot_verify_with_ctx_str =
+      _OQS_SIG_mqom_mqom3_cat3_gf16_short_ot_verify_with_ctx_strPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           int,
@@ -16220,40 +17742,40 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_mqom_mqom2_cat5_gf16_short_r3_keypair(
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat3_gf2_shorter_ct_keypair(
     ffi.Pointer<ffi.Uint8> public_key,
     ffi.Pointer<ffi.Uint8> secret_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_mqom_mqom2_cat5_gf16_short_r3_keypair(public_key, secret_key),
+      _OQS_SIG_mqom_mqom3_cat3_gf2_shorter_ct_keypair(public_key, secret_key),
     );
   }
 
-  late final _OQS_SIG_mqom_mqom2_cat5_gf16_short_r3_keypairPtr =
+  late final _OQS_SIG_mqom_mqom3_cat3_gf2_shorter_ct_keypairPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
         >
-      >('OQS_SIG_mqom_mqom2_cat5_gf16_short_r3_keypair');
-  late final _OQS_SIG_mqom_mqom2_cat5_gf16_short_r3_keypair =
-      _OQS_SIG_mqom_mqom2_cat5_gf16_short_r3_keypairPtr.asFunction<
+      >('OQS_SIG_mqom_mqom3_cat3_gf2_shorter_ct_keypair');
+  late final _OQS_SIG_mqom_mqom3_cat3_gf2_shorter_ct_keypair =
+      _OQS_SIG_mqom_mqom3_cat3_gf2_shorter_ct_keypairPtr.asFunction<
         int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
       >();
 
-  ffi.Pointer<OQS_SIG> OQS_SIG_mqom_mqom2_cat5_gf16_short_r3_new() {
-    return _OQS_SIG_mqom_mqom2_cat5_gf16_short_r3_new();
+  ffi.Pointer<OQS_SIG> OQS_SIG_mqom_mqom3_cat3_gf2_shorter_ct_new() {
+    return _OQS_SIG_mqom_mqom3_cat3_gf2_shorter_ct_new();
   }
 
-  late final _OQS_SIG_mqom_mqom2_cat5_gf16_short_r3_newPtr =
+  late final _OQS_SIG_mqom_mqom3_cat3_gf2_shorter_ct_newPtr =
       _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
-        'OQS_SIG_mqom_mqom2_cat5_gf16_short_r3_new',
+        'OQS_SIG_mqom_mqom3_cat3_gf2_shorter_ct_new',
       );
-  late final _OQS_SIG_mqom_mqom2_cat5_gf16_short_r3_new =
-      _OQS_SIG_mqom_mqom2_cat5_gf16_short_r3_newPtr.asFunction<
+  late final _OQS_SIG_mqom_mqom3_cat3_gf2_shorter_ct_new =
+      _OQS_SIG_mqom_mqom3_cat3_gf2_shorter_ct_newPtr.asFunction<
         ffi.Pointer<OQS_SIG> Function()
       >();
 
-  OQS_STATUS OQS_SIG_mqom_mqom2_cat5_gf16_short_r3_sign(
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat3_gf2_shorter_ct_sign(
     ffi.Pointer<ffi.Uint8> signature,
     ffi.Pointer<ffi.Size> signature_len,
     ffi.Pointer<ffi.Uint8> message,
@@ -16261,7 +17783,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> secret_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_mqom_mqom2_cat5_gf16_short_r3_sign(
+      _OQS_SIG_mqom_mqom3_cat3_gf2_shorter_ct_sign(
         signature,
         signature_len,
         message,
@@ -16271,7 +17793,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_mqom_mqom2_cat5_gf16_short_r3_signPtr =
+  late final _OQS_SIG_mqom_mqom3_cat3_gf2_shorter_ct_signPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -16282,9 +17804,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_mqom_mqom2_cat5_gf16_short_r3_sign');
-  late final _OQS_SIG_mqom_mqom2_cat5_gf16_short_r3_sign =
-      _OQS_SIG_mqom_mqom2_cat5_gf16_short_r3_signPtr.asFunction<
+      >('OQS_SIG_mqom_mqom3_cat3_gf2_shorter_ct_sign');
+  late final _OQS_SIG_mqom_mqom3_cat3_gf2_shorter_ct_sign =
+      _OQS_SIG_mqom_mqom3_cat3_gf2_shorter_ct_signPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           ffi.Pointer<ffi.Size>,
@@ -16294,7 +17816,7 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_mqom_mqom2_cat5_gf16_short_r3_sign_with_ctx_str(
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat3_gf2_shorter_ct_sign_with_ctx_str(
     ffi.Pointer<ffi.Uint8> signature,
     ffi.Pointer<ffi.Size> signature_len,
     ffi.Pointer<ffi.Uint8> message,
@@ -16304,7 +17826,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> secret_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_mqom_mqom2_cat5_gf16_short_r3_sign_with_ctx_str(
+      _OQS_SIG_mqom_mqom3_cat3_gf2_shorter_ct_sign_with_ctx_str(
         signature,
         signature_len,
         message,
@@ -16316,7 +17838,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_mqom_mqom2_cat5_gf16_short_r3_sign_with_ctx_strPtr =
+  late final _OQS_SIG_mqom_mqom3_cat3_gf2_shorter_ct_sign_with_ctx_strPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -16329,9 +17851,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_mqom_mqom2_cat5_gf16_short_r3_sign_with_ctx_str');
-  late final _OQS_SIG_mqom_mqom2_cat5_gf16_short_r3_sign_with_ctx_str =
-      _OQS_SIG_mqom_mqom2_cat5_gf16_short_r3_sign_with_ctx_strPtr.asFunction<
+      >('OQS_SIG_mqom_mqom3_cat3_gf2_shorter_ct_sign_with_ctx_str');
+  late final _OQS_SIG_mqom_mqom3_cat3_gf2_shorter_ct_sign_with_ctx_str =
+      _OQS_SIG_mqom_mqom3_cat3_gf2_shorter_ct_sign_with_ctx_strPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           ffi.Pointer<ffi.Size>,
@@ -16343,7 +17865,7 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_mqom_mqom2_cat5_gf16_short_r3_verify(
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat3_gf2_shorter_ct_verify(
     ffi.Pointer<ffi.Uint8> message,
     int message_len,
     ffi.Pointer<ffi.Uint8> signature,
@@ -16351,7 +17873,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> public_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_mqom_mqom2_cat5_gf16_short_r3_verify(
+      _OQS_SIG_mqom_mqom3_cat3_gf2_shorter_ct_verify(
         message,
         message_len,
         signature,
@@ -16361,7 +17883,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_mqom_mqom2_cat5_gf16_short_r3_verifyPtr =
+  late final _OQS_SIG_mqom_mqom3_cat3_gf2_shorter_ct_verifyPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -16372,9 +17894,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_mqom_mqom2_cat5_gf16_short_r3_verify');
-  late final _OQS_SIG_mqom_mqom2_cat5_gf16_short_r3_verify =
-      _OQS_SIG_mqom_mqom2_cat5_gf16_short_r3_verifyPtr.asFunction<
+      >('OQS_SIG_mqom_mqom3_cat3_gf2_shorter_ct_verify');
+  late final _OQS_SIG_mqom_mqom3_cat3_gf2_shorter_ct_verify =
+      _OQS_SIG_mqom_mqom3_cat3_gf2_shorter_ct_verifyPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           int,
@@ -16384,7 +17906,7 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_mqom_mqom2_cat5_gf16_short_r3_verify_with_ctx_str(
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat3_gf2_shorter_ct_verify_with_ctx_str(
     ffi.Pointer<ffi.Uint8> message,
     int message_len,
     ffi.Pointer<ffi.Uint8> signature,
@@ -16394,7 +17916,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> public_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_mqom_mqom2_cat5_gf16_short_r3_verify_with_ctx_str(
+      _OQS_SIG_mqom_mqom3_cat3_gf2_shorter_ct_verify_with_ctx_str(
         message,
         message_len,
         signature,
@@ -16406,7 +17928,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_mqom_mqom2_cat5_gf16_short_r3_verify_with_ctx_strPtr =
+  late final _OQS_SIG_mqom_mqom3_cat3_gf2_shorter_ct_verify_with_ctx_strPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -16419,9 +17941,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_mqom_mqom2_cat5_gf16_short_r3_verify_with_ctx_str');
-  late final _OQS_SIG_mqom_mqom2_cat5_gf16_short_r3_verify_with_ctx_str =
-      _OQS_SIG_mqom_mqom2_cat5_gf16_short_r3_verify_with_ctx_strPtr.asFunction<
+      >('OQS_SIG_mqom_mqom3_cat3_gf2_shorter_ct_verify_with_ctx_str');
+  late final _OQS_SIG_mqom_mqom3_cat3_gf2_shorter_ct_verify_with_ctx_str =
+      _OQS_SIG_mqom_mqom3_cat3_gf2_shorter_ct_verify_with_ctx_strPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           int,
@@ -16433,40 +17955,40 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_mqom_mqom2_cat5_gf16_short_r5_keypair(
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat3_gf2_shorter_ot_keypair(
     ffi.Pointer<ffi.Uint8> public_key,
     ffi.Pointer<ffi.Uint8> secret_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_mqom_mqom2_cat5_gf16_short_r5_keypair(public_key, secret_key),
+      _OQS_SIG_mqom_mqom3_cat3_gf2_shorter_ot_keypair(public_key, secret_key),
     );
   }
 
-  late final _OQS_SIG_mqom_mqom2_cat5_gf16_short_r5_keypairPtr =
+  late final _OQS_SIG_mqom_mqom3_cat3_gf2_shorter_ot_keypairPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
         >
-      >('OQS_SIG_mqom_mqom2_cat5_gf16_short_r5_keypair');
-  late final _OQS_SIG_mqom_mqom2_cat5_gf16_short_r5_keypair =
-      _OQS_SIG_mqom_mqom2_cat5_gf16_short_r5_keypairPtr.asFunction<
+      >('OQS_SIG_mqom_mqom3_cat3_gf2_shorter_ot_keypair');
+  late final _OQS_SIG_mqom_mqom3_cat3_gf2_shorter_ot_keypair =
+      _OQS_SIG_mqom_mqom3_cat3_gf2_shorter_ot_keypairPtr.asFunction<
         int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
       >();
 
-  ffi.Pointer<OQS_SIG> OQS_SIG_mqom_mqom2_cat5_gf16_short_r5_new() {
-    return _OQS_SIG_mqom_mqom2_cat5_gf16_short_r5_new();
+  ffi.Pointer<OQS_SIG> OQS_SIG_mqom_mqom3_cat3_gf2_shorter_ot_new() {
+    return _OQS_SIG_mqom_mqom3_cat3_gf2_shorter_ot_new();
   }
 
-  late final _OQS_SIG_mqom_mqom2_cat5_gf16_short_r5_newPtr =
+  late final _OQS_SIG_mqom_mqom3_cat3_gf2_shorter_ot_newPtr =
       _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
-        'OQS_SIG_mqom_mqom2_cat5_gf16_short_r5_new',
+        'OQS_SIG_mqom_mqom3_cat3_gf2_shorter_ot_new',
       );
-  late final _OQS_SIG_mqom_mqom2_cat5_gf16_short_r5_new =
-      _OQS_SIG_mqom_mqom2_cat5_gf16_short_r5_newPtr.asFunction<
+  late final _OQS_SIG_mqom_mqom3_cat3_gf2_shorter_ot_new =
+      _OQS_SIG_mqom_mqom3_cat3_gf2_shorter_ot_newPtr.asFunction<
         ffi.Pointer<OQS_SIG> Function()
       >();
 
-  OQS_STATUS OQS_SIG_mqom_mqom2_cat5_gf16_short_r5_sign(
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat3_gf2_shorter_ot_sign(
     ffi.Pointer<ffi.Uint8> signature,
     ffi.Pointer<ffi.Size> signature_len,
     ffi.Pointer<ffi.Uint8> message,
@@ -16474,7 +17996,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> secret_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_mqom_mqom2_cat5_gf16_short_r5_sign(
+      _OQS_SIG_mqom_mqom3_cat3_gf2_shorter_ot_sign(
         signature,
         signature_len,
         message,
@@ -16484,7 +18006,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_mqom_mqom2_cat5_gf16_short_r5_signPtr =
+  late final _OQS_SIG_mqom_mqom3_cat3_gf2_shorter_ot_signPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -16495,9 +18017,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_mqom_mqom2_cat5_gf16_short_r5_sign');
-  late final _OQS_SIG_mqom_mqom2_cat5_gf16_short_r5_sign =
-      _OQS_SIG_mqom_mqom2_cat5_gf16_short_r5_signPtr.asFunction<
+      >('OQS_SIG_mqom_mqom3_cat3_gf2_shorter_ot_sign');
+  late final _OQS_SIG_mqom_mqom3_cat3_gf2_shorter_ot_sign =
+      _OQS_SIG_mqom_mqom3_cat3_gf2_shorter_ot_signPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           ffi.Pointer<ffi.Size>,
@@ -16507,7 +18029,7 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_mqom_mqom2_cat5_gf16_short_r5_sign_with_ctx_str(
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat3_gf2_shorter_ot_sign_with_ctx_str(
     ffi.Pointer<ffi.Uint8> signature,
     ffi.Pointer<ffi.Size> signature_len,
     ffi.Pointer<ffi.Uint8> message,
@@ -16517,7 +18039,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> secret_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_mqom_mqom2_cat5_gf16_short_r5_sign_with_ctx_str(
+      _OQS_SIG_mqom_mqom3_cat3_gf2_shorter_ot_sign_with_ctx_str(
         signature,
         signature_len,
         message,
@@ -16529,7 +18051,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_mqom_mqom2_cat5_gf16_short_r5_sign_with_ctx_strPtr =
+  late final _OQS_SIG_mqom_mqom3_cat3_gf2_shorter_ot_sign_with_ctx_strPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -16542,9 +18064,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_mqom_mqom2_cat5_gf16_short_r5_sign_with_ctx_str');
-  late final _OQS_SIG_mqom_mqom2_cat5_gf16_short_r5_sign_with_ctx_str =
-      _OQS_SIG_mqom_mqom2_cat5_gf16_short_r5_sign_with_ctx_strPtr.asFunction<
+      >('OQS_SIG_mqom_mqom3_cat3_gf2_shorter_ot_sign_with_ctx_str');
+  late final _OQS_SIG_mqom_mqom3_cat3_gf2_shorter_ot_sign_with_ctx_str =
+      _OQS_SIG_mqom_mqom3_cat3_gf2_shorter_ot_sign_with_ctx_strPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           ffi.Pointer<ffi.Size>,
@@ -16556,7 +18078,7 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_mqom_mqom2_cat5_gf16_short_r5_verify(
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat3_gf2_shorter_ot_verify(
     ffi.Pointer<ffi.Uint8> message,
     int message_len,
     ffi.Pointer<ffi.Uint8> signature,
@@ -16564,7 +18086,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> public_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_mqom_mqom2_cat5_gf16_short_r5_verify(
+      _OQS_SIG_mqom_mqom3_cat3_gf2_shorter_ot_verify(
         message,
         message_len,
         signature,
@@ -16574,7 +18096,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_mqom_mqom2_cat5_gf16_short_r5_verifyPtr =
+  late final _OQS_SIG_mqom_mqom3_cat3_gf2_shorter_ot_verifyPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -16585,9 +18107,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_mqom_mqom2_cat5_gf16_short_r5_verify');
-  late final _OQS_SIG_mqom_mqom2_cat5_gf16_short_r5_verify =
-      _OQS_SIG_mqom_mqom2_cat5_gf16_short_r5_verifyPtr.asFunction<
+      >('OQS_SIG_mqom_mqom3_cat3_gf2_shorter_ot_verify');
+  late final _OQS_SIG_mqom_mqom3_cat3_gf2_shorter_ot_verify =
+      _OQS_SIG_mqom_mqom3_cat3_gf2_shorter_ot_verifyPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           int,
@@ -16597,7 +18119,7 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_mqom_mqom2_cat5_gf16_short_r5_verify_with_ctx_str(
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat3_gf2_shorter_ot_verify_with_ctx_str(
     ffi.Pointer<ffi.Uint8> message,
     int message_len,
     ffi.Pointer<ffi.Uint8> signature,
@@ -16607,7 +18129,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> public_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_mqom_mqom2_cat5_gf16_short_r5_verify_with_ctx_str(
+      _OQS_SIG_mqom_mqom3_cat3_gf2_shorter_ot_verify_with_ctx_str(
         message,
         message_len,
         signature,
@@ -16619,7 +18141,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_mqom_mqom2_cat5_gf16_short_r5_verify_with_ctx_strPtr =
+  late final _OQS_SIG_mqom_mqom3_cat3_gf2_shorter_ot_verify_with_ctx_strPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -16632,9 +18154,1287 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_mqom_mqom2_cat5_gf16_short_r5_verify_with_ctx_str');
-  late final _OQS_SIG_mqom_mqom2_cat5_gf16_short_r5_verify_with_ctx_str =
-      _OQS_SIG_mqom_mqom2_cat5_gf16_short_r5_verify_with_ctx_strPtr.asFunction<
+      >('OQS_SIG_mqom_mqom3_cat3_gf2_shorter_ot_verify_with_ctx_str');
+  late final _OQS_SIG_mqom_mqom3_cat3_gf2_shorter_ot_verify_with_ctx_str =
+      _OQS_SIG_mqom_mqom3_cat3_gf2_shorter_ot_verify_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat5_gf16_fast_ct_keypair(
+    ffi.Pointer<ffi.Uint8> public_key,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_mqom_mqom3_cat5_gf16_fast_ct_keypair(public_key, secret_key),
+    );
+  }
+
+  late final _OQS_SIG_mqom_mqom3_cat5_gf16_fast_ct_keypairPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+        >
+      >('OQS_SIG_mqom_mqom3_cat5_gf16_fast_ct_keypair');
+  late final _OQS_SIG_mqom_mqom3_cat5_gf16_fast_ct_keypair =
+      _OQS_SIG_mqom_mqom3_cat5_gf16_fast_ct_keypairPtr.asFunction<
+        int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+      >();
+
+  ffi.Pointer<OQS_SIG> OQS_SIG_mqom_mqom3_cat5_gf16_fast_ct_new() {
+    return _OQS_SIG_mqom_mqom3_cat5_gf16_fast_ct_new();
+  }
+
+  late final _OQS_SIG_mqom_mqom3_cat5_gf16_fast_ct_newPtr =
+      _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
+        'OQS_SIG_mqom_mqom3_cat5_gf16_fast_ct_new',
+      );
+  late final _OQS_SIG_mqom_mqom3_cat5_gf16_fast_ct_new =
+      _OQS_SIG_mqom_mqom3_cat5_gf16_fast_ct_newPtr.asFunction<
+        ffi.Pointer<OQS_SIG> Function()
+      >();
+
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat5_gf16_fast_ct_sign(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_mqom_mqom3_cat5_gf16_fast_ct_sign(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_mqom_mqom3_cat5_gf16_fast_ct_signPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_mqom_mqom3_cat5_gf16_fast_ct_sign');
+  late final _OQS_SIG_mqom_mqom3_cat5_gf16_fast_ct_sign =
+      _OQS_SIG_mqom_mqom3_cat5_gf16_fast_ct_signPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat5_gf16_fast_ct_sign_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_mqom_mqom3_cat5_gf16_fast_ct_sign_with_ctx_str(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        ctx,
+        ctxlen,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_mqom_mqom3_cat5_gf16_fast_ct_sign_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_mqom_mqom3_cat5_gf16_fast_ct_sign_with_ctx_str');
+  late final _OQS_SIG_mqom_mqom3_cat5_gf16_fast_ct_sign_with_ctx_str =
+      _OQS_SIG_mqom_mqom3_cat5_gf16_fast_ct_sign_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat5_gf16_fast_ct_verify(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_mqom_mqom3_cat5_gf16_fast_ct_verify(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_mqom_mqom3_cat5_gf16_fast_ct_verifyPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_mqom_mqom3_cat5_gf16_fast_ct_verify');
+  late final _OQS_SIG_mqom_mqom3_cat5_gf16_fast_ct_verify =
+      _OQS_SIG_mqom_mqom3_cat5_gf16_fast_ct_verifyPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat5_gf16_fast_ct_verify_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_mqom_mqom3_cat5_gf16_fast_ct_verify_with_ctx_str(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        ctx,
+        ctxlen,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_mqom_mqom3_cat5_gf16_fast_ct_verify_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_mqom_mqom3_cat5_gf16_fast_ct_verify_with_ctx_str');
+  late final _OQS_SIG_mqom_mqom3_cat5_gf16_fast_ct_verify_with_ctx_str =
+      _OQS_SIG_mqom_mqom3_cat5_gf16_fast_ct_verify_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat5_gf16_fast_ot_keypair(
+    ffi.Pointer<ffi.Uint8> public_key,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_mqom_mqom3_cat5_gf16_fast_ot_keypair(public_key, secret_key),
+    );
+  }
+
+  late final _OQS_SIG_mqom_mqom3_cat5_gf16_fast_ot_keypairPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+        >
+      >('OQS_SIG_mqom_mqom3_cat5_gf16_fast_ot_keypair');
+  late final _OQS_SIG_mqom_mqom3_cat5_gf16_fast_ot_keypair =
+      _OQS_SIG_mqom_mqom3_cat5_gf16_fast_ot_keypairPtr.asFunction<
+        int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+      >();
+
+  ffi.Pointer<OQS_SIG> OQS_SIG_mqom_mqom3_cat5_gf16_fast_ot_new() {
+    return _OQS_SIG_mqom_mqom3_cat5_gf16_fast_ot_new();
+  }
+
+  late final _OQS_SIG_mqom_mqom3_cat5_gf16_fast_ot_newPtr =
+      _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
+        'OQS_SIG_mqom_mqom3_cat5_gf16_fast_ot_new',
+      );
+  late final _OQS_SIG_mqom_mqom3_cat5_gf16_fast_ot_new =
+      _OQS_SIG_mqom_mqom3_cat5_gf16_fast_ot_newPtr.asFunction<
+        ffi.Pointer<OQS_SIG> Function()
+      >();
+
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat5_gf16_fast_ot_sign(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_mqom_mqom3_cat5_gf16_fast_ot_sign(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_mqom_mqom3_cat5_gf16_fast_ot_signPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_mqom_mqom3_cat5_gf16_fast_ot_sign');
+  late final _OQS_SIG_mqom_mqom3_cat5_gf16_fast_ot_sign =
+      _OQS_SIG_mqom_mqom3_cat5_gf16_fast_ot_signPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat5_gf16_fast_ot_sign_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_mqom_mqom3_cat5_gf16_fast_ot_sign_with_ctx_str(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        ctx,
+        ctxlen,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_mqom_mqom3_cat5_gf16_fast_ot_sign_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_mqom_mqom3_cat5_gf16_fast_ot_sign_with_ctx_str');
+  late final _OQS_SIG_mqom_mqom3_cat5_gf16_fast_ot_sign_with_ctx_str =
+      _OQS_SIG_mqom_mqom3_cat5_gf16_fast_ot_sign_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat5_gf16_fast_ot_verify(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_mqom_mqom3_cat5_gf16_fast_ot_verify(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_mqom_mqom3_cat5_gf16_fast_ot_verifyPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_mqom_mqom3_cat5_gf16_fast_ot_verify');
+  late final _OQS_SIG_mqom_mqom3_cat5_gf16_fast_ot_verify =
+      _OQS_SIG_mqom_mqom3_cat5_gf16_fast_ot_verifyPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat5_gf16_fast_ot_verify_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_mqom_mqom3_cat5_gf16_fast_ot_verify_with_ctx_str(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        ctx,
+        ctxlen,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_mqom_mqom3_cat5_gf16_fast_ot_verify_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_mqom_mqom3_cat5_gf16_fast_ot_verify_with_ctx_str');
+  late final _OQS_SIG_mqom_mqom3_cat5_gf16_fast_ot_verify_with_ctx_str =
+      _OQS_SIG_mqom_mqom3_cat5_gf16_fast_ot_verify_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat5_gf16_short_ct_keypair(
+    ffi.Pointer<ffi.Uint8> public_key,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_mqom_mqom3_cat5_gf16_short_ct_keypair(public_key, secret_key),
+    );
+  }
+
+  late final _OQS_SIG_mqom_mqom3_cat5_gf16_short_ct_keypairPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+        >
+      >('OQS_SIG_mqom_mqom3_cat5_gf16_short_ct_keypair');
+  late final _OQS_SIG_mqom_mqom3_cat5_gf16_short_ct_keypair =
+      _OQS_SIG_mqom_mqom3_cat5_gf16_short_ct_keypairPtr.asFunction<
+        int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+      >();
+
+  ffi.Pointer<OQS_SIG> OQS_SIG_mqom_mqom3_cat5_gf16_short_ct_new() {
+    return _OQS_SIG_mqom_mqom3_cat5_gf16_short_ct_new();
+  }
+
+  late final _OQS_SIG_mqom_mqom3_cat5_gf16_short_ct_newPtr =
+      _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
+        'OQS_SIG_mqom_mqom3_cat5_gf16_short_ct_new',
+      );
+  late final _OQS_SIG_mqom_mqom3_cat5_gf16_short_ct_new =
+      _OQS_SIG_mqom_mqom3_cat5_gf16_short_ct_newPtr.asFunction<
+        ffi.Pointer<OQS_SIG> Function()
+      >();
+
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat5_gf16_short_ct_sign(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_mqom_mqom3_cat5_gf16_short_ct_sign(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_mqom_mqom3_cat5_gf16_short_ct_signPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_mqom_mqom3_cat5_gf16_short_ct_sign');
+  late final _OQS_SIG_mqom_mqom3_cat5_gf16_short_ct_sign =
+      _OQS_SIG_mqom_mqom3_cat5_gf16_short_ct_signPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat5_gf16_short_ct_sign_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_mqom_mqom3_cat5_gf16_short_ct_sign_with_ctx_str(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        ctx,
+        ctxlen,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_mqom_mqom3_cat5_gf16_short_ct_sign_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_mqom_mqom3_cat5_gf16_short_ct_sign_with_ctx_str');
+  late final _OQS_SIG_mqom_mqom3_cat5_gf16_short_ct_sign_with_ctx_str =
+      _OQS_SIG_mqom_mqom3_cat5_gf16_short_ct_sign_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat5_gf16_short_ct_verify(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_mqom_mqom3_cat5_gf16_short_ct_verify(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_mqom_mqom3_cat5_gf16_short_ct_verifyPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_mqom_mqom3_cat5_gf16_short_ct_verify');
+  late final _OQS_SIG_mqom_mqom3_cat5_gf16_short_ct_verify =
+      _OQS_SIG_mqom_mqom3_cat5_gf16_short_ct_verifyPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat5_gf16_short_ct_verify_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_mqom_mqom3_cat5_gf16_short_ct_verify_with_ctx_str(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        ctx,
+        ctxlen,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_mqom_mqom3_cat5_gf16_short_ct_verify_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_mqom_mqom3_cat5_gf16_short_ct_verify_with_ctx_str');
+  late final _OQS_SIG_mqom_mqom3_cat5_gf16_short_ct_verify_with_ctx_str =
+      _OQS_SIG_mqom_mqom3_cat5_gf16_short_ct_verify_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat5_gf16_short_ot_keypair(
+    ffi.Pointer<ffi.Uint8> public_key,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_mqom_mqom3_cat5_gf16_short_ot_keypair(public_key, secret_key),
+    );
+  }
+
+  late final _OQS_SIG_mqom_mqom3_cat5_gf16_short_ot_keypairPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+        >
+      >('OQS_SIG_mqom_mqom3_cat5_gf16_short_ot_keypair');
+  late final _OQS_SIG_mqom_mqom3_cat5_gf16_short_ot_keypair =
+      _OQS_SIG_mqom_mqom3_cat5_gf16_short_ot_keypairPtr.asFunction<
+        int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+      >();
+
+  ffi.Pointer<OQS_SIG> OQS_SIG_mqom_mqom3_cat5_gf16_short_ot_new() {
+    return _OQS_SIG_mqom_mqom3_cat5_gf16_short_ot_new();
+  }
+
+  late final _OQS_SIG_mqom_mqom3_cat5_gf16_short_ot_newPtr =
+      _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
+        'OQS_SIG_mqom_mqom3_cat5_gf16_short_ot_new',
+      );
+  late final _OQS_SIG_mqom_mqom3_cat5_gf16_short_ot_new =
+      _OQS_SIG_mqom_mqom3_cat5_gf16_short_ot_newPtr.asFunction<
+        ffi.Pointer<OQS_SIG> Function()
+      >();
+
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat5_gf16_short_ot_sign(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_mqom_mqom3_cat5_gf16_short_ot_sign(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_mqom_mqom3_cat5_gf16_short_ot_signPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_mqom_mqom3_cat5_gf16_short_ot_sign');
+  late final _OQS_SIG_mqom_mqom3_cat5_gf16_short_ot_sign =
+      _OQS_SIG_mqom_mqom3_cat5_gf16_short_ot_signPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat5_gf16_short_ot_sign_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_mqom_mqom3_cat5_gf16_short_ot_sign_with_ctx_str(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        ctx,
+        ctxlen,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_mqom_mqom3_cat5_gf16_short_ot_sign_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_mqom_mqom3_cat5_gf16_short_ot_sign_with_ctx_str');
+  late final _OQS_SIG_mqom_mqom3_cat5_gf16_short_ot_sign_with_ctx_str =
+      _OQS_SIG_mqom_mqom3_cat5_gf16_short_ot_sign_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat5_gf16_short_ot_verify(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_mqom_mqom3_cat5_gf16_short_ot_verify(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_mqom_mqom3_cat5_gf16_short_ot_verifyPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_mqom_mqom3_cat5_gf16_short_ot_verify');
+  late final _OQS_SIG_mqom_mqom3_cat5_gf16_short_ot_verify =
+      _OQS_SIG_mqom_mqom3_cat5_gf16_short_ot_verifyPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat5_gf16_short_ot_verify_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_mqom_mqom3_cat5_gf16_short_ot_verify_with_ctx_str(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        ctx,
+        ctxlen,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_mqom_mqom3_cat5_gf16_short_ot_verify_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_mqom_mqom3_cat5_gf16_short_ot_verify_with_ctx_str');
+  late final _OQS_SIG_mqom_mqom3_cat5_gf16_short_ot_verify_with_ctx_str =
+      _OQS_SIG_mqom_mqom3_cat5_gf16_short_ot_verify_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat5_gf2_shorter_ct_keypair(
+    ffi.Pointer<ffi.Uint8> public_key,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_mqom_mqom3_cat5_gf2_shorter_ct_keypair(public_key, secret_key),
+    );
+  }
+
+  late final _OQS_SIG_mqom_mqom3_cat5_gf2_shorter_ct_keypairPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+        >
+      >('OQS_SIG_mqom_mqom3_cat5_gf2_shorter_ct_keypair');
+  late final _OQS_SIG_mqom_mqom3_cat5_gf2_shorter_ct_keypair =
+      _OQS_SIG_mqom_mqom3_cat5_gf2_shorter_ct_keypairPtr.asFunction<
+        int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+      >();
+
+  ffi.Pointer<OQS_SIG> OQS_SIG_mqom_mqom3_cat5_gf2_shorter_ct_new() {
+    return _OQS_SIG_mqom_mqom3_cat5_gf2_shorter_ct_new();
+  }
+
+  late final _OQS_SIG_mqom_mqom3_cat5_gf2_shorter_ct_newPtr =
+      _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
+        'OQS_SIG_mqom_mqom3_cat5_gf2_shorter_ct_new',
+      );
+  late final _OQS_SIG_mqom_mqom3_cat5_gf2_shorter_ct_new =
+      _OQS_SIG_mqom_mqom3_cat5_gf2_shorter_ct_newPtr.asFunction<
+        ffi.Pointer<OQS_SIG> Function()
+      >();
+
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat5_gf2_shorter_ct_sign(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_mqom_mqom3_cat5_gf2_shorter_ct_sign(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_mqom_mqom3_cat5_gf2_shorter_ct_signPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_mqom_mqom3_cat5_gf2_shorter_ct_sign');
+  late final _OQS_SIG_mqom_mqom3_cat5_gf2_shorter_ct_sign =
+      _OQS_SIG_mqom_mqom3_cat5_gf2_shorter_ct_signPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat5_gf2_shorter_ct_sign_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_mqom_mqom3_cat5_gf2_shorter_ct_sign_with_ctx_str(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        ctx,
+        ctxlen,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_mqom_mqom3_cat5_gf2_shorter_ct_sign_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_mqom_mqom3_cat5_gf2_shorter_ct_sign_with_ctx_str');
+  late final _OQS_SIG_mqom_mqom3_cat5_gf2_shorter_ct_sign_with_ctx_str =
+      _OQS_SIG_mqom_mqom3_cat5_gf2_shorter_ct_sign_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat5_gf2_shorter_ct_verify(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_mqom_mqom3_cat5_gf2_shorter_ct_verify(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_mqom_mqom3_cat5_gf2_shorter_ct_verifyPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_mqom_mqom3_cat5_gf2_shorter_ct_verify');
+  late final _OQS_SIG_mqom_mqom3_cat5_gf2_shorter_ct_verify =
+      _OQS_SIG_mqom_mqom3_cat5_gf2_shorter_ct_verifyPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat5_gf2_shorter_ct_verify_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_mqom_mqom3_cat5_gf2_shorter_ct_verify_with_ctx_str(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        ctx,
+        ctxlen,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_mqom_mqom3_cat5_gf2_shorter_ct_verify_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_mqom_mqom3_cat5_gf2_shorter_ct_verify_with_ctx_str');
+  late final _OQS_SIG_mqom_mqom3_cat5_gf2_shorter_ct_verify_with_ctx_str =
+      _OQS_SIG_mqom_mqom3_cat5_gf2_shorter_ct_verify_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat5_gf2_shorter_ot_keypair(
+    ffi.Pointer<ffi.Uint8> public_key,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_mqom_mqom3_cat5_gf2_shorter_ot_keypair(public_key, secret_key),
+    );
+  }
+
+  late final _OQS_SIG_mqom_mqom3_cat5_gf2_shorter_ot_keypairPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+        >
+      >('OQS_SIG_mqom_mqom3_cat5_gf2_shorter_ot_keypair');
+  late final _OQS_SIG_mqom_mqom3_cat5_gf2_shorter_ot_keypair =
+      _OQS_SIG_mqom_mqom3_cat5_gf2_shorter_ot_keypairPtr.asFunction<
+        int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+      >();
+
+  ffi.Pointer<OQS_SIG> OQS_SIG_mqom_mqom3_cat5_gf2_shorter_ot_new() {
+    return _OQS_SIG_mqom_mqom3_cat5_gf2_shorter_ot_new();
+  }
+
+  late final _OQS_SIG_mqom_mqom3_cat5_gf2_shorter_ot_newPtr =
+      _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
+        'OQS_SIG_mqom_mqom3_cat5_gf2_shorter_ot_new',
+      );
+  late final _OQS_SIG_mqom_mqom3_cat5_gf2_shorter_ot_new =
+      _OQS_SIG_mqom_mqom3_cat5_gf2_shorter_ot_newPtr.asFunction<
+        ffi.Pointer<OQS_SIG> Function()
+      >();
+
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat5_gf2_shorter_ot_sign(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_mqom_mqom3_cat5_gf2_shorter_ot_sign(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_mqom_mqom3_cat5_gf2_shorter_ot_signPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_mqom_mqom3_cat5_gf2_shorter_ot_sign');
+  late final _OQS_SIG_mqom_mqom3_cat5_gf2_shorter_ot_sign =
+      _OQS_SIG_mqom_mqom3_cat5_gf2_shorter_ot_signPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat5_gf2_shorter_ot_sign_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_mqom_mqom3_cat5_gf2_shorter_ot_sign_with_ctx_str(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        ctx,
+        ctxlen,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_mqom_mqom3_cat5_gf2_shorter_ot_sign_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_mqom_mqom3_cat5_gf2_shorter_ot_sign_with_ctx_str');
+  late final _OQS_SIG_mqom_mqom3_cat5_gf2_shorter_ot_sign_with_ctx_str =
+      _OQS_SIG_mqom_mqom3_cat5_gf2_shorter_ot_sign_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat5_gf2_shorter_ot_verify(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_mqom_mqom3_cat5_gf2_shorter_ot_verify(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_mqom_mqom3_cat5_gf2_shorter_ot_verifyPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_mqom_mqom3_cat5_gf2_shorter_ot_verify');
+  late final _OQS_SIG_mqom_mqom3_cat5_gf2_shorter_ot_verify =
+      _OQS_SIG_mqom_mqom3_cat5_gf2_shorter_ot_verifyPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_mqom_mqom3_cat5_gf2_shorter_ot_verify_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_mqom_mqom3_cat5_gf2_shorter_ot_verify_with_ctx_str(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        ctx,
+        ctxlen,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_mqom_mqom3_cat5_gf2_shorter_ot_verify_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_mqom_mqom3_cat5_gf2_shorter_ot_verify_with_ctx_str');
+  late final _OQS_SIG_mqom_mqom3_cat5_gf2_shorter_ot_verify_with_ctx_str =
+      _OQS_SIG_mqom_mqom3_cat5_gf2_shorter_ot_verify_with_ctx_strPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           int,
@@ -16666,11 +19466,8963 @@ class LibOQSBindings {
         ffi.Pointer<OQS_SIG> Function(ffi.Pointer<ffi.Char>)
       >();
 
+  OQS_STATUS OQS_SIG_qruov_1q127L10aes_keypair(
+    ffi.Pointer<ffi.Uint8> public_key,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_1q127L10aes_keypair(public_key, secret_key),
+    );
+  }
+
+  late final _OQS_SIG_qruov_1q127L10aes_keypairPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+        >
+      >('OQS_SIG_qruov_1q127L10aes_keypair');
+  late final _OQS_SIG_qruov_1q127L10aes_keypair =
+      _OQS_SIG_qruov_1q127L10aes_keypairPtr.asFunction<
+        int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+      >();
+
+  ffi.Pointer<OQS_SIG> OQS_SIG_qruov_1q127L10aes_new() {
+    return _OQS_SIG_qruov_1q127L10aes_new();
+  }
+
+  late final _OQS_SIG_qruov_1q127L10aes_newPtr =
+      _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
+        'OQS_SIG_qruov_1q127L10aes_new',
+      );
+  late final _OQS_SIG_qruov_1q127L10aes_new =
+      _OQS_SIG_qruov_1q127L10aes_newPtr.asFunction<
+        ffi.Pointer<OQS_SIG> Function()
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_1q127L10aes_sign(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_1q127L10aes_sign(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_1q127L10aes_signPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_1q127L10aes_sign');
+  late final _OQS_SIG_qruov_1q127L10aes_sign =
+      _OQS_SIG_qruov_1q127L10aes_signPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_1q127L10aes_sign_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_1q127L10aes_sign_with_ctx_str(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        ctx,
+        ctxlen,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_1q127L10aes_sign_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_1q127L10aes_sign_with_ctx_str');
+  late final _OQS_SIG_qruov_1q127L10aes_sign_with_ctx_str =
+      _OQS_SIG_qruov_1q127L10aes_sign_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_1q127L10aes_verify(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_1q127L10aes_verify(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_1q127L10aes_verifyPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_1q127L10aes_verify');
+  late final _OQS_SIG_qruov_1q127L10aes_verify =
+      _OQS_SIG_qruov_1q127L10aes_verifyPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_1q127L10aes_verify_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_1q127L10aes_verify_with_ctx_str(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        ctx,
+        ctxlen,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_1q127L10aes_verify_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_1q127L10aes_verify_with_ctx_str');
+  late final _OQS_SIG_qruov_1q127L10aes_verify_with_ctx_str =
+      _OQS_SIG_qruov_1q127L10aes_verify_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_1q127L10shake_keypair(
+    ffi.Pointer<ffi.Uint8> public_key,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_1q127L10shake_keypair(public_key, secret_key),
+    );
+  }
+
+  late final _OQS_SIG_qruov_1q127L10shake_keypairPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+        >
+      >('OQS_SIG_qruov_1q127L10shake_keypair');
+  late final _OQS_SIG_qruov_1q127L10shake_keypair =
+      _OQS_SIG_qruov_1q127L10shake_keypairPtr.asFunction<
+        int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+      >();
+
+  ffi.Pointer<OQS_SIG> OQS_SIG_qruov_1q127L10shake_new() {
+    return _OQS_SIG_qruov_1q127L10shake_new();
+  }
+
+  late final _OQS_SIG_qruov_1q127L10shake_newPtr =
+      _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
+        'OQS_SIG_qruov_1q127L10shake_new',
+      );
+  late final _OQS_SIG_qruov_1q127L10shake_new =
+      _OQS_SIG_qruov_1q127L10shake_newPtr.asFunction<
+        ffi.Pointer<OQS_SIG> Function()
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_1q127L10shake_sign(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_1q127L10shake_sign(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_1q127L10shake_signPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_1q127L10shake_sign');
+  late final _OQS_SIG_qruov_1q127L10shake_sign =
+      _OQS_SIG_qruov_1q127L10shake_signPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_1q127L10shake_sign_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_1q127L10shake_sign_with_ctx_str(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        ctx,
+        ctxlen,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_1q127L10shake_sign_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_1q127L10shake_sign_with_ctx_str');
+  late final _OQS_SIG_qruov_1q127L10shake_sign_with_ctx_str =
+      _OQS_SIG_qruov_1q127L10shake_sign_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_1q127L10shake_verify(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_1q127L10shake_verify(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_1q127L10shake_verifyPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_1q127L10shake_verify');
+  late final _OQS_SIG_qruov_1q127L10shake_verify =
+      _OQS_SIG_qruov_1q127L10shake_verifyPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_1q127L10shake_verify_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_1q127L10shake_verify_with_ctx_str(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        ctx,
+        ctxlen,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_1q127L10shake_verify_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_1q127L10shake_verify_with_ctx_str');
+  late final _OQS_SIG_qruov_1q127L10shake_verify_with_ctx_str =
+      _OQS_SIG_qruov_1q127L10shake_verify_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_1q127L3aes_keypair(
+    ffi.Pointer<ffi.Uint8> public_key,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_1q127L3aes_keypair(public_key, secret_key),
+    );
+  }
+
+  late final _OQS_SIG_qruov_1q127L3aes_keypairPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+        >
+      >('OQS_SIG_qruov_1q127L3aes_keypair');
+  late final _OQS_SIG_qruov_1q127L3aes_keypair =
+      _OQS_SIG_qruov_1q127L3aes_keypairPtr.asFunction<
+        int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+      >();
+
+  ffi.Pointer<OQS_SIG> OQS_SIG_qruov_1q127L3aes_new() {
+    return _OQS_SIG_qruov_1q127L3aes_new();
+  }
+
+  late final _OQS_SIG_qruov_1q127L3aes_newPtr =
+      _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
+        'OQS_SIG_qruov_1q127L3aes_new',
+      );
+  late final _OQS_SIG_qruov_1q127L3aes_new =
+      _OQS_SIG_qruov_1q127L3aes_newPtr.asFunction<
+        ffi.Pointer<OQS_SIG> Function()
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_1q127L3aes_sign(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_1q127L3aes_sign(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_1q127L3aes_signPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_1q127L3aes_sign');
+  late final _OQS_SIG_qruov_1q127L3aes_sign =
+      _OQS_SIG_qruov_1q127L3aes_signPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_1q127L3aes_sign_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_1q127L3aes_sign_with_ctx_str(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        ctx,
+        ctxlen,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_1q127L3aes_sign_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_1q127L3aes_sign_with_ctx_str');
+  late final _OQS_SIG_qruov_1q127L3aes_sign_with_ctx_str =
+      _OQS_SIG_qruov_1q127L3aes_sign_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_1q127L3aes_verify(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_1q127L3aes_verify(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_1q127L3aes_verifyPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_1q127L3aes_verify');
+  late final _OQS_SIG_qruov_1q127L3aes_verify =
+      _OQS_SIG_qruov_1q127L3aes_verifyPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_1q127L3aes_verify_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_1q127L3aes_verify_with_ctx_str(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        ctx,
+        ctxlen,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_1q127L3aes_verify_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_1q127L3aes_verify_with_ctx_str');
+  late final _OQS_SIG_qruov_1q127L3aes_verify_with_ctx_str =
+      _OQS_SIG_qruov_1q127L3aes_verify_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_1q127L3shake_keypair(
+    ffi.Pointer<ffi.Uint8> public_key,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_1q127L3shake_keypair(public_key, secret_key),
+    );
+  }
+
+  late final _OQS_SIG_qruov_1q127L3shake_keypairPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+        >
+      >('OQS_SIG_qruov_1q127L3shake_keypair');
+  late final _OQS_SIG_qruov_1q127L3shake_keypair =
+      _OQS_SIG_qruov_1q127L3shake_keypairPtr.asFunction<
+        int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+      >();
+
+  ffi.Pointer<OQS_SIG> OQS_SIG_qruov_1q127L3shake_new() {
+    return _OQS_SIG_qruov_1q127L3shake_new();
+  }
+
+  late final _OQS_SIG_qruov_1q127L3shake_newPtr =
+      _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
+        'OQS_SIG_qruov_1q127L3shake_new',
+      );
+  late final _OQS_SIG_qruov_1q127L3shake_new =
+      _OQS_SIG_qruov_1q127L3shake_newPtr.asFunction<
+        ffi.Pointer<OQS_SIG> Function()
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_1q127L3shake_sign(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_1q127L3shake_sign(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_1q127L3shake_signPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_1q127L3shake_sign');
+  late final _OQS_SIG_qruov_1q127L3shake_sign =
+      _OQS_SIG_qruov_1q127L3shake_signPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_1q127L3shake_sign_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_1q127L3shake_sign_with_ctx_str(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        ctx,
+        ctxlen,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_1q127L3shake_sign_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_1q127L3shake_sign_with_ctx_str');
+  late final _OQS_SIG_qruov_1q127L3shake_sign_with_ctx_str =
+      _OQS_SIG_qruov_1q127L3shake_sign_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_1q127L3shake_verify(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_1q127L3shake_verify(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_1q127L3shake_verifyPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_1q127L3shake_verify');
+  late final _OQS_SIG_qruov_1q127L3shake_verify =
+      _OQS_SIG_qruov_1q127L3shake_verifyPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_1q127L3shake_verify_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_1q127L3shake_verify_with_ctx_str(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        ctx,
+        ctxlen,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_1q127L3shake_verify_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_1q127L3shake_verify_with_ctx_str');
+  late final _OQS_SIG_qruov_1q127L3shake_verify_with_ctx_str =
+      _OQS_SIG_qruov_1q127L3shake_verify_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_1q31L10aes_keypair(
+    ffi.Pointer<ffi.Uint8> public_key,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_1q31L10aes_keypair(public_key, secret_key),
+    );
+  }
+
+  late final _OQS_SIG_qruov_1q31L10aes_keypairPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+        >
+      >('OQS_SIG_qruov_1q31L10aes_keypair');
+  late final _OQS_SIG_qruov_1q31L10aes_keypair =
+      _OQS_SIG_qruov_1q31L10aes_keypairPtr.asFunction<
+        int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+      >();
+
+  ffi.Pointer<OQS_SIG> OQS_SIG_qruov_1q31L10aes_new() {
+    return _OQS_SIG_qruov_1q31L10aes_new();
+  }
+
+  late final _OQS_SIG_qruov_1q31L10aes_newPtr =
+      _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
+        'OQS_SIG_qruov_1q31L10aes_new',
+      );
+  late final _OQS_SIG_qruov_1q31L10aes_new =
+      _OQS_SIG_qruov_1q31L10aes_newPtr.asFunction<
+        ffi.Pointer<OQS_SIG> Function()
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_1q31L10aes_sign(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_1q31L10aes_sign(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_1q31L10aes_signPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_1q31L10aes_sign');
+  late final _OQS_SIG_qruov_1q31L10aes_sign =
+      _OQS_SIG_qruov_1q31L10aes_signPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_1q31L10aes_sign_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_1q31L10aes_sign_with_ctx_str(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        ctx,
+        ctxlen,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_1q31L10aes_sign_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_1q31L10aes_sign_with_ctx_str');
+  late final _OQS_SIG_qruov_1q31L10aes_sign_with_ctx_str =
+      _OQS_SIG_qruov_1q31L10aes_sign_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_1q31L10aes_verify(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_1q31L10aes_verify(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_1q31L10aes_verifyPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_1q31L10aes_verify');
+  late final _OQS_SIG_qruov_1q31L10aes_verify =
+      _OQS_SIG_qruov_1q31L10aes_verifyPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_1q31L10aes_verify_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_1q31L10aes_verify_with_ctx_str(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        ctx,
+        ctxlen,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_1q31L10aes_verify_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_1q31L10aes_verify_with_ctx_str');
+  late final _OQS_SIG_qruov_1q31L10aes_verify_with_ctx_str =
+      _OQS_SIG_qruov_1q31L10aes_verify_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_1q31L10shake_keypair(
+    ffi.Pointer<ffi.Uint8> public_key,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_1q31L10shake_keypair(public_key, secret_key),
+    );
+  }
+
+  late final _OQS_SIG_qruov_1q31L10shake_keypairPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+        >
+      >('OQS_SIG_qruov_1q31L10shake_keypair');
+  late final _OQS_SIG_qruov_1q31L10shake_keypair =
+      _OQS_SIG_qruov_1q31L10shake_keypairPtr.asFunction<
+        int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+      >();
+
+  ffi.Pointer<OQS_SIG> OQS_SIG_qruov_1q31L10shake_new() {
+    return _OQS_SIG_qruov_1q31L10shake_new();
+  }
+
+  late final _OQS_SIG_qruov_1q31L10shake_newPtr =
+      _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
+        'OQS_SIG_qruov_1q31L10shake_new',
+      );
+  late final _OQS_SIG_qruov_1q31L10shake_new =
+      _OQS_SIG_qruov_1q31L10shake_newPtr.asFunction<
+        ffi.Pointer<OQS_SIG> Function()
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_1q31L10shake_sign(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_1q31L10shake_sign(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_1q31L10shake_signPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_1q31L10shake_sign');
+  late final _OQS_SIG_qruov_1q31L10shake_sign =
+      _OQS_SIG_qruov_1q31L10shake_signPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_1q31L10shake_sign_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_1q31L10shake_sign_with_ctx_str(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        ctx,
+        ctxlen,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_1q31L10shake_sign_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_1q31L10shake_sign_with_ctx_str');
+  late final _OQS_SIG_qruov_1q31L10shake_sign_with_ctx_str =
+      _OQS_SIG_qruov_1q31L10shake_sign_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_1q31L10shake_verify(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_1q31L10shake_verify(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_1q31L10shake_verifyPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_1q31L10shake_verify');
+  late final _OQS_SIG_qruov_1q31L10shake_verify =
+      _OQS_SIG_qruov_1q31L10shake_verifyPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_1q31L10shake_verify_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_1q31L10shake_verify_with_ctx_str(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        ctx,
+        ctxlen,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_1q31L10shake_verify_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_1q31L10shake_verify_with_ctx_str');
+  late final _OQS_SIG_qruov_1q31L10shake_verify_with_ctx_str =
+      _OQS_SIG_qruov_1q31L10shake_verify_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_1q31L3aes_keypair(
+    ffi.Pointer<ffi.Uint8> public_key,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_1q31L3aes_keypair(public_key, secret_key),
+    );
+  }
+
+  late final _OQS_SIG_qruov_1q31L3aes_keypairPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+        >
+      >('OQS_SIG_qruov_1q31L3aes_keypair');
+  late final _OQS_SIG_qruov_1q31L3aes_keypair =
+      _OQS_SIG_qruov_1q31L3aes_keypairPtr.asFunction<
+        int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+      >();
+
+  ffi.Pointer<OQS_SIG> OQS_SIG_qruov_1q31L3aes_new() {
+    return _OQS_SIG_qruov_1q31L3aes_new();
+  }
+
+  late final _OQS_SIG_qruov_1q31L3aes_newPtr =
+      _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
+        'OQS_SIG_qruov_1q31L3aes_new',
+      );
+  late final _OQS_SIG_qruov_1q31L3aes_new =
+      _OQS_SIG_qruov_1q31L3aes_newPtr.asFunction<
+        ffi.Pointer<OQS_SIG> Function()
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_1q31L3aes_sign(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_1q31L3aes_sign(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_1q31L3aes_signPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_1q31L3aes_sign');
+  late final _OQS_SIG_qruov_1q31L3aes_sign =
+      _OQS_SIG_qruov_1q31L3aes_signPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_1q31L3aes_sign_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_1q31L3aes_sign_with_ctx_str(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        ctx,
+        ctxlen,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_1q31L3aes_sign_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_1q31L3aes_sign_with_ctx_str');
+  late final _OQS_SIG_qruov_1q31L3aes_sign_with_ctx_str =
+      _OQS_SIG_qruov_1q31L3aes_sign_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_1q31L3aes_verify(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_1q31L3aes_verify(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_1q31L3aes_verifyPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_1q31L3aes_verify');
+  late final _OQS_SIG_qruov_1q31L3aes_verify =
+      _OQS_SIG_qruov_1q31L3aes_verifyPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_1q31L3aes_verify_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_1q31L3aes_verify_with_ctx_str(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        ctx,
+        ctxlen,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_1q31L3aes_verify_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_1q31L3aes_verify_with_ctx_str');
+  late final _OQS_SIG_qruov_1q31L3aes_verify_with_ctx_str =
+      _OQS_SIG_qruov_1q31L3aes_verify_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_1q31L3shake_keypair(
+    ffi.Pointer<ffi.Uint8> public_key,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_1q31L3shake_keypair(public_key, secret_key),
+    );
+  }
+
+  late final _OQS_SIG_qruov_1q31L3shake_keypairPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+        >
+      >('OQS_SIG_qruov_1q31L3shake_keypair');
+  late final _OQS_SIG_qruov_1q31L3shake_keypair =
+      _OQS_SIG_qruov_1q31L3shake_keypairPtr.asFunction<
+        int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+      >();
+
+  ffi.Pointer<OQS_SIG> OQS_SIG_qruov_1q31L3shake_new() {
+    return _OQS_SIG_qruov_1q31L3shake_new();
+  }
+
+  late final _OQS_SIG_qruov_1q31L3shake_newPtr =
+      _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
+        'OQS_SIG_qruov_1q31L3shake_new',
+      );
+  late final _OQS_SIG_qruov_1q31L3shake_new =
+      _OQS_SIG_qruov_1q31L3shake_newPtr.asFunction<
+        ffi.Pointer<OQS_SIG> Function()
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_1q31L3shake_sign(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_1q31L3shake_sign(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_1q31L3shake_signPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_1q31L3shake_sign');
+  late final _OQS_SIG_qruov_1q31L3shake_sign =
+      _OQS_SIG_qruov_1q31L3shake_signPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_1q31L3shake_sign_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_1q31L3shake_sign_with_ctx_str(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        ctx,
+        ctxlen,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_1q31L3shake_sign_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_1q31L3shake_sign_with_ctx_str');
+  late final _OQS_SIG_qruov_1q31L3shake_sign_with_ctx_str =
+      _OQS_SIG_qruov_1q31L3shake_sign_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_1q31L3shake_verify(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_1q31L3shake_verify(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_1q31L3shake_verifyPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_1q31L3shake_verify');
+  late final _OQS_SIG_qruov_1q31L3shake_verify =
+      _OQS_SIG_qruov_1q31L3shake_verifyPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_1q31L3shake_verify_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_1q31L3shake_verify_with_ctx_str(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        ctx,
+        ctxlen,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_1q31L3shake_verify_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_1q31L3shake_verify_with_ctx_str');
+  late final _OQS_SIG_qruov_1q31L3shake_verify_with_ctx_str =
+      _OQS_SIG_qruov_1q31L3shake_verify_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_1q7L10aes_keypair(
+    ffi.Pointer<ffi.Uint8> public_key,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_1q7L10aes_keypair(public_key, secret_key),
+    );
+  }
+
+  late final _OQS_SIG_qruov_1q7L10aes_keypairPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+        >
+      >('OQS_SIG_qruov_1q7L10aes_keypair');
+  late final _OQS_SIG_qruov_1q7L10aes_keypair =
+      _OQS_SIG_qruov_1q7L10aes_keypairPtr.asFunction<
+        int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+      >();
+
+  ffi.Pointer<OQS_SIG> OQS_SIG_qruov_1q7L10aes_new() {
+    return _OQS_SIG_qruov_1q7L10aes_new();
+  }
+
+  late final _OQS_SIG_qruov_1q7L10aes_newPtr =
+      _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
+        'OQS_SIG_qruov_1q7L10aes_new',
+      );
+  late final _OQS_SIG_qruov_1q7L10aes_new =
+      _OQS_SIG_qruov_1q7L10aes_newPtr.asFunction<
+        ffi.Pointer<OQS_SIG> Function()
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_1q7L10aes_sign(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_1q7L10aes_sign(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_1q7L10aes_signPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_1q7L10aes_sign');
+  late final _OQS_SIG_qruov_1q7L10aes_sign =
+      _OQS_SIG_qruov_1q7L10aes_signPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_1q7L10aes_sign_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_1q7L10aes_sign_with_ctx_str(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        ctx,
+        ctxlen,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_1q7L10aes_sign_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_1q7L10aes_sign_with_ctx_str');
+  late final _OQS_SIG_qruov_1q7L10aes_sign_with_ctx_str =
+      _OQS_SIG_qruov_1q7L10aes_sign_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_1q7L10aes_verify(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_1q7L10aes_verify(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_1q7L10aes_verifyPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_1q7L10aes_verify');
+  late final _OQS_SIG_qruov_1q7L10aes_verify =
+      _OQS_SIG_qruov_1q7L10aes_verifyPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_1q7L10aes_verify_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_1q7L10aes_verify_with_ctx_str(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        ctx,
+        ctxlen,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_1q7L10aes_verify_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_1q7L10aes_verify_with_ctx_str');
+  late final _OQS_SIG_qruov_1q7L10aes_verify_with_ctx_str =
+      _OQS_SIG_qruov_1q7L10aes_verify_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_1q7L10shake_keypair(
+    ffi.Pointer<ffi.Uint8> public_key,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_1q7L10shake_keypair(public_key, secret_key),
+    );
+  }
+
+  late final _OQS_SIG_qruov_1q7L10shake_keypairPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+        >
+      >('OQS_SIG_qruov_1q7L10shake_keypair');
+  late final _OQS_SIG_qruov_1q7L10shake_keypair =
+      _OQS_SIG_qruov_1q7L10shake_keypairPtr.asFunction<
+        int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+      >();
+
+  ffi.Pointer<OQS_SIG> OQS_SIG_qruov_1q7L10shake_new() {
+    return _OQS_SIG_qruov_1q7L10shake_new();
+  }
+
+  late final _OQS_SIG_qruov_1q7L10shake_newPtr =
+      _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
+        'OQS_SIG_qruov_1q7L10shake_new',
+      );
+  late final _OQS_SIG_qruov_1q7L10shake_new =
+      _OQS_SIG_qruov_1q7L10shake_newPtr.asFunction<
+        ffi.Pointer<OQS_SIG> Function()
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_1q7L10shake_sign(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_1q7L10shake_sign(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_1q7L10shake_signPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_1q7L10shake_sign');
+  late final _OQS_SIG_qruov_1q7L10shake_sign =
+      _OQS_SIG_qruov_1q7L10shake_signPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_1q7L10shake_sign_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_1q7L10shake_sign_with_ctx_str(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        ctx,
+        ctxlen,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_1q7L10shake_sign_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_1q7L10shake_sign_with_ctx_str');
+  late final _OQS_SIG_qruov_1q7L10shake_sign_with_ctx_str =
+      _OQS_SIG_qruov_1q7L10shake_sign_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_1q7L10shake_verify(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_1q7L10shake_verify(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_1q7L10shake_verifyPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_1q7L10shake_verify');
+  late final _OQS_SIG_qruov_1q7L10shake_verify =
+      _OQS_SIG_qruov_1q7L10shake_verifyPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_1q7L10shake_verify_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_1q7L10shake_verify_with_ctx_str(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        ctx,
+        ctxlen,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_1q7L10shake_verify_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_1q7L10shake_verify_with_ctx_str');
+  late final _OQS_SIG_qruov_1q7L10shake_verify_with_ctx_str =
+      _OQS_SIG_qruov_1q7L10shake_verify_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_3q127L10aes_keypair(
+    ffi.Pointer<ffi.Uint8> public_key,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_3q127L10aes_keypair(public_key, secret_key),
+    );
+  }
+
+  late final _OQS_SIG_qruov_3q127L10aes_keypairPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+        >
+      >('OQS_SIG_qruov_3q127L10aes_keypair');
+  late final _OQS_SIG_qruov_3q127L10aes_keypair =
+      _OQS_SIG_qruov_3q127L10aes_keypairPtr.asFunction<
+        int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+      >();
+
+  ffi.Pointer<OQS_SIG> OQS_SIG_qruov_3q127L10aes_new() {
+    return _OQS_SIG_qruov_3q127L10aes_new();
+  }
+
+  late final _OQS_SIG_qruov_3q127L10aes_newPtr =
+      _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
+        'OQS_SIG_qruov_3q127L10aes_new',
+      );
+  late final _OQS_SIG_qruov_3q127L10aes_new =
+      _OQS_SIG_qruov_3q127L10aes_newPtr.asFunction<
+        ffi.Pointer<OQS_SIG> Function()
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_3q127L10aes_sign(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_3q127L10aes_sign(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_3q127L10aes_signPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_3q127L10aes_sign');
+  late final _OQS_SIG_qruov_3q127L10aes_sign =
+      _OQS_SIG_qruov_3q127L10aes_signPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_3q127L10aes_sign_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_3q127L10aes_sign_with_ctx_str(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        ctx,
+        ctxlen,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_3q127L10aes_sign_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_3q127L10aes_sign_with_ctx_str');
+  late final _OQS_SIG_qruov_3q127L10aes_sign_with_ctx_str =
+      _OQS_SIG_qruov_3q127L10aes_sign_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_3q127L10aes_verify(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_3q127L10aes_verify(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_3q127L10aes_verifyPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_3q127L10aes_verify');
+  late final _OQS_SIG_qruov_3q127L10aes_verify =
+      _OQS_SIG_qruov_3q127L10aes_verifyPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_3q127L10aes_verify_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_3q127L10aes_verify_with_ctx_str(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        ctx,
+        ctxlen,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_3q127L10aes_verify_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_3q127L10aes_verify_with_ctx_str');
+  late final _OQS_SIG_qruov_3q127L10aes_verify_with_ctx_str =
+      _OQS_SIG_qruov_3q127L10aes_verify_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_3q127L10shake_keypair(
+    ffi.Pointer<ffi.Uint8> public_key,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_3q127L10shake_keypair(public_key, secret_key),
+    );
+  }
+
+  late final _OQS_SIG_qruov_3q127L10shake_keypairPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+        >
+      >('OQS_SIG_qruov_3q127L10shake_keypair');
+  late final _OQS_SIG_qruov_3q127L10shake_keypair =
+      _OQS_SIG_qruov_3q127L10shake_keypairPtr.asFunction<
+        int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+      >();
+
+  ffi.Pointer<OQS_SIG> OQS_SIG_qruov_3q127L10shake_new() {
+    return _OQS_SIG_qruov_3q127L10shake_new();
+  }
+
+  late final _OQS_SIG_qruov_3q127L10shake_newPtr =
+      _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
+        'OQS_SIG_qruov_3q127L10shake_new',
+      );
+  late final _OQS_SIG_qruov_3q127L10shake_new =
+      _OQS_SIG_qruov_3q127L10shake_newPtr.asFunction<
+        ffi.Pointer<OQS_SIG> Function()
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_3q127L10shake_sign(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_3q127L10shake_sign(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_3q127L10shake_signPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_3q127L10shake_sign');
+  late final _OQS_SIG_qruov_3q127L10shake_sign =
+      _OQS_SIG_qruov_3q127L10shake_signPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_3q127L10shake_sign_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_3q127L10shake_sign_with_ctx_str(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        ctx,
+        ctxlen,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_3q127L10shake_sign_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_3q127L10shake_sign_with_ctx_str');
+  late final _OQS_SIG_qruov_3q127L10shake_sign_with_ctx_str =
+      _OQS_SIG_qruov_3q127L10shake_sign_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_3q127L10shake_verify(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_3q127L10shake_verify(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_3q127L10shake_verifyPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_3q127L10shake_verify');
+  late final _OQS_SIG_qruov_3q127L10shake_verify =
+      _OQS_SIG_qruov_3q127L10shake_verifyPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_3q127L10shake_verify_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_3q127L10shake_verify_with_ctx_str(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        ctx,
+        ctxlen,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_3q127L10shake_verify_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_3q127L10shake_verify_with_ctx_str');
+  late final _OQS_SIG_qruov_3q127L10shake_verify_with_ctx_str =
+      _OQS_SIG_qruov_3q127L10shake_verify_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_3q127L3aes_keypair(
+    ffi.Pointer<ffi.Uint8> public_key,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_3q127L3aes_keypair(public_key, secret_key),
+    );
+  }
+
+  late final _OQS_SIG_qruov_3q127L3aes_keypairPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+        >
+      >('OQS_SIG_qruov_3q127L3aes_keypair');
+  late final _OQS_SIG_qruov_3q127L3aes_keypair =
+      _OQS_SIG_qruov_3q127L3aes_keypairPtr.asFunction<
+        int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+      >();
+
+  ffi.Pointer<OQS_SIG> OQS_SIG_qruov_3q127L3aes_new() {
+    return _OQS_SIG_qruov_3q127L3aes_new();
+  }
+
+  late final _OQS_SIG_qruov_3q127L3aes_newPtr =
+      _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
+        'OQS_SIG_qruov_3q127L3aes_new',
+      );
+  late final _OQS_SIG_qruov_3q127L3aes_new =
+      _OQS_SIG_qruov_3q127L3aes_newPtr.asFunction<
+        ffi.Pointer<OQS_SIG> Function()
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_3q127L3aes_sign(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_3q127L3aes_sign(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_3q127L3aes_signPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_3q127L3aes_sign');
+  late final _OQS_SIG_qruov_3q127L3aes_sign =
+      _OQS_SIG_qruov_3q127L3aes_signPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_3q127L3aes_sign_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_3q127L3aes_sign_with_ctx_str(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        ctx,
+        ctxlen,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_3q127L3aes_sign_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_3q127L3aes_sign_with_ctx_str');
+  late final _OQS_SIG_qruov_3q127L3aes_sign_with_ctx_str =
+      _OQS_SIG_qruov_3q127L3aes_sign_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_3q127L3aes_verify(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_3q127L3aes_verify(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_3q127L3aes_verifyPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_3q127L3aes_verify');
+  late final _OQS_SIG_qruov_3q127L3aes_verify =
+      _OQS_SIG_qruov_3q127L3aes_verifyPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_3q127L3aes_verify_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_3q127L3aes_verify_with_ctx_str(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        ctx,
+        ctxlen,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_3q127L3aes_verify_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_3q127L3aes_verify_with_ctx_str');
+  late final _OQS_SIG_qruov_3q127L3aes_verify_with_ctx_str =
+      _OQS_SIG_qruov_3q127L3aes_verify_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_3q127L3shake_keypair(
+    ffi.Pointer<ffi.Uint8> public_key,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_3q127L3shake_keypair(public_key, secret_key),
+    );
+  }
+
+  late final _OQS_SIG_qruov_3q127L3shake_keypairPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+        >
+      >('OQS_SIG_qruov_3q127L3shake_keypair');
+  late final _OQS_SIG_qruov_3q127L3shake_keypair =
+      _OQS_SIG_qruov_3q127L3shake_keypairPtr.asFunction<
+        int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+      >();
+
+  ffi.Pointer<OQS_SIG> OQS_SIG_qruov_3q127L3shake_new() {
+    return _OQS_SIG_qruov_3q127L3shake_new();
+  }
+
+  late final _OQS_SIG_qruov_3q127L3shake_newPtr =
+      _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
+        'OQS_SIG_qruov_3q127L3shake_new',
+      );
+  late final _OQS_SIG_qruov_3q127L3shake_new =
+      _OQS_SIG_qruov_3q127L3shake_newPtr.asFunction<
+        ffi.Pointer<OQS_SIG> Function()
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_3q127L3shake_sign(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_3q127L3shake_sign(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_3q127L3shake_signPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_3q127L3shake_sign');
+  late final _OQS_SIG_qruov_3q127L3shake_sign =
+      _OQS_SIG_qruov_3q127L3shake_signPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_3q127L3shake_sign_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_3q127L3shake_sign_with_ctx_str(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        ctx,
+        ctxlen,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_3q127L3shake_sign_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_3q127L3shake_sign_with_ctx_str');
+  late final _OQS_SIG_qruov_3q127L3shake_sign_with_ctx_str =
+      _OQS_SIG_qruov_3q127L3shake_sign_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_3q127L3shake_verify(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_3q127L3shake_verify(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_3q127L3shake_verifyPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_3q127L3shake_verify');
+  late final _OQS_SIG_qruov_3q127L3shake_verify =
+      _OQS_SIG_qruov_3q127L3shake_verifyPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_3q127L3shake_verify_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_3q127L3shake_verify_with_ctx_str(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        ctx,
+        ctxlen,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_3q127L3shake_verify_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_3q127L3shake_verify_with_ctx_str');
+  late final _OQS_SIG_qruov_3q127L3shake_verify_with_ctx_str =
+      _OQS_SIG_qruov_3q127L3shake_verify_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_3q31L10aes_keypair(
+    ffi.Pointer<ffi.Uint8> public_key,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_3q31L10aes_keypair(public_key, secret_key),
+    );
+  }
+
+  late final _OQS_SIG_qruov_3q31L10aes_keypairPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+        >
+      >('OQS_SIG_qruov_3q31L10aes_keypair');
+  late final _OQS_SIG_qruov_3q31L10aes_keypair =
+      _OQS_SIG_qruov_3q31L10aes_keypairPtr.asFunction<
+        int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+      >();
+
+  ffi.Pointer<OQS_SIG> OQS_SIG_qruov_3q31L10aes_new() {
+    return _OQS_SIG_qruov_3q31L10aes_new();
+  }
+
+  late final _OQS_SIG_qruov_3q31L10aes_newPtr =
+      _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
+        'OQS_SIG_qruov_3q31L10aes_new',
+      );
+  late final _OQS_SIG_qruov_3q31L10aes_new =
+      _OQS_SIG_qruov_3q31L10aes_newPtr.asFunction<
+        ffi.Pointer<OQS_SIG> Function()
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_3q31L10aes_sign(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_3q31L10aes_sign(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_3q31L10aes_signPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_3q31L10aes_sign');
+  late final _OQS_SIG_qruov_3q31L10aes_sign =
+      _OQS_SIG_qruov_3q31L10aes_signPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_3q31L10aes_sign_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_3q31L10aes_sign_with_ctx_str(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        ctx,
+        ctxlen,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_3q31L10aes_sign_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_3q31L10aes_sign_with_ctx_str');
+  late final _OQS_SIG_qruov_3q31L10aes_sign_with_ctx_str =
+      _OQS_SIG_qruov_3q31L10aes_sign_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_3q31L10aes_verify(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_3q31L10aes_verify(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_3q31L10aes_verifyPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_3q31L10aes_verify');
+  late final _OQS_SIG_qruov_3q31L10aes_verify =
+      _OQS_SIG_qruov_3q31L10aes_verifyPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_3q31L10aes_verify_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_3q31L10aes_verify_with_ctx_str(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        ctx,
+        ctxlen,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_3q31L10aes_verify_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_3q31L10aes_verify_with_ctx_str');
+  late final _OQS_SIG_qruov_3q31L10aes_verify_with_ctx_str =
+      _OQS_SIG_qruov_3q31L10aes_verify_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_3q31L10shake_keypair(
+    ffi.Pointer<ffi.Uint8> public_key,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_3q31L10shake_keypair(public_key, secret_key),
+    );
+  }
+
+  late final _OQS_SIG_qruov_3q31L10shake_keypairPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+        >
+      >('OQS_SIG_qruov_3q31L10shake_keypair');
+  late final _OQS_SIG_qruov_3q31L10shake_keypair =
+      _OQS_SIG_qruov_3q31L10shake_keypairPtr.asFunction<
+        int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+      >();
+
+  ffi.Pointer<OQS_SIG> OQS_SIG_qruov_3q31L10shake_new() {
+    return _OQS_SIG_qruov_3q31L10shake_new();
+  }
+
+  late final _OQS_SIG_qruov_3q31L10shake_newPtr =
+      _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
+        'OQS_SIG_qruov_3q31L10shake_new',
+      );
+  late final _OQS_SIG_qruov_3q31L10shake_new =
+      _OQS_SIG_qruov_3q31L10shake_newPtr.asFunction<
+        ffi.Pointer<OQS_SIG> Function()
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_3q31L10shake_sign(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_3q31L10shake_sign(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_3q31L10shake_signPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_3q31L10shake_sign');
+  late final _OQS_SIG_qruov_3q31L10shake_sign =
+      _OQS_SIG_qruov_3q31L10shake_signPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_3q31L10shake_sign_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_3q31L10shake_sign_with_ctx_str(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        ctx,
+        ctxlen,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_3q31L10shake_sign_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_3q31L10shake_sign_with_ctx_str');
+  late final _OQS_SIG_qruov_3q31L10shake_sign_with_ctx_str =
+      _OQS_SIG_qruov_3q31L10shake_sign_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_3q31L10shake_verify(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_3q31L10shake_verify(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_3q31L10shake_verifyPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_3q31L10shake_verify');
+  late final _OQS_SIG_qruov_3q31L10shake_verify =
+      _OQS_SIG_qruov_3q31L10shake_verifyPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_3q31L10shake_verify_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_3q31L10shake_verify_with_ctx_str(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        ctx,
+        ctxlen,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_3q31L10shake_verify_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_3q31L10shake_verify_with_ctx_str');
+  late final _OQS_SIG_qruov_3q31L10shake_verify_with_ctx_str =
+      _OQS_SIG_qruov_3q31L10shake_verify_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_3q31L3aes_keypair(
+    ffi.Pointer<ffi.Uint8> public_key,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_3q31L3aes_keypair(public_key, secret_key),
+    );
+  }
+
+  late final _OQS_SIG_qruov_3q31L3aes_keypairPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+        >
+      >('OQS_SIG_qruov_3q31L3aes_keypair');
+  late final _OQS_SIG_qruov_3q31L3aes_keypair =
+      _OQS_SIG_qruov_3q31L3aes_keypairPtr.asFunction<
+        int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+      >();
+
+  ffi.Pointer<OQS_SIG> OQS_SIG_qruov_3q31L3aes_new() {
+    return _OQS_SIG_qruov_3q31L3aes_new();
+  }
+
+  late final _OQS_SIG_qruov_3q31L3aes_newPtr =
+      _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
+        'OQS_SIG_qruov_3q31L3aes_new',
+      );
+  late final _OQS_SIG_qruov_3q31L3aes_new =
+      _OQS_SIG_qruov_3q31L3aes_newPtr.asFunction<
+        ffi.Pointer<OQS_SIG> Function()
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_3q31L3aes_sign(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_3q31L3aes_sign(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_3q31L3aes_signPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_3q31L3aes_sign');
+  late final _OQS_SIG_qruov_3q31L3aes_sign =
+      _OQS_SIG_qruov_3q31L3aes_signPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_3q31L3aes_sign_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_3q31L3aes_sign_with_ctx_str(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        ctx,
+        ctxlen,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_3q31L3aes_sign_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_3q31L3aes_sign_with_ctx_str');
+  late final _OQS_SIG_qruov_3q31L3aes_sign_with_ctx_str =
+      _OQS_SIG_qruov_3q31L3aes_sign_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_3q31L3aes_verify(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_3q31L3aes_verify(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_3q31L3aes_verifyPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_3q31L3aes_verify');
+  late final _OQS_SIG_qruov_3q31L3aes_verify =
+      _OQS_SIG_qruov_3q31L3aes_verifyPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_3q31L3aes_verify_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_3q31L3aes_verify_with_ctx_str(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        ctx,
+        ctxlen,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_3q31L3aes_verify_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_3q31L3aes_verify_with_ctx_str');
+  late final _OQS_SIG_qruov_3q31L3aes_verify_with_ctx_str =
+      _OQS_SIG_qruov_3q31L3aes_verify_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_3q31L3shake_keypair(
+    ffi.Pointer<ffi.Uint8> public_key,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_3q31L3shake_keypair(public_key, secret_key),
+    );
+  }
+
+  late final _OQS_SIG_qruov_3q31L3shake_keypairPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+        >
+      >('OQS_SIG_qruov_3q31L3shake_keypair');
+  late final _OQS_SIG_qruov_3q31L3shake_keypair =
+      _OQS_SIG_qruov_3q31L3shake_keypairPtr.asFunction<
+        int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+      >();
+
+  ffi.Pointer<OQS_SIG> OQS_SIG_qruov_3q31L3shake_new() {
+    return _OQS_SIG_qruov_3q31L3shake_new();
+  }
+
+  late final _OQS_SIG_qruov_3q31L3shake_newPtr =
+      _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
+        'OQS_SIG_qruov_3q31L3shake_new',
+      );
+  late final _OQS_SIG_qruov_3q31L3shake_new =
+      _OQS_SIG_qruov_3q31L3shake_newPtr.asFunction<
+        ffi.Pointer<OQS_SIG> Function()
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_3q31L3shake_sign(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_3q31L3shake_sign(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_3q31L3shake_signPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_3q31L3shake_sign');
+  late final _OQS_SIG_qruov_3q31L3shake_sign =
+      _OQS_SIG_qruov_3q31L3shake_signPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_3q31L3shake_sign_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_3q31L3shake_sign_with_ctx_str(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        ctx,
+        ctxlen,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_3q31L3shake_sign_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_3q31L3shake_sign_with_ctx_str');
+  late final _OQS_SIG_qruov_3q31L3shake_sign_with_ctx_str =
+      _OQS_SIG_qruov_3q31L3shake_sign_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_3q31L3shake_verify(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_3q31L3shake_verify(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_3q31L3shake_verifyPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_3q31L3shake_verify');
+  late final _OQS_SIG_qruov_3q31L3shake_verify =
+      _OQS_SIG_qruov_3q31L3shake_verifyPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_3q31L3shake_verify_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_3q31L3shake_verify_with_ctx_str(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        ctx,
+        ctxlen,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_3q31L3shake_verify_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_3q31L3shake_verify_with_ctx_str');
+  late final _OQS_SIG_qruov_3q31L3shake_verify_with_ctx_str =
+      _OQS_SIG_qruov_3q31L3shake_verify_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_3q7L10aes_keypair(
+    ffi.Pointer<ffi.Uint8> public_key,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_3q7L10aes_keypair(public_key, secret_key),
+    );
+  }
+
+  late final _OQS_SIG_qruov_3q7L10aes_keypairPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+        >
+      >('OQS_SIG_qruov_3q7L10aes_keypair');
+  late final _OQS_SIG_qruov_3q7L10aes_keypair =
+      _OQS_SIG_qruov_3q7L10aes_keypairPtr.asFunction<
+        int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+      >();
+
+  ffi.Pointer<OQS_SIG> OQS_SIG_qruov_3q7L10aes_new() {
+    return _OQS_SIG_qruov_3q7L10aes_new();
+  }
+
+  late final _OQS_SIG_qruov_3q7L10aes_newPtr =
+      _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
+        'OQS_SIG_qruov_3q7L10aes_new',
+      );
+  late final _OQS_SIG_qruov_3q7L10aes_new =
+      _OQS_SIG_qruov_3q7L10aes_newPtr.asFunction<
+        ffi.Pointer<OQS_SIG> Function()
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_3q7L10aes_sign(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_3q7L10aes_sign(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_3q7L10aes_signPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_3q7L10aes_sign');
+  late final _OQS_SIG_qruov_3q7L10aes_sign =
+      _OQS_SIG_qruov_3q7L10aes_signPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_3q7L10aes_sign_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_3q7L10aes_sign_with_ctx_str(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        ctx,
+        ctxlen,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_3q7L10aes_sign_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_3q7L10aes_sign_with_ctx_str');
+  late final _OQS_SIG_qruov_3q7L10aes_sign_with_ctx_str =
+      _OQS_SIG_qruov_3q7L10aes_sign_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_3q7L10aes_verify(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_3q7L10aes_verify(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_3q7L10aes_verifyPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_3q7L10aes_verify');
+  late final _OQS_SIG_qruov_3q7L10aes_verify =
+      _OQS_SIG_qruov_3q7L10aes_verifyPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_3q7L10aes_verify_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_3q7L10aes_verify_with_ctx_str(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        ctx,
+        ctxlen,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_3q7L10aes_verify_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_3q7L10aes_verify_with_ctx_str');
+  late final _OQS_SIG_qruov_3q7L10aes_verify_with_ctx_str =
+      _OQS_SIG_qruov_3q7L10aes_verify_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_3q7L10shake_keypair(
+    ffi.Pointer<ffi.Uint8> public_key,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_3q7L10shake_keypair(public_key, secret_key),
+    );
+  }
+
+  late final _OQS_SIG_qruov_3q7L10shake_keypairPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+        >
+      >('OQS_SIG_qruov_3q7L10shake_keypair');
+  late final _OQS_SIG_qruov_3q7L10shake_keypair =
+      _OQS_SIG_qruov_3q7L10shake_keypairPtr.asFunction<
+        int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+      >();
+
+  ffi.Pointer<OQS_SIG> OQS_SIG_qruov_3q7L10shake_new() {
+    return _OQS_SIG_qruov_3q7L10shake_new();
+  }
+
+  late final _OQS_SIG_qruov_3q7L10shake_newPtr =
+      _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
+        'OQS_SIG_qruov_3q7L10shake_new',
+      );
+  late final _OQS_SIG_qruov_3q7L10shake_new =
+      _OQS_SIG_qruov_3q7L10shake_newPtr.asFunction<
+        ffi.Pointer<OQS_SIG> Function()
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_3q7L10shake_sign(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_3q7L10shake_sign(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_3q7L10shake_signPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_3q7L10shake_sign');
+  late final _OQS_SIG_qruov_3q7L10shake_sign =
+      _OQS_SIG_qruov_3q7L10shake_signPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_3q7L10shake_sign_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_3q7L10shake_sign_with_ctx_str(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        ctx,
+        ctxlen,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_3q7L10shake_sign_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_3q7L10shake_sign_with_ctx_str');
+  late final _OQS_SIG_qruov_3q7L10shake_sign_with_ctx_str =
+      _OQS_SIG_qruov_3q7L10shake_sign_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_3q7L10shake_verify(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_3q7L10shake_verify(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_3q7L10shake_verifyPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_3q7L10shake_verify');
+  late final _OQS_SIG_qruov_3q7L10shake_verify =
+      _OQS_SIG_qruov_3q7L10shake_verifyPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_3q7L10shake_verify_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_3q7L10shake_verify_with_ctx_str(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        ctx,
+        ctxlen,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_3q7L10shake_verify_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_3q7L10shake_verify_with_ctx_str');
+  late final _OQS_SIG_qruov_3q7L10shake_verify_with_ctx_str =
+      _OQS_SIG_qruov_3q7L10shake_verify_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_5q127L10aes_keypair(
+    ffi.Pointer<ffi.Uint8> public_key,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_5q127L10aes_keypair(public_key, secret_key),
+    );
+  }
+
+  late final _OQS_SIG_qruov_5q127L10aes_keypairPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+        >
+      >('OQS_SIG_qruov_5q127L10aes_keypair');
+  late final _OQS_SIG_qruov_5q127L10aes_keypair =
+      _OQS_SIG_qruov_5q127L10aes_keypairPtr.asFunction<
+        int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+      >();
+
+  ffi.Pointer<OQS_SIG> OQS_SIG_qruov_5q127L10aes_new() {
+    return _OQS_SIG_qruov_5q127L10aes_new();
+  }
+
+  late final _OQS_SIG_qruov_5q127L10aes_newPtr =
+      _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
+        'OQS_SIG_qruov_5q127L10aes_new',
+      );
+  late final _OQS_SIG_qruov_5q127L10aes_new =
+      _OQS_SIG_qruov_5q127L10aes_newPtr.asFunction<
+        ffi.Pointer<OQS_SIG> Function()
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_5q127L10aes_sign(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_5q127L10aes_sign(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_5q127L10aes_signPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_5q127L10aes_sign');
+  late final _OQS_SIG_qruov_5q127L10aes_sign =
+      _OQS_SIG_qruov_5q127L10aes_signPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_5q127L10aes_sign_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_5q127L10aes_sign_with_ctx_str(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        ctx,
+        ctxlen,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_5q127L10aes_sign_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_5q127L10aes_sign_with_ctx_str');
+  late final _OQS_SIG_qruov_5q127L10aes_sign_with_ctx_str =
+      _OQS_SIG_qruov_5q127L10aes_sign_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_5q127L10aes_verify(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_5q127L10aes_verify(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_5q127L10aes_verifyPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_5q127L10aes_verify');
+  late final _OQS_SIG_qruov_5q127L10aes_verify =
+      _OQS_SIG_qruov_5q127L10aes_verifyPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_5q127L10aes_verify_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_5q127L10aes_verify_with_ctx_str(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        ctx,
+        ctxlen,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_5q127L10aes_verify_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_5q127L10aes_verify_with_ctx_str');
+  late final _OQS_SIG_qruov_5q127L10aes_verify_with_ctx_str =
+      _OQS_SIG_qruov_5q127L10aes_verify_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_5q127L10shake_keypair(
+    ffi.Pointer<ffi.Uint8> public_key,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_5q127L10shake_keypair(public_key, secret_key),
+    );
+  }
+
+  late final _OQS_SIG_qruov_5q127L10shake_keypairPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+        >
+      >('OQS_SIG_qruov_5q127L10shake_keypair');
+  late final _OQS_SIG_qruov_5q127L10shake_keypair =
+      _OQS_SIG_qruov_5q127L10shake_keypairPtr.asFunction<
+        int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+      >();
+
+  ffi.Pointer<OQS_SIG> OQS_SIG_qruov_5q127L10shake_new() {
+    return _OQS_SIG_qruov_5q127L10shake_new();
+  }
+
+  late final _OQS_SIG_qruov_5q127L10shake_newPtr =
+      _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
+        'OQS_SIG_qruov_5q127L10shake_new',
+      );
+  late final _OQS_SIG_qruov_5q127L10shake_new =
+      _OQS_SIG_qruov_5q127L10shake_newPtr.asFunction<
+        ffi.Pointer<OQS_SIG> Function()
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_5q127L10shake_sign(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_5q127L10shake_sign(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_5q127L10shake_signPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_5q127L10shake_sign');
+  late final _OQS_SIG_qruov_5q127L10shake_sign =
+      _OQS_SIG_qruov_5q127L10shake_signPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_5q127L10shake_sign_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_5q127L10shake_sign_with_ctx_str(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        ctx,
+        ctxlen,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_5q127L10shake_sign_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_5q127L10shake_sign_with_ctx_str');
+  late final _OQS_SIG_qruov_5q127L10shake_sign_with_ctx_str =
+      _OQS_SIG_qruov_5q127L10shake_sign_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_5q127L10shake_verify(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_5q127L10shake_verify(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_5q127L10shake_verifyPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_5q127L10shake_verify');
+  late final _OQS_SIG_qruov_5q127L10shake_verify =
+      _OQS_SIG_qruov_5q127L10shake_verifyPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_5q127L10shake_verify_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_5q127L10shake_verify_with_ctx_str(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        ctx,
+        ctxlen,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_5q127L10shake_verify_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_5q127L10shake_verify_with_ctx_str');
+  late final _OQS_SIG_qruov_5q127L10shake_verify_with_ctx_str =
+      _OQS_SIG_qruov_5q127L10shake_verify_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_5q127L3aes_keypair(
+    ffi.Pointer<ffi.Uint8> public_key,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_5q127L3aes_keypair(public_key, secret_key),
+    );
+  }
+
+  late final _OQS_SIG_qruov_5q127L3aes_keypairPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+        >
+      >('OQS_SIG_qruov_5q127L3aes_keypair');
+  late final _OQS_SIG_qruov_5q127L3aes_keypair =
+      _OQS_SIG_qruov_5q127L3aes_keypairPtr.asFunction<
+        int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+      >();
+
+  ffi.Pointer<OQS_SIG> OQS_SIG_qruov_5q127L3aes_new() {
+    return _OQS_SIG_qruov_5q127L3aes_new();
+  }
+
+  late final _OQS_SIG_qruov_5q127L3aes_newPtr =
+      _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
+        'OQS_SIG_qruov_5q127L3aes_new',
+      );
+  late final _OQS_SIG_qruov_5q127L3aes_new =
+      _OQS_SIG_qruov_5q127L3aes_newPtr.asFunction<
+        ffi.Pointer<OQS_SIG> Function()
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_5q127L3aes_sign(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_5q127L3aes_sign(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_5q127L3aes_signPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_5q127L3aes_sign');
+  late final _OQS_SIG_qruov_5q127L3aes_sign =
+      _OQS_SIG_qruov_5q127L3aes_signPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_5q127L3aes_sign_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_5q127L3aes_sign_with_ctx_str(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        ctx,
+        ctxlen,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_5q127L3aes_sign_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_5q127L3aes_sign_with_ctx_str');
+  late final _OQS_SIG_qruov_5q127L3aes_sign_with_ctx_str =
+      _OQS_SIG_qruov_5q127L3aes_sign_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_5q127L3aes_verify(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_5q127L3aes_verify(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_5q127L3aes_verifyPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_5q127L3aes_verify');
+  late final _OQS_SIG_qruov_5q127L3aes_verify =
+      _OQS_SIG_qruov_5q127L3aes_verifyPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_5q127L3aes_verify_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_5q127L3aes_verify_with_ctx_str(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        ctx,
+        ctxlen,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_5q127L3aes_verify_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_5q127L3aes_verify_with_ctx_str');
+  late final _OQS_SIG_qruov_5q127L3aes_verify_with_ctx_str =
+      _OQS_SIG_qruov_5q127L3aes_verify_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_5q127L3shake_keypair(
+    ffi.Pointer<ffi.Uint8> public_key,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_5q127L3shake_keypair(public_key, secret_key),
+    );
+  }
+
+  late final _OQS_SIG_qruov_5q127L3shake_keypairPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+        >
+      >('OQS_SIG_qruov_5q127L3shake_keypair');
+  late final _OQS_SIG_qruov_5q127L3shake_keypair =
+      _OQS_SIG_qruov_5q127L3shake_keypairPtr.asFunction<
+        int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+      >();
+
+  ffi.Pointer<OQS_SIG> OQS_SIG_qruov_5q127L3shake_new() {
+    return _OQS_SIG_qruov_5q127L3shake_new();
+  }
+
+  late final _OQS_SIG_qruov_5q127L3shake_newPtr =
+      _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
+        'OQS_SIG_qruov_5q127L3shake_new',
+      );
+  late final _OQS_SIG_qruov_5q127L3shake_new =
+      _OQS_SIG_qruov_5q127L3shake_newPtr.asFunction<
+        ffi.Pointer<OQS_SIG> Function()
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_5q127L3shake_sign(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_5q127L3shake_sign(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_5q127L3shake_signPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_5q127L3shake_sign');
+  late final _OQS_SIG_qruov_5q127L3shake_sign =
+      _OQS_SIG_qruov_5q127L3shake_signPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_5q127L3shake_sign_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_5q127L3shake_sign_with_ctx_str(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        ctx,
+        ctxlen,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_5q127L3shake_sign_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_5q127L3shake_sign_with_ctx_str');
+  late final _OQS_SIG_qruov_5q127L3shake_sign_with_ctx_str =
+      _OQS_SIG_qruov_5q127L3shake_sign_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_5q127L3shake_verify(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_5q127L3shake_verify(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_5q127L3shake_verifyPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_5q127L3shake_verify');
+  late final _OQS_SIG_qruov_5q127L3shake_verify =
+      _OQS_SIG_qruov_5q127L3shake_verifyPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_5q127L3shake_verify_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_5q127L3shake_verify_with_ctx_str(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        ctx,
+        ctxlen,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_5q127L3shake_verify_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_5q127L3shake_verify_with_ctx_str');
+  late final _OQS_SIG_qruov_5q127L3shake_verify_with_ctx_str =
+      _OQS_SIG_qruov_5q127L3shake_verify_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_5q31L10aes_keypair(
+    ffi.Pointer<ffi.Uint8> public_key,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_5q31L10aes_keypair(public_key, secret_key),
+    );
+  }
+
+  late final _OQS_SIG_qruov_5q31L10aes_keypairPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+        >
+      >('OQS_SIG_qruov_5q31L10aes_keypair');
+  late final _OQS_SIG_qruov_5q31L10aes_keypair =
+      _OQS_SIG_qruov_5q31L10aes_keypairPtr.asFunction<
+        int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+      >();
+
+  ffi.Pointer<OQS_SIG> OQS_SIG_qruov_5q31L10aes_new() {
+    return _OQS_SIG_qruov_5q31L10aes_new();
+  }
+
+  late final _OQS_SIG_qruov_5q31L10aes_newPtr =
+      _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
+        'OQS_SIG_qruov_5q31L10aes_new',
+      );
+  late final _OQS_SIG_qruov_5q31L10aes_new =
+      _OQS_SIG_qruov_5q31L10aes_newPtr.asFunction<
+        ffi.Pointer<OQS_SIG> Function()
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_5q31L10aes_sign(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_5q31L10aes_sign(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_5q31L10aes_signPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_5q31L10aes_sign');
+  late final _OQS_SIG_qruov_5q31L10aes_sign =
+      _OQS_SIG_qruov_5q31L10aes_signPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_5q31L10aes_sign_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_5q31L10aes_sign_with_ctx_str(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        ctx,
+        ctxlen,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_5q31L10aes_sign_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_5q31L10aes_sign_with_ctx_str');
+  late final _OQS_SIG_qruov_5q31L10aes_sign_with_ctx_str =
+      _OQS_SIG_qruov_5q31L10aes_sign_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_5q31L10aes_verify(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_5q31L10aes_verify(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_5q31L10aes_verifyPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_5q31L10aes_verify');
+  late final _OQS_SIG_qruov_5q31L10aes_verify =
+      _OQS_SIG_qruov_5q31L10aes_verifyPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_5q31L10aes_verify_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_5q31L10aes_verify_with_ctx_str(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        ctx,
+        ctxlen,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_5q31L10aes_verify_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_5q31L10aes_verify_with_ctx_str');
+  late final _OQS_SIG_qruov_5q31L10aes_verify_with_ctx_str =
+      _OQS_SIG_qruov_5q31L10aes_verify_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_5q31L10shake_keypair(
+    ffi.Pointer<ffi.Uint8> public_key,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_5q31L10shake_keypair(public_key, secret_key),
+    );
+  }
+
+  late final _OQS_SIG_qruov_5q31L10shake_keypairPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+        >
+      >('OQS_SIG_qruov_5q31L10shake_keypair');
+  late final _OQS_SIG_qruov_5q31L10shake_keypair =
+      _OQS_SIG_qruov_5q31L10shake_keypairPtr.asFunction<
+        int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+      >();
+
+  ffi.Pointer<OQS_SIG> OQS_SIG_qruov_5q31L10shake_new() {
+    return _OQS_SIG_qruov_5q31L10shake_new();
+  }
+
+  late final _OQS_SIG_qruov_5q31L10shake_newPtr =
+      _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
+        'OQS_SIG_qruov_5q31L10shake_new',
+      );
+  late final _OQS_SIG_qruov_5q31L10shake_new =
+      _OQS_SIG_qruov_5q31L10shake_newPtr.asFunction<
+        ffi.Pointer<OQS_SIG> Function()
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_5q31L10shake_sign(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_5q31L10shake_sign(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_5q31L10shake_signPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_5q31L10shake_sign');
+  late final _OQS_SIG_qruov_5q31L10shake_sign =
+      _OQS_SIG_qruov_5q31L10shake_signPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_5q31L10shake_sign_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_5q31L10shake_sign_with_ctx_str(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        ctx,
+        ctxlen,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_5q31L10shake_sign_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_5q31L10shake_sign_with_ctx_str');
+  late final _OQS_SIG_qruov_5q31L10shake_sign_with_ctx_str =
+      _OQS_SIG_qruov_5q31L10shake_sign_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_5q31L10shake_verify(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_5q31L10shake_verify(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_5q31L10shake_verifyPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_5q31L10shake_verify');
+  late final _OQS_SIG_qruov_5q31L10shake_verify =
+      _OQS_SIG_qruov_5q31L10shake_verifyPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_5q31L10shake_verify_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_5q31L10shake_verify_with_ctx_str(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        ctx,
+        ctxlen,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_5q31L10shake_verify_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_5q31L10shake_verify_with_ctx_str');
+  late final _OQS_SIG_qruov_5q31L10shake_verify_with_ctx_str =
+      _OQS_SIG_qruov_5q31L10shake_verify_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_5q31L3aes_keypair(
+    ffi.Pointer<ffi.Uint8> public_key,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_5q31L3aes_keypair(public_key, secret_key),
+    );
+  }
+
+  late final _OQS_SIG_qruov_5q31L3aes_keypairPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+        >
+      >('OQS_SIG_qruov_5q31L3aes_keypair');
+  late final _OQS_SIG_qruov_5q31L3aes_keypair =
+      _OQS_SIG_qruov_5q31L3aes_keypairPtr.asFunction<
+        int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+      >();
+
+  ffi.Pointer<OQS_SIG> OQS_SIG_qruov_5q31L3aes_new() {
+    return _OQS_SIG_qruov_5q31L3aes_new();
+  }
+
+  late final _OQS_SIG_qruov_5q31L3aes_newPtr =
+      _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
+        'OQS_SIG_qruov_5q31L3aes_new',
+      );
+  late final _OQS_SIG_qruov_5q31L3aes_new =
+      _OQS_SIG_qruov_5q31L3aes_newPtr.asFunction<
+        ffi.Pointer<OQS_SIG> Function()
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_5q31L3aes_sign(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_5q31L3aes_sign(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_5q31L3aes_signPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_5q31L3aes_sign');
+  late final _OQS_SIG_qruov_5q31L3aes_sign =
+      _OQS_SIG_qruov_5q31L3aes_signPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_5q31L3aes_sign_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_5q31L3aes_sign_with_ctx_str(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        ctx,
+        ctxlen,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_5q31L3aes_sign_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_5q31L3aes_sign_with_ctx_str');
+  late final _OQS_SIG_qruov_5q31L3aes_sign_with_ctx_str =
+      _OQS_SIG_qruov_5q31L3aes_sign_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_5q31L3aes_verify(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_5q31L3aes_verify(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_5q31L3aes_verifyPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_5q31L3aes_verify');
+  late final _OQS_SIG_qruov_5q31L3aes_verify =
+      _OQS_SIG_qruov_5q31L3aes_verifyPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_5q31L3aes_verify_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_5q31L3aes_verify_with_ctx_str(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        ctx,
+        ctxlen,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_5q31L3aes_verify_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_5q31L3aes_verify_with_ctx_str');
+  late final _OQS_SIG_qruov_5q31L3aes_verify_with_ctx_str =
+      _OQS_SIG_qruov_5q31L3aes_verify_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_5q31L3shake_keypair(
+    ffi.Pointer<ffi.Uint8> public_key,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_5q31L3shake_keypair(public_key, secret_key),
+    );
+  }
+
+  late final _OQS_SIG_qruov_5q31L3shake_keypairPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+        >
+      >('OQS_SIG_qruov_5q31L3shake_keypair');
+  late final _OQS_SIG_qruov_5q31L3shake_keypair =
+      _OQS_SIG_qruov_5q31L3shake_keypairPtr.asFunction<
+        int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+      >();
+
+  ffi.Pointer<OQS_SIG> OQS_SIG_qruov_5q31L3shake_new() {
+    return _OQS_SIG_qruov_5q31L3shake_new();
+  }
+
+  late final _OQS_SIG_qruov_5q31L3shake_newPtr =
+      _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
+        'OQS_SIG_qruov_5q31L3shake_new',
+      );
+  late final _OQS_SIG_qruov_5q31L3shake_new =
+      _OQS_SIG_qruov_5q31L3shake_newPtr.asFunction<
+        ffi.Pointer<OQS_SIG> Function()
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_5q31L3shake_sign(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_5q31L3shake_sign(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_5q31L3shake_signPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_5q31L3shake_sign');
+  late final _OQS_SIG_qruov_5q31L3shake_sign =
+      _OQS_SIG_qruov_5q31L3shake_signPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_5q31L3shake_sign_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_5q31L3shake_sign_with_ctx_str(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        ctx,
+        ctxlen,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_5q31L3shake_sign_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_5q31L3shake_sign_with_ctx_str');
+  late final _OQS_SIG_qruov_5q31L3shake_sign_with_ctx_str =
+      _OQS_SIG_qruov_5q31L3shake_sign_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_5q31L3shake_verify(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_5q31L3shake_verify(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_5q31L3shake_verifyPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_5q31L3shake_verify');
+  late final _OQS_SIG_qruov_5q31L3shake_verify =
+      _OQS_SIG_qruov_5q31L3shake_verifyPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_5q31L3shake_verify_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_5q31L3shake_verify_with_ctx_str(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        ctx,
+        ctxlen,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_5q31L3shake_verify_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_5q31L3shake_verify_with_ctx_str');
+  late final _OQS_SIG_qruov_5q31L3shake_verify_with_ctx_str =
+      _OQS_SIG_qruov_5q31L3shake_verify_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_5q7L10aes_keypair(
+    ffi.Pointer<ffi.Uint8> public_key,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_5q7L10aes_keypair(public_key, secret_key),
+    );
+  }
+
+  late final _OQS_SIG_qruov_5q7L10aes_keypairPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+        >
+      >('OQS_SIG_qruov_5q7L10aes_keypair');
+  late final _OQS_SIG_qruov_5q7L10aes_keypair =
+      _OQS_SIG_qruov_5q7L10aes_keypairPtr.asFunction<
+        int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+      >();
+
+  ffi.Pointer<OQS_SIG> OQS_SIG_qruov_5q7L10aes_new() {
+    return _OQS_SIG_qruov_5q7L10aes_new();
+  }
+
+  late final _OQS_SIG_qruov_5q7L10aes_newPtr =
+      _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
+        'OQS_SIG_qruov_5q7L10aes_new',
+      );
+  late final _OQS_SIG_qruov_5q7L10aes_new =
+      _OQS_SIG_qruov_5q7L10aes_newPtr.asFunction<
+        ffi.Pointer<OQS_SIG> Function()
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_5q7L10aes_sign(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_5q7L10aes_sign(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_5q7L10aes_signPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_5q7L10aes_sign');
+  late final _OQS_SIG_qruov_5q7L10aes_sign =
+      _OQS_SIG_qruov_5q7L10aes_signPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_5q7L10aes_sign_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_5q7L10aes_sign_with_ctx_str(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        ctx,
+        ctxlen,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_5q7L10aes_sign_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_5q7L10aes_sign_with_ctx_str');
+  late final _OQS_SIG_qruov_5q7L10aes_sign_with_ctx_str =
+      _OQS_SIG_qruov_5q7L10aes_sign_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_5q7L10aes_verify(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_5q7L10aes_verify(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_5q7L10aes_verifyPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_5q7L10aes_verify');
+  late final _OQS_SIG_qruov_5q7L10aes_verify =
+      _OQS_SIG_qruov_5q7L10aes_verifyPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_5q7L10aes_verify_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_5q7L10aes_verify_with_ctx_str(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        ctx,
+        ctxlen,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_5q7L10aes_verify_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_5q7L10aes_verify_with_ctx_str');
+  late final _OQS_SIG_qruov_5q7L10aes_verify_with_ctx_str =
+      _OQS_SIG_qruov_5q7L10aes_verify_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_5q7L10shake_keypair(
+    ffi.Pointer<ffi.Uint8> public_key,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_5q7L10shake_keypair(public_key, secret_key),
+    );
+  }
+
+  late final _OQS_SIG_qruov_5q7L10shake_keypairPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+        >
+      >('OQS_SIG_qruov_5q7L10shake_keypair');
+  late final _OQS_SIG_qruov_5q7L10shake_keypair =
+      _OQS_SIG_qruov_5q7L10shake_keypairPtr.asFunction<
+        int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+      >();
+
+  ffi.Pointer<OQS_SIG> OQS_SIG_qruov_5q7L10shake_new() {
+    return _OQS_SIG_qruov_5q7L10shake_new();
+  }
+
+  late final _OQS_SIG_qruov_5q7L10shake_newPtr =
+      _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
+        'OQS_SIG_qruov_5q7L10shake_new',
+      );
+  late final _OQS_SIG_qruov_5q7L10shake_new =
+      _OQS_SIG_qruov_5q7L10shake_newPtr.asFunction<
+        ffi.Pointer<OQS_SIG> Function()
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_5q7L10shake_sign(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_5q7L10shake_sign(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_5q7L10shake_signPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_5q7L10shake_sign');
+  late final _OQS_SIG_qruov_5q7L10shake_sign =
+      _OQS_SIG_qruov_5q7L10shake_signPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_5q7L10shake_sign_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_5q7L10shake_sign_with_ctx_str(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        ctx,
+        ctxlen,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_5q7L10shake_sign_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_5q7L10shake_sign_with_ctx_str');
+  late final _OQS_SIG_qruov_5q7L10shake_sign_with_ctx_str =
+      _OQS_SIG_qruov_5q7L10shake_sign_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_5q7L10shake_verify(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_5q7L10shake_verify(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_5q7L10shake_verifyPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_5q7L10shake_verify');
+  late final _OQS_SIG_qruov_5q7L10shake_verify =
+      _OQS_SIG_qruov_5q7L10shake_verifyPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_qruov_5q7L10shake_verify_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_qruov_5q7L10shake_verify_with_ctx_str(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        ctx,
+        ctxlen,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_qruov_5q7L10shake_verify_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_qruov_5q7L10shake_verify_with_ctx_str');
+  late final _OQS_SIG_qruov_5q7L10shake_verify_with_ctx_str =
+      _OQS_SIG_qruov_5q7L10shake_verify_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_sdith_l1_gf2_fast_cipherpow_keypair(
+    ffi.Pointer<ffi.Uint8> public_key,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_sdith_l1_gf2_fast_cipherpow_keypair(public_key, secret_key),
+    );
+  }
+
+  late final _OQS_SIG_sdith_l1_gf2_fast_cipherpow_keypairPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+        >
+      >('OQS_SIG_sdith_l1_gf2_fast_cipherpow_keypair');
+  late final _OQS_SIG_sdith_l1_gf2_fast_cipherpow_keypair =
+      _OQS_SIG_sdith_l1_gf2_fast_cipherpow_keypairPtr.asFunction<
+        int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+      >();
+
+  ffi.Pointer<OQS_SIG> OQS_SIG_sdith_l1_gf2_fast_cipherpow_new() {
+    return _OQS_SIG_sdith_l1_gf2_fast_cipherpow_new();
+  }
+
+  late final _OQS_SIG_sdith_l1_gf2_fast_cipherpow_newPtr =
+      _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
+        'OQS_SIG_sdith_l1_gf2_fast_cipherpow_new',
+      );
+  late final _OQS_SIG_sdith_l1_gf2_fast_cipherpow_new =
+      _OQS_SIG_sdith_l1_gf2_fast_cipherpow_newPtr.asFunction<
+        ffi.Pointer<OQS_SIG> Function()
+      >();
+
+  OQS_STATUS OQS_SIG_sdith_l1_gf2_fast_cipherpow_sign(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_sdith_l1_gf2_fast_cipherpow_sign(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_sdith_l1_gf2_fast_cipherpow_signPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_sdith_l1_gf2_fast_cipherpow_sign');
+  late final _OQS_SIG_sdith_l1_gf2_fast_cipherpow_sign =
+      _OQS_SIG_sdith_l1_gf2_fast_cipherpow_signPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_sdith_l1_gf2_fast_cipherpow_sign_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_sdith_l1_gf2_fast_cipherpow_sign_with_ctx_str(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        ctx,
+        ctxlen,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_sdith_l1_gf2_fast_cipherpow_sign_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_sdith_l1_gf2_fast_cipherpow_sign_with_ctx_str');
+  late final _OQS_SIG_sdith_l1_gf2_fast_cipherpow_sign_with_ctx_str =
+      _OQS_SIG_sdith_l1_gf2_fast_cipherpow_sign_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_sdith_l1_gf2_fast_cipherpow_verify(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_sdith_l1_gf2_fast_cipherpow_verify(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_sdith_l1_gf2_fast_cipherpow_verifyPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_sdith_l1_gf2_fast_cipherpow_verify');
+  late final _OQS_SIG_sdith_l1_gf2_fast_cipherpow_verify =
+      _OQS_SIG_sdith_l1_gf2_fast_cipherpow_verifyPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_sdith_l1_gf2_fast_cipherpow_verify_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_sdith_l1_gf2_fast_cipherpow_verify_with_ctx_str(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        ctx,
+        ctxlen,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_sdith_l1_gf2_fast_cipherpow_verify_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_sdith_l1_gf2_fast_cipherpow_verify_with_ctx_str');
+  late final _OQS_SIG_sdith_l1_gf2_fast_cipherpow_verify_with_ctx_str =
+      _OQS_SIG_sdith_l1_gf2_fast_cipherpow_verify_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_sdith_l1_gf2_fast_keypair(
+    ffi.Pointer<ffi.Uint8> public_key,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_sdith_l1_gf2_fast_keypair(public_key, secret_key),
+    );
+  }
+
+  late final _OQS_SIG_sdith_l1_gf2_fast_keypairPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+        >
+      >('OQS_SIG_sdith_l1_gf2_fast_keypair');
+  late final _OQS_SIG_sdith_l1_gf2_fast_keypair =
+      _OQS_SIG_sdith_l1_gf2_fast_keypairPtr.asFunction<
+        int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+      >();
+
+  ffi.Pointer<OQS_SIG> OQS_SIG_sdith_l1_gf2_fast_new() {
+    return _OQS_SIG_sdith_l1_gf2_fast_new();
+  }
+
+  late final _OQS_SIG_sdith_l1_gf2_fast_newPtr =
+      _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
+        'OQS_SIG_sdith_l1_gf2_fast_new',
+      );
+  late final _OQS_SIG_sdith_l1_gf2_fast_new =
+      _OQS_SIG_sdith_l1_gf2_fast_newPtr.asFunction<
+        ffi.Pointer<OQS_SIG> Function()
+      >();
+
+  OQS_STATUS OQS_SIG_sdith_l1_gf2_fast_sign(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_sdith_l1_gf2_fast_sign(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_sdith_l1_gf2_fast_signPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_sdith_l1_gf2_fast_sign');
+  late final _OQS_SIG_sdith_l1_gf2_fast_sign =
+      _OQS_SIG_sdith_l1_gf2_fast_signPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_sdith_l1_gf2_fast_sign_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_sdith_l1_gf2_fast_sign_with_ctx_str(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        ctx,
+        ctxlen,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_sdith_l1_gf2_fast_sign_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_sdith_l1_gf2_fast_sign_with_ctx_str');
+  late final _OQS_SIG_sdith_l1_gf2_fast_sign_with_ctx_str =
+      _OQS_SIG_sdith_l1_gf2_fast_sign_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_sdith_l1_gf2_fast_verify(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_sdith_l1_gf2_fast_verify(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_sdith_l1_gf2_fast_verifyPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_sdith_l1_gf2_fast_verify');
+  late final _OQS_SIG_sdith_l1_gf2_fast_verify =
+      _OQS_SIG_sdith_l1_gf2_fast_verifyPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_sdith_l1_gf2_fast_verify_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_sdith_l1_gf2_fast_verify_with_ctx_str(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        ctx,
+        ctxlen,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_sdith_l1_gf2_fast_verify_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_sdith_l1_gf2_fast_verify_with_ctx_str');
+  late final _OQS_SIG_sdith_l1_gf2_fast_verify_with_ctx_str =
+      _OQS_SIG_sdith_l1_gf2_fast_verify_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_sdith_l1_gf2_short_cipherpow_keypair(
+    ffi.Pointer<ffi.Uint8> public_key,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_sdith_l1_gf2_short_cipherpow_keypair(public_key, secret_key),
+    );
+  }
+
+  late final _OQS_SIG_sdith_l1_gf2_short_cipherpow_keypairPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+        >
+      >('OQS_SIG_sdith_l1_gf2_short_cipherpow_keypair');
+  late final _OQS_SIG_sdith_l1_gf2_short_cipherpow_keypair =
+      _OQS_SIG_sdith_l1_gf2_short_cipherpow_keypairPtr.asFunction<
+        int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+      >();
+
+  ffi.Pointer<OQS_SIG> OQS_SIG_sdith_l1_gf2_short_cipherpow_new() {
+    return _OQS_SIG_sdith_l1_gf2_short_cipherpow_new();
+  }
+
+  late final _OQS_SIG_sdith_l1_gf2_short_cipherpow_newPtr =
+      _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
+        'OQS_SIG_sdith_l1_gf2_short_cipherpow_new',
+      );
+  late final _OQS_SIG_sdith_l1_gf2_short_cipherpow_new =
+      _OQS_SIG_sdith_l1_gf2_short_cipherpow_newPtr.asFunction<
+        ffi.Pointer<OQS_SIG> Function()
+      >();
+
+  OQS_STATUS OQS_SIG_sdith_l1_gf2_short_cipherpow_sign(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_sdith_l1_gf2_short_cipherpow_sign(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_sdith_l1_gf2_short_cipherpow_signPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_sdith_l1_gf2_short_cipherpow_sign');
+  late final _OQS_SIG_sdith_l1_gf2_short_cipherpow_sign =
+      _OQS_SIG_sdith_l1_gf2_short_cipherpow_signPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_sdith_l1_gf2_short_cipherpow_sign_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_sdith_l1_gf2_short_cipherpow_sign_with_ctx_str(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        ctx,
+        ctxlen,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_sdith_l1_gf2_short_cipherpow_sign_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_sdith_l1_gf2_short_cipherpow_sign_with_ctx_str');
+  late final _OQS_SIG_sdith_l1_gf2_short_cipherpow_sign_with_ctx_str =
+      _OQS_SIG_sdith_l1_gf2_short_cipherpow_sign_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_sdith_l1_gf2_short_cipherpow_verify(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_sdith_l1_gf2_short_cipherpow_verify(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_sdith_l1_gf2_short_cipherpow_verifyPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_sdith_l1_gf2_short_cipherpow_verify');
+  late final _OQS_SIG_sdith_l1_gf2_short_cipherpow_verify =
+      _OQS_SIG_sdith_l1_gf2_short_cipherpow_verifyPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_sdith_l1_gf2_short_cipherpow_verify_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_sdith_l1_gf2_short_cipherpow_verify_with_ctx_str(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        ctx,
+        ctxlen,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_sdith_l1_gf2_short_cipherpow_verify_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_sdith_l1_gf2_short_cipherpow_verify_with_ctx_str');
+  late final _OQS_SIG_sdith_l1_gf2_short_cipherpow_verify_with_ctx_str =
+      _OQS_SIG_sdith_l1_gf2_short_cipherpow_verify_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_sdith_l1_gf2_short_keypair(
+    ffi.Pointer<ffi.Uint8> public_key,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_sdith_l1_gf2_short_keypair(public_key, secret_key),
+    );
+  }
+
+  late final _OQS_SIG_sdith_l1_gf2_short_keypairPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+        >
+      >('OQS_SIG_sdith_l1_gf2_short_keypair');
+  late final _OQS_SIG_sdith_l1_gf2_short_keypair =
+      _OQS_SIG_sdith_l1_gf2_short_keypairPtr.asFunction<
+        int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+      >();
+
+  ffi.Pointer<OQS_SIG> OQS_SIG_sdith_l1_gf2_short_new() {
+    return _OQS_SIG_sdith_l1_gf2_short_new();
+  }
+
+  late final _OQS_SIG_sdith_l1_gf2_short_newPtr =
+      _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
+        'OQS_SIG_sdith_l1_gf2_short_new',
+      );
+  late final _OQS_SIG_sdith_l1_gf2_short_new =
+      _OQS_SIG_sdith_l1_gf2_short_newPtr.asFunction<
+        ffi.Pointer<OQS_SIG> Function()
+      >();
+
+  OQS_STATUS OQS_SIG_sdith_l1_gf2_short_sign(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_sdith_l1_gf2_short_sign(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_sdith_l1_gf2_short_signPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_sdith_l1_gf2_short_sign');
+  late final _OQS_SIG_sdith_l1_gf2_short_sign =
+      _OQS_SIG_sdith_l1_gf2_short_signPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_sdith_l1_gf2_short_sign_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_sdith_l1_gf2_short_sign_with_ctx_str(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        ctx,
+        ctxlen,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_sdith_l1_gf2_short_sign_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_sdith_l1_gf2_short_sign_with_ctx_str');
+  late final _OQS_SIG_sdith_l1_gf2_short_sign_with_ctx_str =
+      _OQS_SIG_sdith_l1_gf2_short_sign_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_sdith_l1_gf2_short_verify(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_sdith_l1_gf2_short_verify(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_sdith_l1_gf2_short_verifyPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_sdith_l1_gf2_short_verify');
+  late final _OQS_SIG_sdith_l1_gf2_short_verify =
+      _OQS_SIG_sdith_l1_gf2_short_verifyPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_sdith_l1_gf2_short_verify_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_sdith_l1_gf2_short_verify_with_ctx_str(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        ctx,
+        ctxlen,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_sdith_l1_gf2_short_verify_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_sdith_l1_gf2_short_verify_with_ctx_str');
+  late final _OQS_SIG_sdith_l1_gf2_short_verify_with_ctx_str =
+      _OQS_SIG_sdith_l1_gf2_short_verify_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_sdith_l3_gf2_fast_cipherpow_keypair(
+    ffi.Pointer<ffi.Uint8> public_key,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_sdith_l3_gf2_fast_cipherpow_keypair(public_key, secret_key),
+    );
+  }
+
+  late final _OQS_SIG_sdith_l3_gf2_fast_cipherpow_keypairPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+        >
+      >('OQS_SIG_sdith_l3_gf2_fast_cipherpow_keypair');
+  late final _OQS_SIG_sdith_l3_gf2_fast_cipherpow_keypair =
+      _OQS_SIG_sdith_l3_gf2_fast_cipherpow_keypairPtr.asFunction<
+        int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+      >();
+
+  ffi.Pointer<OQS_SIG> OQS_SIG_sdith_l3_gf2_fast_cipherpow_new() {
+    return _OQS_SIG_sdith_l3_gf2_fast_cipherpow_new();
+  }
+
+  late final _OQS_SIG_sdith_l3_gf2_fast_cipherpow_newPtr =
+      _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
+        'OQS_SIG_sdith_l3_gf2_fast_cipherpow_new',
+      );
+  late final _OQS_SIG_sdith_l3_gf2_fast_cipherpow_new =
+      _OQS_SIG_sdith_l3_gf2_fast_cipherpow_newPtr.asFunction<
+        ffi.Pointer<OQS_SIG> Function()
+      >();
+
+  OQS_STATUS OQS_SIG_sdith_l3_gf2_fast_cipherpow_sign(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_sdith_l3_gf2_fast_cipherpow_sign(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_sdith_l3_gf2_fast_cipherpow_signPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_sdith_l3_gf2_fast_cipherpow_sign');
+  late final _OQS_SIG_sdith_l3_gf2_fast_cipherpow_sign =
+      _OQS_SIG_sdith_l3_gf2_fast_cipherpow_signPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_sdith_l3_gf2_fast_cipherpow_sign_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_sdith_l3_gf2_fast_cipherpow_sign_with_ctx_str(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        ctx,
+        ctxlen,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_sdith_l3_gf2_fast_cipherpow_sign_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_sdith_l3_gf2_fast_cipherpow_sign_with_ctx_str');
+  late final _OQS_SIG_sdith_l3_gf2_fast_cipherpow_sign_with_ctx_str =
+      _OQS_SIG_sdith_l3_gf2_fast_cipherpow_sign_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_sdith_l3_gf2_fast_cipherpow_verify(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_sdith_l3_gf2_fast_cipherpow_verify(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_sdith_l3_gf2_fast_cipherpow_verifyPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_sdith_l3_gf2_fast_cipherpow_verify');
+  late final _OQS_SIG_sdith_l3_gf2_fast_cipherpow_verify =
+      _OQS_SIG_sdith_l3_gf2_fast_cipherpow_verifyPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_sdith_l3_gf2_fast_cipherpow_verify_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_sdith_l3_gf2_fast_cipherpow_verify_with_ctx_str(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        ctx,
+        ctxlen,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_sdith_l3_gf2_fast_cipherpow_verify_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_sdith_l3_gf2_fast_cipherpow_verify_with_ctx_str');
+  late final _OQS_SIG_sdith_l3_gf2_fast_cipherpow_verify_with_ctx_str =
+      _OQS_SIG_sdith_l3_gf2_fast_cipherpow_verify_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_sdith_l3_gf2_fast_keypair(
+    ffi.Pointer<ffi.Uint8> public_key,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_sdith_l3_gf2_fast_keypair(public_key, secret_key),
+    );
+  }
+
+  late final _OQS_SIG_sdith_l3_gf2_fast_keypairPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+        >
+      >('OQS_SIG_sdith_l3_gf2_fast_keypair');
+  late final _OQS_SIG_sdith_l3_gf2_fast_keypair =
+      _OQS_SIG_sdith_l3_gf2_fast_keypairPtr.asFunction<
+        int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+      >();
+
+  ffi.Pointer<OQS_SIG> OQS_SIG_sdith_l3_gf2_fast_new() {
+    return _OQS_SIG_sdith_l3_gf2_fast_new();
+  }
+
+  late final _OQS_SIG_sdith_l3_gf2_fast_newPtr =
+      _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
+        'OQS_SIG_sdith_l3_gf2_fast_new',
+      );
+  late final _OQS_SIG_sdith_l3_gf2_fast_new =
+      _OQS_SIG_sdith_l3_gf2_fast_newPtr.asFunction<
+        ffi.Pointer<OQS_SIG> Function()
+      >();
+
+  OQS_STATUS OQS_SIG_sdith_l3_gf2_fast_sign(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_sdith_l3_gf2_fast_sign(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_sdith_l3_gf2_fast_signPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_sdith_l3_gf2_fast_sign');
+  late final _OQS_SIG_sdith_l3_gf2_fast_sign =
+      _OQS_SIG_sdith_l3_gf2_fast_signPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_sdith_l3_gf2_fast_sign_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_sdith_l3_gf2_fast_sign_with_ctx_str(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        ctx,
+        ctxlen,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_sdith_l3_gf2_fast_sign_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_sdith_l3_gf2_fast_sign_with_ctx_str');
+  late final _OQS_SIG_sdith_l3_gf2_fast_sign_with_ctx_str =
+      _OQS_SIG_sdith_l3_gf2_fast_sign_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_sdith_l3_gf2_fast_verify(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_sdith_l3_gf2_fast_verify(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_sdith_l3_gf2_fast_verifyPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_sdith_l3_gf2_fast_verify');
+  late final _OQS_SIG_sdith_l3_gf2_fast_verify =
+      _OQS_SIG_sdith_l3_gf2_fast_verifyPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_sdith_l3_gf2_fast_verify_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_sdith_l3_gf2_fast_verify_with_ctx_str(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        ctx,
+        ctxlen,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_sdith_l3_gf2_fast_verify_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_sdith_l3_gf2_fast_verify_with_ctx_str');
+  late final _OQS_SIG_sdith_l3_gf2_fast_verify_with_ctx_str =
+      _OQS_SIG_sdith_l3_gf2_fast_verify_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_sdith_l3_gf2_short_cipherpow_keypair(
+    ffi.Pointer<ffi.Uint8> public_key,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_sdith_l3_gf2_short_cipherpow_keypair(public_key, secret_key),
+    );
+  }
+
+  late final _OQS_SIG_sdith_l3_gf2_short_cipherpow_keypairPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+        >
+      >('OQS_SIG_sdith_l3_gf2_short_cipherpow_keypair');
+  late final _OQS_SIG_sdith_l3_gf2_short_cipherpow_keypair =
+      _OQS_SIG_sdith_l3_gf2_short_cipherpow_keypairPtr.asFunction<
+        int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+      >();
+
+  ffi.Pointer<OQS_SIG> OQS_SIG_sdith_l3_gf2_short_cipherpow_new() {
+    return _OQS_SIG_sdith_l3_gf2_short_cipherpow_new();
+  }
+
+  late final _OQS_SIG_sdith_l3_gf2_short_cipherpow_newPtr =
+      _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
+        'OQS_SIG_sdith_l3_gf2_short_cipherpow_new',
+      );
+  late final _OQS_SIG_sdith_l3_gf2_short_cipherpow_new =
+      _OQS_SIG_sdith_l3_gf2_short_cipherpow_newPtr.asFunction<
+        ffi.Pointer<OQS_SIG> Function()
+      >();
+
+  OQS_STATUS OQS_SIG_sdith_l3_gf2_short_cipherpow_sign(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_sdith_l3_gf2_short_cipherpow_sign(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_sdith_l3_gf2_short_cipherpow_signPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_sdith_l3_gf2_short_cipherpow_sign');
+  late final _OQS_SIG_sdith_l3_gf2_short_cipherpow_sign =
+      _OQS_SIG_sdith_l3_gf2_short_cipherpow_signPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_sdith_l3_gf2_short_cipherpow_sign_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_sdith_l3_gf2_short_cipherpow_sign_with_ctx_str(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        ctx,
+        ctxlen,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_sdith_l3_gf2_short_cipherpow_sign_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_sdith_l3_gf2_short_cipherpow_sign_with_ctx_str');
+  late final _OQS_SIG_sdith_l3_gf2_short_cipherpow_sign_with_ctx_str =
+      _OQS_SIG_sdith_l3_gf2_short_cipherpow_sign_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_sdith_l3_gf2_short_cipherpow_verify(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_sdith_l3_gf2_short_cipherpow_verify(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_sdith_l3_gf2_short_cipherpow_verifyPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_sdith_l3_gf2_short_cipherpow_verify');
+  late final _OQS_SIG_sdith_l3_gf2_short_cipherpow_verify =
+      _OQS_SIG_sdith_l3_gf2_short_cipherpow_verifyPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_sdith_l3_gf2_short_cipherpow_verify_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_sdith_l3_gf2_short_cipherpow_verify_with_ctx_str(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        ctx,
+        ctxlen,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_sdith_l3_gf2_short_cipherpow_verify_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_sdith_l3_gf2_short_cipherpow_verify_with_ctx_str');
+  late final _OQS_SIG_sdith_l3_gf2_short_cipherpow_verify_with_ctx_str =
+      _OQS_SIG_sdith_l3_gf2_short_cipherpow_verify_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_sdith_l3_gf2_short_keypair(
+    ffi.Pointer<ffi.Uint8> public_key,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_sdith_l3_gf2_short_keypair(public_key, secret_key),
+    );
+  }
+
+  late final _OQS_SIG_sdith_l3_gf2_short_keypairPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+        >
+      >('OQS_SIG_sdith_l3_gf2_short_keypair');
+  late final _OQS_SIG_sdith_l3_gf2_short_keypair =
+      _OQS_SIG_sdith_l3_gf2_short_keypairPtr.asFunction<
+        int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+      >();
+
+  ffi.Pointer<OQS_SIG> OQS_SIG_sdith_l3_gf2_short_new() {
+    return _OQS_SIG_sdith_l3_gf2_short_new();
+  }
+
+  late final _OQS_SIG_sdith_l3_gf2_short_newPtr =
+      _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
+        'OQS_SIG_sdith_l3_gf2_short_new',
+      );
+  late final _OQS_SIG_sdith_l3_gf2_short_new =
+      _OQS_SIG_sdith_l3_gf2_short_newPtr.asFunction<
+        ffi.Pointer<OQS_SIG> Function()
+      >();
+
+  OQS_STATUS OQS_SIG_sdith_l3_gf2_short_sign(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_sdith_l3_gf2_short_sign(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_sdith_l3_gf2_short_signPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_sdith_l3_gf2_short_sign');
+  late final _OQS_SIG_sdith_l3_gf2_short_sign =
+      _OQS_SIG_sdith_l3_gf2_short_signPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_sdith_l3_gf2_short_sign_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_sdith_l3_gf2_short_sign_with_ctx_str(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        ctx,
+        ctxlen,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_sdith_l3_gf2_short_sign_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_sdith_l3_gf2_short_sign_with_ctx_str');
+  late final _OQS_SIG_sdith_l3_gf2_short_sign_with_ctx_str =
+      _OQS_SIG_sdith_l3_gf2_short_sign_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_sdith_l3_gf2_short_verify(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_sdith_l3_gf2_short_verify(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_sdith_l3_gf2_short_verifyPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_sdith_l3_gf2_short_verify');
+  late final _OQS_SIG_sdith_l3_gf2_short_verify =
+      _OQS_SIG_sdith_l3_gf2_short_verifyPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_sdith_l3_gf2_short_verify_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_sdith_l3_gf2_short_verify_with_ctx_str(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        ctx,
+        ctxlen,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_sdith_l3_gf2_short_verify_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_sdith_l3_gf2_short_verify_with_ctx_str');
+  late final _OQS_SIG_sdith_l3_gf2_short_verify_with_ctx_str =
+      _OQS_SIG_sdith_l3_gf2_short_verify_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_sdith_l5_gf2_fast_cipherpow_keypair(
+    ffi.Pointer<ffi.Uint8> public_key,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_sdith_l5_gf2_fast_cipherpow_keypair(public_key, secret_key),
+    );
+  }
+
+  late final _OQS_SIG_sdith_l5_gf2_fast_cipherpow_keypairPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+        >
+      >('OQS_SIG_sdith_l5_gf2_fast_cipherpow_keypair');
+  late final _OQS_SIG_sdith_l5_gf2_fast_cipherpow_keypair =
+      _OQS_SIG_sdith_l5_gf2_fast_cipherpow_keypairPtr.asFunction<
+        int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+      >();
+
+  ffi.Pointer<OQS_SIG> OQS_SIG_sdith_l5_gf2_fast_cipherpow_new() {
+    return _OQS_SIG_sdith_l5_gf2_fast_cipherpow_new();
+  }
+
+  late final _OQS_SIG_sdith_l5_gf2_fast_cipherpow_newPtr =
+      _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
+        'OQS_SIG_sdith_l5_gf2_fast_cipherpow_new',
+      );
+  late final _OQS_SIG_sdith_l5_gf2_fast_cipherpow_new =
+      _OQS_SIG_sdith_l5_gf2_fast_cipherpow_newPtr.asFunction<
+        ffi.Pointer<OQS_SIG> Function()
+      >();
+
+  OQS_STATUS OQS_SIG_sdith_l5_gf2_fast_cipherpow_sign(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_sdith_l5_gf2_fast_cipherpow_sign(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_sdith_l5_gf2_fast_cipherpow_signPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_sdith_l5_gf2_fast_cipherpow_sign');
+  late final _OQS_SIG_sdith_l5_gf2_fast_cipherpow_sign =
+      _OQS_SIG_sdith_l5_gf2_fast_cipherpow_signPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_sdith_l5_gf2_fast_cipherpow_sign_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_sdith_l5_gf2_fast_cipherpow_sign_with_ctx_str(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        ctx,
+        ctxlen,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_sdith_l5_gf2_fast_cipherpow_sign_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_sdith_l5_gf2_fast_cipherpow_sign_with_ctx_str');
+  late final _OQS_SIG_sdith_l5_gf2_fast_cipherpow_sign_with_ctx_str =
+      _OQS_SIG_sdith_l5_gf2_fast_cipherpow_sign_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_sdith_l5_gf2_fast_cipherpow_verify(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_sdith_l5_gf2_fast_cipherpow_verify(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_sdith_l5_gf2_fast_cipherpow_verifyPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_sdith_l5_gf2_fast_cipherpow_verify');
+  late final _OQS_SIG_sdith_l5_gf2_fast_cipherpow_verify =
+      _OQS_SIG_sdith_l5_gf2_fast_cipherpow_verifyPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_sdith_l5_gf2_fast_cipherpow_verify_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_sdith_l5_gf2_fast_cipherpow_verify_with_ctx_str(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        ctx,
+        ctxlen,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_sdith_l5_gf2_fast_cipherpow_verify_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_sdith_l5_gf2_fast_cipherpow_verify_with_ctx_str');
+  late final _OQS_SIG_sdith_l5_gf2_fast_cipherpow_verify_with_ctx_str =
+      _OQS_SIG_sdith_l5_gf2_fast_cipherpow_verify_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_sdith_l5_gf2_fast_keypair(
+    ffi.Pointer<ffi.Uint8> public_key,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_sdith_l5_gf2_fast_keypair(public_key, secret_key),
+    );
+  }
+
+  late final _OQS_SIG_sdith_l5_gf2_fast_keypairPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+        >
+      >('OQS_SIG_sdith_l5_gf2_fast_keypair');
+  late final _OQS_SIG_sdith_l5_gf2_fast_keypair =
+      _OQS_SIG_sdith_l5_gf2_fast_keypairPtr.asFunction<
+        int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+      >();
+
+  ffi.Pointer<OQS_SIG> OQS_SIG_sdith_l5_gf2_fast_new() {
+    return _OQS_SIG_sdith_l5_gf2_fast_new();
+  }
+
+  late final _OQS_SIG_sdith_l5_gf2_fast_newPtr =
+      _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
+        'OQS_SIG_sdith_l5_gf2_fast_new',
+      );
+  late final _OQS_SIG_sdith_l5_gf2_fast_new =
+      _OQS_SIG_sdith_l5_gf2_fast_newPtr.asFunction<
+        ffi.Pointer<OQS_SIG> Function()
+      >();
+
+  OQS_STATUS OQS_SIG_sdith_l5_gf2_fast_sign(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_sdith_l5_gf2_fast_sign(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_sdith_l5_gf2_fast_signPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_sdith_l5_gf2_fast_sign');
+  late final _OQS_SIG_sdith_l5_gf2_fast_sign =
+      _OQS_SIG_sdith_l5_gf2_fast_signPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_sdith_l5_gf2_fast_sign_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_sdith_l5_gf2_fast_sign_with_ctx_str(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        ctx,
+        ctxlen,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_sdith_l5_gf2_fast_sign_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_sdith_l5_gf2_fast_sign_with_ctx_str');
+  late final _OQS_SIG_sdith_l5_gf2_fast_sign_with_ctx_str =
+      _OQS_SIG_sdith_l5_gf2_fast_sign_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_sdith_l5_gf2_fast_verify(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_sdith_l5_gf2_fast_verify(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_sdith_l5_gf2_fast_verifyPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_sdith_l5_gf2_fast_verify');
+  late final _OQS_SIG_sdith_l5_gf2_fast_verify =
+      _OQS_SIG_sdith_l5_gf2_fast_verifyPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_sdith_l5_gf2_fast_verify_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_sdith_l5_gf2_fast_verify_with_ctx_str(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        ctx,
+        ctxlen,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_sdith_l5_gf2_fast_verify_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_sdith_l5_gf2_fast_verify_with_ctx_str');
+  late final _OQS_SIG_sdith_l5_gf2_fast_verify_with_ctx_str =
+      _OQS_SIG_sdith_l5_gf2_fast_verify_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_sdith_l5_gf2_short_cipherpow_keypair(
+    ffi.Pointer<ffi.Uint8> public_key,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_sdith_l5_gf2_short_cipherpow_keypair(public_key, secret_key),
+    );
+  }
+
+  late final _OQS_SIG_sdith_l5_gf2_short_cipherpow_keypairPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+        >
+      >('OQS_SIG_sdith_l5_gf2_short_cipherpow_keypair');
+  late final _OQS_SIG_sdith_l5_gf2_short_cipherpow_keypair =
+      _OQS_SIG_sdith_l5_gf2_short_cipherpow_keypairPtr.asFunction<
+        int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+      >();
+
+  ffi.Pointer<OQS_SIG> OQS_SIG_sdith_l5_gf2_short_cipherpow_new() {
+    return _OQS_SIG_sdith_l5_gf2_short_cipherpow_new();
+  }
+
+  late final _OQS_SIG_sdith_l5_gf2_short_cipherpow_newPtr =
+      _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
+        'OQS_SIG_sdith_l5_gf2_short_cipherpow_new',
+      );
+  late final _OQS_SIG_sdith_l5_gf2_short_cipherpow_new =
+      _OQS_SIG_sdith_l5_gf2_short_cipherpow_newPtr.asFunction<
+        ffi.Pointer<OQS_SIG> Function()
+      >();
+
+  OQS_STATUS OQS_SIG_sdith_l5_gf2_short_cipherpow_sign(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_sdith_l5_gf2_short_cipherpow_sign(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_sdith_l5_gf2_short_cipherpow_signPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_sdith_l5_gf2_short_cipherpow_sign');
+  late final _OQS_SIG_sdith_l5_gf2_short_cipherpow_sign =
+      _OQS_SIG_sdith_l5_gf2_short_cipherpow_signPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_sdith_l5_gf2_short_cipherpow_sign_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_sdith_l5_gf2_short_cipherpow_sign_with_ctx_str(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        ctx,
+        ctxlen,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_sdith_l5_gf2_short_cipherpow_sign_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_sdith_l5_gf2_short_cipherpow_sign_with_ctx_str');
+  late final _OQS_SIG_sdith_l5_gf2_short_cipherpow_sign_with_ctx_str =
+      _OQS_SIG_sdith_l5_gf2_short_cipherpow_sign_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_sdith_l5_gf2_short_cipherpow_verify(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_sdith_l5_gf2_short_cipherpow_verify(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_sdith_l5_gf2_short_cipherpow_verifyPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_sdith_l5_gf2_short_cipherpow_verify');
+  late final _OQS_SIG_sdith_l5_gf2_short_cipherpow_verify =
+      _OQS_SIG_sdith_l5_gf2_short_cipherpow_verifyPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_sdith_l5_gf2_short_cipherpow_verify_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_sdith_l5_gf2_short_cipherpow_verify_with_ctx_str(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        ctx,
+        ctxlen,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_sdith_l5_gf2_short_cipherpow_verify_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_sdith_l5_gf2_short_cipherpow_verify_with_ctx_str');
+  late final _OQS_SIG_sdith_l5_gf2_short_cipherpow_verify_with_ctx_str =
+      _OQS_SIG_sdith_l5_gf2_short_cipherpow_verify_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_sdith_l5_gf2_short_keypair(
+    ffi.Pointer<ffi.Uint8> public_key,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_sdith_l5_gf2_short_keypair(public_key, secret_key),
+    );
+  }
+
+  late final _OQS_SIG_sdith_l5_gf2_short_keypairPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+        >
+      >('OQS_SIG_sdith_l5_gf2_short_keypair');
+  late final _OQS_SIG_sdith_l5_gf2_short_keypair =
+      _OQS_SIG_sdith_l5_gf2_short_keypairPtr.asFunction<
+        int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+      >();
+
+  ffi.Pointer<OQS_SIG> OQS_SIG_sdith_l5_gf2_short_new() {
+    return _OQS_SIG_sdith_l5_gf2_short_new();
+  }
+
+  late final _OQS_SIG_sdith_l5_gf2_short_newPtr =
+      _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
+        'OQS_SIG_sdith_l5_gf2_short_new',
+      );
+  late final _OQS_SIG_sdith_l5_gf2_short_new =
+      _OQS_SIG_sdith_l5_gf2_short_newPtr.asFunction<
+        ffi.Pointer<OQS_SIG> Function()
+      >();
+
+  OQS_STATUS OQS_SIG_sdith_l5_gf2_short_sign(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_sdith_l5_gf2_short_sign(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_sdith_l5_gf2_short_signPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_sdith_l5_gf2_short_sign');
+  late final _OQS_SIG_sdith_l5_gf2_short_sign =
+      _OQS_SIG_sdith_l5_gf2_short_signPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_sdith_l5_gf2_short_sign_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_sdith_l5_gf2_short_sign_with_ctx_str(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        ctx,
+        ctxlen,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_sdith_l5_gf2_short_sign_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_sdith_l5_gf2_short_sign_with_ctx_str');
+  late final _OQS_SIG_sdith_l5_gf2_short_sign_with_ctx_str =
+      _OQS_SIG_sdith_l5_gf2_short_sign_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_sdith_l5_gf2_short_verify(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_sdith_l5_gf2_short_verify(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_sdith_l5_gf2_short_verifyPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_sdith_l5_gf2_short_verify');
+  late final _OQS_SIG_sdith_l5_gf2_short_verify =
+      _OQS_SIG_sdith_l5_gf2_short_verifyPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_sdith_l5_gf2_short_verify_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_sdith_l5_gf2_short_verify_with_ctx_str(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        ctx,
+        ctxlen,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_sdith_l5_gf2_short_verify_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_sdith_l5_gf2_short_verify_with_ctx_str');
+  late final _OQS_SIG_sdith_l5_gf2_short_verify_with_ctx_str =
+      _OQS_SIG_sdith_l5_gf2_short_verify_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
   /// Signature generation algorithm.
   ///
-  /// Caller is responsible for allocating sufficient memory for `signnature`,
+  /// Caller is responsible for allocating sufficient memory for `signature`,
   /// based on the `length_*` members in this object or the per-scheme
   /// compile-time macros `OQS_SIG_*_length_*`.
+  ///
+  /// Caller is also responsible for ensuring that `secret_key` is exactly
+  /// `length_secret_key` bytes long. This function cannot check the length of
+  /// `secret_key`: a shorter buffer causes an out-of-bounds read, and a secret key
+  /// of the wrong length (for example, one for a different parameter set) may not
+  /// be detected.
   ///
   /// @param[in] sig The OQS_SIG object representing the signature scheme.
   /// @param[out] signature The signature on the message represented as a byte string.
@@ -16729,6 +28481,12 @@ class LibOQSBindings {
   /// Caller is responsible for allocating sufficient memory for `signature`,
   /// based on the `length_*` members in this object or the per-scheme
   /// compile-time macros `OQS_SIG_*_length_*`.
+  ///
+  /// Caller is also responsible for ensuring that `secret_key` is exactly
+  /// `length_secret_key` bytes long. This function cannot check the length of
+  /// `secret_key`: a shorter buffer causes an out-of-bounds read, and a secret key
+  /// of the wrong length (for example, one for a different parameter set) may not
+  /// be detected.
   ///
   /// @param[in] sig The OQS_SIG object representing the signature scheme.
   /// @param[out] signature The signature on the message represented as a byte string.
@@ -50464,40 +62222,40 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_snova_SNOVA_24_5_4_SHAKE_esk_keypair(
+  OQS_STATUS OQS_SIG_snova_SNOVA_III_B_AES_keypair(
     ffi.Pointer<ffi.Uint8> public_key,
     ffi.Pointer<ffi.Uint8> secret_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_snova_SNOVA_24_5_4_SHAKE_esk_keypair(public_key, secret_key),
+      _OQS_SIG_snova_SNOVA_III_B_AES_keypair(public_key, secret_key),
     );
   }
 
-  late final _OQS_SIG_snova_SNOVA_24_5_4_SHAKE_esk_keypairPtr =
+  late final _OQS_SIG_snova_SNOVA_III_B_AES_keypairPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
         >
-      >('OQS_SIG_snova_SNOVA_24_5_4_SHAKE_esk_keypair');
-  late final _OQS_SIG_snova_SNOVA_24_5_4_SHAKE_esk_keypair =
-      _OQS_SIG_snova_SNOVA_24_5_4_SHAKE_esk_keypairPtr.asFunction<
+      >('OQS_SIG_snova_SNOVA_III_B_AES_keypair');
+  late final _OQS_SIG_snova_SNOVA_III_B_AES_keypair =
+      _OQS_SIG_snova_SNOVA_III_B_AES_keypairPtr.asFunction<
         int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
       >();
 
-  ffi.Pointer<OQS_SIG> OQS_SIG_snova_SNOVA_24_5_4_SHAKE_esk_new() {
-    return _OQS_SIG_snova_SNOVA_24_5_4_SHAKE_esk_new();
+  ffi.Pointer<OQS_SIG> OQS_SIG_snova_SNOVA_III_B_AES_new() {
+    return _OQS_SIG_snova_SNOVA_III_B_AES_new();
   }
 
-  late final _OQS_SIG_snova_SNOVA_24_5_4_SHAKE_esk_newPtr =
+  late final _OQS_SIG_snova_SNOVA_III_B_AES_newPtr =
       _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
-        'OQS_SIG_snova_SNOVA_24_5_4_SHAKE_esk_new',
+        'OQS_SIG_snova_SNOVA_III_B_AES_new',
       );
-  late final _OQS_SIG_snova_SNOVA_24_5_4_SHAKE_esk_new =
-      _OQS_SIG_snova_SNOVA_24_5_4_SHAKE_esk_newPtr.asFunction<
+  late final _OQS_SIG_snova_SNOVA_III_B_AES_new =
+      _OQS_SIG_snova_SNOVA_III_B_AES_newPtr.asFunction<
         ffi.Pointer<OQS_SIG> Function()
       >();
 
-  OQS_STATUS OQS_SIG_snova_SNOVA_24_5_4_SHAKE_esk_sign(
+  OQS_STATUS OQS_SIG_snova_SNOVA_III_B_AES_sign(
     ffi.Pointer<ffi.Uint8> signature,
     ffi.Pointer<ffi.Size> signature_len,
     ffi.Pointer<ffi.Uint8> message,
@@ -50505,7 +62263,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> secret_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_snova_SNOVA_24_5_4_SHAKE_esk_sign(
+      _OQS_SIG_snova_SNOVA_III_B_AES_sign(
         signature,
         signature_len,
         message,
@@ -50515,7 +62273,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_snova_SNOVA_24_5_4_SHAKE_esk_signPtr =
+  late final _OQS_SIG_snova_SNOVA_III_B_AES_signPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -50526,9 +62284,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_snova_SNOVA_24_5_4_SHAKE_esk_sign');
-  late final _OQS_SIG_snova_SNOVA_24_5_4_SHAKE_esk_sign =
-      _OQS_SIG_snova_SNOVA_24_5_4_SHAKE_esk_signPtr.asFunction<
+      >('OQS_SIG_snova_SNOVA_III_B_AES_sign');
+  late final _OQS_SIG_snova_SNOVA_III_B_AES_sign =
+      _OQS_SIG_snova_SNOVA_III_B_AES_signPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           ffi.Pointer<ffi.Size>,
@@ -50538,7 +62296,7 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_snova_SNOVA_24_5_4_SHAKE_esk_sign_with_ctx_str(
+  OQS_STATUS OQS_SIG_snova_SNOVA_III_B_AES_sign_with_ctx_str(
     ffi.Pointer<ffi.Uint8> signature,
     ffi.Pointer<ffi.Size> signature_len,
     ffi.Pointer<ffi.Uint8> message,
@@ -50548,7 +62306,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> secret_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_snova_SNOVA_24_5_4_SHAKE_esk_sign_with_ctx_str(
+      _OQS_SIG_snova_SNOVA_III_B_AES_sign_with_ctx_str(
         signature,
         signature_len,
         message,
@@ -50560,7 +62318,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_snova_SNOVA_24_5_4_SHAKE_esk_sign_with_ctx_strPtr =
+  late final _OQS_SIG_snova_SNOVA_III_B_AES_sign_with_ctx_strPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -50573,9 +62331,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_snova_SNOVA_24_5_4_SHAKE_esk_sign_with_ctx_str');
-  late final _OQS_SIG_snova_SNOVA_24_5_4_SHAKE_esk_sign_with_ctx_str =
-      _OQS_SIG_snova_SNOVA_24_5_4_SHAKE_esk_sign_with_ctx_strPtr.asFunction<
+      >('OQS_SIG_snova_SNOVA_III_B_AES_sign_with_ctx_str');
+  late final _OQS_SIG_snova_SNOVA_III_B_AES_sign_with_ctx_str =
+      _OQS_SIG_snova_SNOVA_III_B_AES_sign_with_ctx_strPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           ffi.Pointer<ffi.Size>,
@@ -50587,7 +62345,7 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_snova_SNOVA_24_5_4_SHAKE_esk_verify(
+  OQS_STATUS OQS_SIG_snova_SNOVA_III_B_AES_verify(
     ffi.Pointer<ffi.Uint8> message,
     int message_len,
     ffi.Pointer<ffi.Uint8> signature,
@@ -50595,7 +62353,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> public_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_snova_SNOVA_24_5_4_SHAKE_esk_verify(
+      _OQS_SIG_snova_SNOVA_III_B_AES_verify(
         message,
         message_len,
         signature,
@@ -50605,7 +62363,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_snova_SNOVA_24_5_4_SHAKE_esk_verifyPtr =
+  late final _OQS_SIG_snova_SNOVA_III_B_AES_verifyPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -50616,9 +62374,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_snova_SNOVA_24_5_4_SHAKE_esk_verify');
-  late final _OQS_SIG_snova_SNOVA_24_5_4_SHAKE_esk_verify =
-      _OQS_SIG_snova_SNOVA_24_5_4_SHAKE_esk_verifyPtr.asFunction<
+      >('OQS_SIG_snova_SNOVA_III_B_AES_verify');
+  late final _OQS_SIG_snova_SNOVA_III_B_AES_verify =
+      _OQS_SIG_snova_SNOVA_III_B_AES_verifyPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           int,
@@ -50628,7 +62386,7 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_snova_SNOVA_24_5_4_SHAKE_esk_verify_with_ctx_str(
+  OQS_STATUS OQS_SIG_snova_SNOVA_III_B_AES_verify_with_ctx_str(
     ffi.Pointer<ffi.Uint8> message,
     int message_len,
     ffi.Pointer<ffi.Uint8> signature,
@@ -50638,7 +62396,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> public_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_snova_SNOVA_24_5_4_SHAKE_esk_verify_with_ctx_str(
+      _OQS_SIG_snova_SNOVA_III_B_AES_verify_with_ctx_str(
         message,
         message_len,
         signature,
@@ -50650,7 +62408,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_snova_SNOVA_24_5_4_SHAKE_esk_verify_with_ctx_strPtr =
+  late final _OQS_SIG_snova_SNOVA_III_B_AES_verify_with_ctx_strPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -50663,9 +62421,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_snova_SNOVA_24_5_4_SHAKE_esk_verify_with_ctx_str');
-  late final _OQS_SIG_snova_SNOVA_24_5_4_SHAKE_esk_verify_with_ctx_str =
-      _OQS_SIG_snova_SNOVA_24_5_4_SHAKE_esk_verify_with_ctx_strPtr.asFunction<
+      >('OQS_SIG_snova_SNOVA_III_B_AES_verify_with_ctx_str');
+  late final _OQS_SIG_snova_SNOVA_III_B_AES_verify_with_ctx_str =
+      _OQS_SIG_snova_SNOVA_III_B_AES_verify_with_ctx_strPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           int,
@@ -50677,40 +62435,40 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_snova_SNOVA_24_5_4_SHAKE_keypair(
+  OQS_STATUS OQS_SIG_snova_SNOVA_III_B_keypair(
     ffi.Pointer<ffi.Uint8> public_key,
     ffi.Pointer<ffi.Uint8> secret_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_snova_SNOVA_24_5_4_SHAKE_keypair(public_key, secret_key),
+      _OQS_SIG_snova_SNOVA_III_B_keypair(public_key, secret_key),
     );
   }
 
-  late final _OQS_SIG_snova_SNOVA_24_5_4_SHAKE_keypairPtr =
+  late final _OQS_SIG_snova_SNOVA_III_B_keypairPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
         >
-      >('OQS_SIG_snova_SNOVA_24_5_4_SHAKE_keypair');
-  late final _OQS_SIG_snova_SNOVA_24_5_4_SHAKE_keypair =
-      _OQS_SIG_snova_SNOVA_24_5_4_SHAKE_keypairPtr.asFunction<
+      >('OQS_SIG_snova_SNOVA_III_B_keypair');
+  late final _OQS_SIG_snova_SNOVA_III_B_keypair =
+      _OQS_SIG_snova_SNOVA_III_B_keypairPtr.asFunction<
         int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
       >();
 
-  ffi.Pointer<OQS_SIG> OQS_SIG_snova_SNOVA_24_5_4_SHAKE_new() {
-    return _OQS_SIG_snova_SNOVA_24_5_4_SHAKE_new();
+  ffi.Pointer<OQS_SIG> OQS_SIG_snova_SNOVA_III_B_new() {
+    return _OQS_SIG_snova_SNOVA_III_B_new();
   }
 
-  late final _OQS_SIG_snova_SNOVA_24_5_4_SHAKE_newPtr =
+  late final _OQS_SIG_snova_SNOVA_III_B_newPtr =
       _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
-        'OQS_SIG_snova_SNOVA_24_5_4_SHAKE_new',
+        'OQS_SIG_snova_SNOVA_III_B_new',
       );
-  late final _OQS_SIG_snova_SNOVA_24_5_4_SHAKE_new =
-      _OQS_SIG_snova_SNOVA_24_5_4_SHAKE_newPtr.asFunction<
+  late final _OQS_SIG_snova_SNOVA_III_B_new =
+      _OQS_SIG_snova_SNOVA_III_B_newPtr.asFunction<
         ffi.Pointer<OQS_SIG> Function()
       >();
 
-  OQS_STATUS OQS_SIG_snova_SNOVA_24_5_4_SHAKE_sign(
+  OQS_STATUS OQS_SIG_snova_SNOVA_III_B_sign(
     ffi.Pointer<ffi.Uint8> signature,
     ffi.Pointer<ffi.Size> signature_len,
     ffi.Pointer<ffi.Uint8> message,
@@ -50718,7 +62476,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> secret_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_snova_SNOVA_24_5_4_SHAKE_sign(
+      _OQS_SIG_snova_SNOVA_III_B_sign(
         signature,
         signature_len,
         message,
@@ -50728,7 +62486,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_snova_SNOVA_24_5_4_SHAKE_signPtr =
+  late final _OQS_SIG_snova_SNOVA_III_B_signPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -50739,9 +62497,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_snova_SNOVA_24_5_4_SHAKE_sign');
-  late final _OQS_SIG_snova_SNOVA_24_5_4_SHAKE_sign =
-      _OQS_SIG_snova_SNOVA_24_5_4_SHAKE_signPtr.asFunction<
+      >('OQS_SIG_snova_SNOVA_III_B_sign');
+  late final _OQS_SIG_snova_SNOVA_III_B_sign =
+      _OQS_SIG_snova_SNOVA_III_B_signPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           ffi.Pointer<ffi.Size>,
@@ -50751,7 +62509,7 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_snova_SNOVA_24_5_4_SHAKE_sign_with_ctx_str(
+  OQS_STATUS OQS_SIG_snova_SNOVA_III_B_sign_with_ctx_str(
     ffi.Pointer<ffi.Uint8> signature,
     ffi.Pointer<ffi.Size> signature_len,
     ffi.Pointer<ffi.Uint8> message,
@@ -50761,7 +62519,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> secret_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_snova_SNOVA_24_5_4_SHAKE_sign_with_ctx_str(
+      _OQS_SIG_snova_SNOVA_III_B_sign_with_ctx_str(
         signature,
         signature_len,
         message,
@@ -50773,7 +62531,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_snova_SNOVA_24_5_4_SHAKE_sign_with_ctx_strPtr =
+  late final _OQS_SIG_snova_SNOVA_III_B_sign_with_ctx_strPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -50786,9 +62544,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_snova_SNOVA_24_5_4_SHAKE_sign_with_ctx_str');
-  late final _OQS_SIG_snova_SNOVA_24_5_4_SHAKE_sign_with_ctx_str =
-      _OQS_SIG_snova_SNOVA_24_5_4_SHAKE_sign_with_ctx_strPtr.asFunction<
+      >('OQS_SIG_snova_SNOVA_III_B_sign_with_ctx_str');
+  late final _OQS_SIG_snova_SNOVA_III_B_sign_with_ctx_str =
+      _OQS_SIG_snova_SNOVA_III_B_sign_with_ctx_strPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           ffi.Pointer<ffi.Size>,
@@ -50800,7 +62558,7 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_snova_SNOVA_24_5_4_SHAKE_verify(
+  OQS_STATUS OQS_SIG_snova_SNOVA_III_B_verify(
     ffi.Pointer<ffi.Uint8> message,
     int message_len,
     ffi.Pointer<ffi.Uint8> signature,
@@ -50808,7 +62566,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> public_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_snova_SNOVA_24_5_4_SHAKE_verify(
+      _OQS_SIG_snova_SNOVA_III_B_verify(
         message,
         message_len,
         signature,
@@ -50818,7 +62576,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_snova_SNOVA_24_5_4_SHAKE_verifyPtr =
+  late final _OQS_SIG_snova_SNOVA_III_B_verifyPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -50829,9 +62587,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_snova_SNOVA_24_5_4_SHAKE_verify');
-  late final _OQS_SIG_snova_SNOVA_24_5_4_SHAKE_verify =
-      _OQS_SIG_snova_SNOVA_24_5_4_SHAKE_verifyPtr.asFunction<
+      >('OQS_SIG_snova_SNOVA_III_B_verify');
+  late final _OQS_SIG_snova_SNOVA_III_B_verify =
+      _OQS_SIG_snova_SNOVA_III_B_verifyPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           int,
@@ -50841,7 +62599,7 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_snova_SNOVA_24_5_4_SHAKE_verify_with_ctx_str(
+  OQS_STATUS OQS_SIG_snova_SNOVA_III_B_verify_with_ctx_str(
     ffi.Pointer<ffi.Uint8> message,
     int message_len,
     ffi.Pointer<ffi.Uint8> signature,
@@ -50851,7 +62609,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> public_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_snova_SNOVA_24_5_4_SHAKE_verify_with_ctx_str(
+      _OQS_SIG_snova_SNOVA_III_B_verify_with_ctx_str(
         message,
         message_len,
         signature,
@@ -50863,7 +62621,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_snova_SNOVA_24_5_4_SHAKE_verify_with_ctx_strPtr =
+  late final _OQS_SIG_snova_SNOVA_III_B_verify_with_ctx_strPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -50876,9 +62634,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_snova_SNOVA_24_5_4_SHAKE_verify_with_ctx_str');
-  late final _OQS_SIG_snova_SNOVA_24_5_4_SHAKE_verify_with_ctx_str =
-      _OQS_SIG_snova_SNOVA_24_5_4_SHAKE_verify_with_ctx_strPtr.asFunction<
+      >('OQS_SIG_snova_SNOVA_III_B_verify_with_ctx_str');
+  late final _OQS_SIG_snova_SNOVA_III_B_verify_with_ctx_str =
+      _OQS_SIG_snova_SNOVA_III_B_verify_with_ctx_strPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           int,
@@ -50890,40 +62648,40 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_snova_SNOVA_24_5_4_esk_keypair(
+  OQS_STATUS OQS_SIG_snova_SNOVA_III_K_AES_keypair(
     ffi.Pointer<ffi.Uint8> public_key,
     ffi.Pointer<ffi.Uint8> secret_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_snova_SNOVA_24_5_4_esk_keypair(public_key, secret_key),
+      _OQS_SIG_snova_SNOVA_III_K_AES_keypair(public_key, secret_key),
     );
   }
 
-  late final _OQS_SIG_snova_SNOVA_24_5_4_esk_keypairPtr =
+  late final _OQS_SIG_snova_SNOVA_III_K_AES_keypairPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
         >
-      >('OQS_SIG_snova_SNOVA_24_5_4_esk_keypair');
-  late final _OQS_SIG_snova_SNOVA_24_5_4_esk_keypair =
-      _OQS_SIG_snova_SNOVA_24_5_4_esk_keypairPtr.asFunction<
+      >('OQS_SIG_snova_SNOVA_III_K_AES_keypair');
+  late final _OQS_SIG_snova_SNOVA_III_K_AES_keypair =
+      _OQS_SIG_snova_SNOVA_III_K_AES_keypairPtr.asFunction<
         int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
       >();
 
-  ffi.Pointer<OQS_SIG> OQS_SIG_snova_SNOVA_24_5_4_esk_new() {
-    return _OQS_SIG_snova_SNOVA_24_5_4_esk_new();
+  ffi.Pointer<OQS_SIG> OQS_SIG_snova_SNOVA_III_K_AES_new() {
+    return _OQS_SIG_snova_SNOVA_III_K_AES_new();
   }
 
-  late final _OQS_SIG_snova_SNOVA_24_5_4_esk_newPtr =
+  late final _OQS_SIG_snova_SNOVA_III_K_AES_newPtr =
       _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
-        'OQS_SIG_snova_SNOVA_24_5_4_esk_new',
+        'OQS_SIG_snova_SNOVA_III_K_AES_new',
       );
-  late final _OQS_SIG_snova_SNOVA_24_5_4_esk_new =
-      _OQS_SIG_snova_SNOVA_24_5_4_esk_newPtr.asFunction<
+  late final _OQS_SIG_snova_SNOVA_III_K_AES_new =
+      _OQS_SIG_snova_SNOVA_III_K_AES_newPtr.asFunction<
         ffi.Pointer<OQS_SIG> Function()
       >();
 
-  OQS_STATUS OQS_SIG_snova_SNOVA_24_5_4_esk_sign(
+  OQS_STATUS OQS_SIG_snova_SNOVA_III_K_AES_sign(
     ffi.Pointer<ffi.Uint8> signature,
     ffi.Pointer<ffi.Size> signature_len,
     ffi.Pointer<ffi.Uint8> message,
@@ -50931,7 +62689,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> secret_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_snova_SNOVA_24_5_4_esk_sign(
+      _OQS_SIG_snova_SNOVA_III_K_AES_sign(
         signature,
         signature_len,
         message,
@@ -50941,7 +62699,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_snova_SNOVA_24_5_4_esk_signPtr =
+  late final _OQS_SIG_snova_SNOVA_III_K_AES_signPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -50952,9 +62710,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_snova_SNOVA_24_5_4_esk_sign');
-  late final _OQS_SIG_snova_SNOVA_24_5_4_esk_sign =
-      _OQS_SIG_snova_SNOVA_24_5_4_esk_signPtr.asFunction<
+      >('OQS_SIG_snova_SNOVA_III_K_AES_sign');
+  late final _OQS_SIG_snova_SNOVA_III_K_AES_sign =
+      _OQS_SIG_snova_SNOVA_III_K_AES_signPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           ffi.Pointer<ffi.Size>,
@@ -50964,7 +62722,7 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_snova_SNOVA_24_5_4_esk_sign_with_ctx_str(
+  OQS_STATUS OQS_SIG_snova_SNOVA_III_K_AES_sign_with_ctx_str(
     ffi.Pointer<ffi.Uint8> signature,
     ffi.Pointer<ffi.Size> signature_len,
     ffi.Pointer<ffi.Uint8> message,
@@ -50974,7 +62732,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> secret_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_snova_SNOVA_24_5_4_esk_sign_with_ctx_str(
+      _OQS_SIG_snova_SNOVA_III_K_AES_sign_with_ctx_str(
         signature,
         signature_len,
         message,
@@ -50986,7 +62744,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_snova_SNOVA_24_5_4_esk_sign_with_ctx_strPtr =
+  late final _OQS_SIG_snova_SNOVA_III_K_AES_sign_with_ctx_strPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -50999,9 +62757,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_snova_SNOVA_24_5_4_esk_sign_with_ctx_str');
-  late final _OQS_SIG_snova_SNOVA_24_5_4_esk_sign_with_ctx_str =
-      _OQS_SIG_snova_SNOVA_24_5_4_esk_sign_with_ctx_strPtr.asFunction<
+      >('OQS_SIG_snova_SNOVA_III_K_AES_sign_with_ctx_str');
+  late final _OQS_SIG_snova_SNOVA_III_K_AES_sign_with_ctx_str =
+      _OQS_SIG_snova_SNOVA_III_K_AES_sign_with_ctx_strPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           ffi.Pointer<ffi.Size>,
@@ -51013,7 +62771,7 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_snova_SNOVA_24_5_4_esk_verify(
+  OQS_STATUS OQS_SIG_snova_SNOVA_III_K_AES_verify(
     ffi.Pointer<ffi.Uint8> message,
     int message_len,
     ffi.Pointer<ffi.Uint8> signature,
@@ -51021,7 +62779,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> public_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_snova_SNOVA_24_5_4_esk_verify(
+      _OQS_SIG_snova_SNOVA_III_K_AES_verify(
         message,
         message_len,
         signature,
@@ -51031,7 +62789,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_snova_SNOVA_24_5_4_esk_verifyPtr =
+  late final _OQS_SIG_snova_SNOVA_III_K_AES_verifyPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -51042,9 +62800,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_snova_SNOVA_24_5_4_esk_verify');
-  late final _OQS_SIG_snova_SNOVA_24_5_4_esk_verify =
-      _OQS_SIG_snova_SNOVA_24_5_4_esk_verifyPtr.asFunction<
+      >('OQS_SIG_snova_SNOVA_III_K_AES_verify');
+  late final _OQS_SIG_snova_SNOVA_III_K_AES_verify =
+      _OQS_SIG_snova_SNOVA_III_K_AES_verifyPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           int,
@@ -51054,7 +62812,7 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_snova_SNOVA_24_5_4_esk_verify_with_ctx_str(
+  OQS_STATUS OQS_SIG_snova_SNOVA_III_K_AES_verify_with_ctx_str(
     ffi.Pointer<ffi.Uint8> message,
     int message_len,
     ffi.Pointer<ffi.Uint8> signature,
@@ -51064,7 +62822,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> public_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_snova_SNOVA_24_5_4_esk_verify_with_ctx_str(
+      _OQS_SIG_snova_SNOVA_III_K_AES_verify_with_ctx_str(
         message,
         message_len,
         signature,
@@ -51076,7 +62834,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_snova_SNOVA_24_5_4_esk_verify_with_ctx_strPtr =
+  late final _OQS_SIG_snova_SNOVA_III_K_AES_verify_with_ctx_strPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -51089,9 +62847,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_snova_SNOVA_24_5_4_esk_verify_with_ctx_str');
-  late final _OQS_SIG_snova_SNOVA_24_5_4_esk_verify_with_ctx_str =
-      _OQS_SIG_snova_SNOVA_24_5_4_esk_verify_with_ctx_strPtr.asFunction<
+      >('OQS_SIG_snova_SNOVA_III_K_AES_verify_with_ctx_str');
+  late final _OQS_SIG_snova_SNOVA_III_K_AES_verify_with_ctx_str =
+      _OQS_SIG_snova_SNOVA_III_K_AES_verify_with_ctx_strPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           int,
@@ -51103,40 +62861,40 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_snova_SNOVA_24_5_4_keypair(
+  OQS_STATUS OQS_SIG_snova_SNOVA_III_K_keypair(
     ffi.Pointer<ffi.Uint8> public_key,
     ffi.Pointer<ffi.Uint8> secret_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_snova_SNOVA_24_5_4_keypair(public_key, secret_key),
+      _OQS_SIG_snova_SNOVA_III_K_keypair(public_key, secret_key),
     );
   }
 
-  late final _OQS_SIG_snova_SNOVA_24_5_4_keypairPtr =
+  late final _OQS_SIG_snova_SNOVA_III_K_keypairPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
         >
-      >('OQS_SIG_snova_SNOVA_24_5_4_keypair');
-  late final _OQS_SIG_snova_SNOVA_24_5_4_keypair =
-      _OQS_SIG_snova_SNOVA_24_5_4_keypairPtr.asFunction<
+      >('OQS_SIG_snova_SNOVA_III_K_keypair');
+  late final _OQS_SIG_snova_SNOVA_III_K_keypair =
+      _OQS_SIG_snova_SNOVA_III_K_keypairPtr.asFunction<
         int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
       >();
 
-  ffi.Pointer<OQS_SIG> OQS_SIG_snova_SNOVA_24_5_4_new() {
-    return _OQS_SIG_snova_SNOVA_24_5_4_new();
+  ffi.Pointer<OQS_SIG> OQS_SIG_snova_SNOVA_III_K_new() {
+    return _OQS_SIG_snova_SNOVA_III_K_new();
   }
 
-  late final _OQS_SIG_snova_SNOVA_24_5_4_newPtr =
+  late final _OQS_SIG_snova_SNOVA_III_K_newPtr =
       _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
-        'OQS_SIG_snova_SNOVA_24_5_4_new',
+        'OQS_SIG_snova_SNOVA_III_K_new',
       );
-  late final _OQS_SIG_snova_SNOVA_24_5_4_new =
-      _OQS_SIG_snova_SNOVA_24_5_4_newPtr.asFunction<
+  late final _OQS_SIG_snova_SNOVA_III_K_new =
+      _OQS_SIG_snova_SNOVA_III_K_newPtr.asFunction<
         ffi.Pointer<OQS_SIG> Function()
       >();
 
-  OQS_STATUS OQS_SIG_snova_SNOVA_24_5_4_sign(
+  OQS_STATUS OQS_SIG_snova_SNOVA_III_K_sign(
     ffi.Pointer<ffi.Uint8> signature,
     ffi.Pointer<ffi.Size> signature_len,
     ffi.Pointer<ffi.Uint8> message,
@@ -51144,7 +62902,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> secret_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_snova_SNOVA_24_5_4_sign(
+      _OQS_SIG_snova_SNOVA_III_K_sign(
         signature,
         signature_len,
         message,
@@ -51154,7 +62912,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_snova_SNOVA_24_5_4_signPtr =
+  late final _OQS_SIG_snova_SNOVA_III_K_signPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -51165,9 +62923,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_snova_SNOVA_24_5_4_sign');
-  late final _OQS_SIG_snova_SNOVA_24_5_4_sign =
-      _OQS_SIG_snova_SNOVA_24_5_4_signPtr.asFunction<
+      >('OQS_SIG_snova_SNOVA_III_K_sign');
+  late final _OQS_SIG_snova_SNOVA_III_K_sign =
+      _OQS_SIG_snova_SNOVA_III_K_signPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           ffi.Pointer<ffi.Size>,
@@ -51177,7 +62935,7 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_snova_SNOVA_24_5_4_sign_with_ctx_str(
+  OQS_STATUS OQS_SIG_snova_SNOVA_III_K_sign_with_ctx_str(
     ffi.Pointer<ffi.Uint8> signature,
     ffi.Pointer<ffi.Size> signature_len,
     ffi.Pointer<ffi.Uint8> message,
@@ -51187,7 +62945,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> secret_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_snova_SNOVA_24_5_4_sign_with_ctx_str(
+      _OQS_SIG_snova_SNOVA_III_K_sign_with_ctx_str(
         signature,
         signature_len,
         message,
@@ -51199,7 +62957,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_snova_SNOVA_24_5_4_sign_with_ctx_strPtr =
+  late final _OQS_SIG_snova_SNOVA_III_K_sign_with_ctx_strPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -51212,9 +62970,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_snova_SNOVA_24_5_4_sign_with_ctx_str');
-  late final _OQS_SIG_snova_SNOVA_24_5_4_sign_with_ctx_str =
-      _OQS_SIG_snova_SNOVA_24_5_4_sign_with_ctx_strPtr.asFunction<
+      >('OQS_SIG_snova_SNOVA_III_K_sign_with_ctx_str');
+  late final _OQS_SIG_snova_SNOVA_III_K_sign_with_ctx_str =
+      _OQS_SIG_snova_SNOVA_III_K_sign_with_ctx_strPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           ffi.Pointer<ffi.Size>,
@@ -51226,7 +62984,7 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_snova_SNOVA_24_5_4_verify(
+  OQS_STATUS OQS_SIG_snova_SNOVA_III_K_verify(
     ffi.Pointer<ffi.Uint8> message,
     int message_len,
     ffi.Pointer<ffi.Uint8> signature,
@@ -51234,7 +62992,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> public_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_snova_SNOVA_24_5_4_verify(
+      _OQS_SIG_snova_SNOVA_III_K_verify(
         message,
         message_len,
         signature,
@@ -51244,7 +63002,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_snova_SNOVA_24_5_4_verifyPtr =
+  late final _OQS_SIG_snova_SNOVA_III_K_verifyPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -51255,9 +63013,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_snova_SNOVA_24_5_4_verify');
-  late final _OQS_SIG_snova_SNOVA_24_5_4_verify =
-      _OQS_SIG_snova_SNOVA_24_5_4_verifyPtr.asFunction<
+      >('OQS_SIG_snova_SNOVA_III_K_verify');
+  late final _OQS_SIG_snova_SNOVA_III_K_verify =
+      _OQS_SIG_snova_SNOVA_III_K_verifyPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           int,
@@ -51267,7 +63025,7 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_snova_SNOVA_24_5_4_verify_with_ctx_str(
+  OQS_STATUS OQS_SIG_snova_SNOVA_III_K_verify_with_ctx_str(
     ffi.Pointer<ffi.Uint8> message,
     int message_len,
     ffi.Pointer<ffi.Uint8> signature,
@@ -51277,7 +63035,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> public_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_snova_SNOVA_24_5_4_verify_with_ctx_str(
+      _OQS_SIG_snova_SNOVA_III_K_verify_with_ctx_str(
         message,
         message_len,
         signature,
@@ -51289,7 +63047,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_snova_SNOVA_24_5_4_verify_with_ctx_strPtr =
+  late final _OQS_SIG_snova_SNOVA_III_K_verify_with_ctx_strPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -51302,9 +63060,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_snova_SNOVA_24_5_4_verify_with_ctx_str');
-  late final _OQS_SIG_snova_SNOVA_24_5_4_verify_with_ctx_str =
-      _OQS_SIG_snova_SNOVA_24_5_4_verify_with_ctx_strPtr.asFunction<
+      >('OQS_SIG_snova_SNOVA_III_K_verify_with_ctx_str');
+  late final _OQS_SIG_snova_SNOVA_III_K_verify_with_ctx_str =
+      _OQS_SIG_snova_SNOVA_III_K_verify_with_ctx_strPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           int,
@@ -51316,40 +63074,40 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_snova_SNOVA_24_5_5_keypair(
+  OQS_STATUS OQS_SIG_snova_SNOVA_III_S_AES_keypair(
     ffi.Pointer<ffi.Uint8> public_key,
     ffi.Pointer<ffi.Uint8> secret_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_snova_SNOVA_24_5_5_keypair(public_key, secret_key),
+      _OQS_SIG_snova_SNOVA_III_S_AES_keypair(public_key, secret_key),
     );
   }
 
-  late final _OQS_SIG_snova_SNOVA_24_5_5_keypairPtr =
+  late final _OQS_SIG_snova_SNOVA_III_S_AES_keypairPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
         >
-      >('OQS_SIG_snova_SNOVA_24_5_5_keypair');
-  late final _OQS_SIG_snova_SNOVA_24_5_5_keypair =
-      _OQS_SIG_snova_SNOVA_24_5_5_keypairPtr.asFunction<
+      >('OQS_SIG_snova_SNOVA_III_S_AES_keypair');
+  late final _OQS_SIG_snova_SNOVA_III_S_AES_keypair =
+      _OQS_SIG_snova_SNOVA_III_S_AES_keypairPtr.asFunction<
         int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
       >();
 
-  ffi.Pointer<OQS_SIG> OQS_SIG_snova_SNOVA_24_5_5_new() {
-    return _OQS_SIG_snova_SNOVA_24_5_5_new();
+  ffi.Pointer<OQS_SIG> OQS_SIG_snova_SNOVA_III_S_AES_new() {
+    return _OQS_SIG_snova_SNOVA_III_S_AES_new();
   }
 
-  late final _OQS_SIG_snova_SNOVA_24_5_5_newPtr =
+  late final _OQS_SIG_snova_SNOVA_III_S_AES_newPtr =
       _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
-        'OQS_SIG_snova_SNOVA_24_5_5_new',
+        'OQS_SIG_snova_SNOVA_III_S_AES_new',
       );
-  late final _OQS_SIG_snova_SNOVA_24_5_5_new =
-      _OQS_SIG_snova_SNOVA_24_5_5_newPtr.asFunction<
+  late final _OQS_SIG_snova_SNOVA_III_S_AES_new =
+      _OQS_SIG_snova_SNOVA_III_S_AES_newPtr.asFunction<
         ffi.Pointer<OQS_SIG> Function()
       >();
 
-  OQS_STATUS OQS_SIG_snova_SNOVA_24_5_5_sign(
+  OQS_STATUS OQS_SIG_snova_SNOVA_III_S_AES_sign(
     ffi.Pointer<ffi.Uint8> signature,
     ffi.Pointer<ffi.Size> signature_len,
     ffi.Pointer<ffi.Uint8> message,
@@ -51357,7 +63115,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> secret_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_snova_SNOVA_24_5_5_sign(
+      _OQS_SIG_snova_SNOVA_III_S_AES_sign(
         signature,
         signature_len,
         message,
@@ -51367,7 +63125,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_snova_SNOVA_24_5_5_signPtr =
+  late final _OQS_SIG_snova_SNOVA_III_S_AES_signPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -51378,9 +63136,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_snova_SNOVA_24_5_5_sign');
-  late final _OQS_SIG_snova_SNOVA_24_5_5_sign =
-      _OQS_SIG_snova_SNOVA_24_5_5_signPtr.asFunction<
+      >('OQS_SIG_snova_SNOVA_III_S_AES_sign');
+  late final _OQS_SIG_snova_SNOVA_III_S_AES_sign =
+      _OQS_SIG_snova_SNOVA_III_S_AES_signPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           ffi.Pointer<ffi.Size>,
@@ -51390,7 +63148,7 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_snova_SNOVA_24_5_5_sign_with_ctx_str(
+  OQS_STATUS OQS_SIG_snova_SNOVA_III_S_AES_sign_with_ctx_str(
     ffi.Pointer<ffi.Uint8> signature,
     ffi.Pointer<ffi.Size> signature_len,
     ffi.Pointer<ffi.Uint8> message,
@@ -51400,7 +63158,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> secret_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_snova_SNOVA_24_5_5_sign_with_ctx_str(
+      _OQS_SIG_snova_SNOVA_III_S_AES_sign_with_ctx_str(
         signature,
         signature_len,
         message,
@@ -51412,7 +63170,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_snova_SNOVA_24_5_5_sign_with_ctx_strPtr =
+  late final _OQS_SIG_snova_SNOVA_III_S_AES_sign_with_ctx_strPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -51425,9 +63183,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_snova_SNOVA_24_5_5_sign_with_ctx_str');
-  late final _OQS_SIG_snova_SNOVA_24_5_5_sign_with_ctx_str =
-      _OQS_SIG_snova_SNOVA_24_5_5_sign_with_ctx_strPtr.asFunction<
+      >('OQS_SIG_snova_SNOVA_III_S_AES_sign_with_ctx_str');
+  late final _OQS_SIG_snova_SNOVA_III_S_AES_sign_with_ctx_str =
+      _OQS_SIG_snova_SNOVA_III_S_AES_sign_with_ctx_strPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           ffi.Pointer<ffi.Size>,
@@ -51439,7 +63197,7 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_snova_SNOVA_24_5_5_verify(
+  OQS_STATUS OQS_SIG_snova_SNOVA_III_S_AES_verify(
     ffi.Pointer<ffi.Uint8> message,
     int message_len,
     ffi.Pointer<ffi.Uint8> signature,
@@ -51447,7 +63205,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> public_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_snova_SNOVA_24_5_5_verify(
+      _OQS_SIG_snova_SNOVA_III_S_AES_verify(
         message,
         message_len,
         signature,
@@ -51457,7 +63215,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_snova_SNOVA_24_5_5_verifyPtr =
+  late final _OQS_SIG_snova_SNOVA_III_S_AES_verifyPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -51468,9 +63226,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_snova_SNOVA_24_5_5_verify');
-  late final _OQS_SIG_snova_SNOVA_24_5_5_verify =
-      _OQS_SIG_snova_SNOVA_24_5_5_verifyPtr.asFunction<
+      >('OQS_SIG_snova_SNOVA_III_S_AES_verify');
+  late final _OQS_SIG_snova_SNOVA_III_S_AES_verify =
+      _OQS_SIG_snova_SNOVA_III_S_AES_verifyPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           int,
@@ -51480,7 +63238,7 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_snova_SNOVA_24_5_5_verify_with_ctx_str(
+  OQS_STATUS OQS_SIG_snova_SNOVA_III_S_AES_verify_with_ctx_str(
     ffi.Pointer<ffi.Uint8> message,
     int message_len,
     ffi.Pointer<ffi.Uint8> signature,
@@ -51490,7 +63248,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> public_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_snova_SNOVA_24_5_5_verify_with_ctx_str(
+      _OQS_SIG_snova_SNOVA_III_S_AES_verify_with_ctx_str(
         message,
         message_len,
         signature,
@@ -51502,7 +63260,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_snova_SNOVA_24_5_5_verify_with_ctx_strPtr =
+  late final _OQS_SIG_snova_SNOVA_III_S_AES_verify_with_ctx_strPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -51515,9 +63273,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_snova_SNOVA_24_5_5_verify_with_ctx_str');
-  late final _OQS_SIG_snova_SNOVA_24_5_5_verify_with_ctx_str =
-      _OQS_SIG_snova_SNOVA_24_5_5_verify_with_ctx_strPtr.asFunction<
+      >('OQS_SIG_snova_SNOVA_III_S_AES_verify_with_ctx_str');
+  late final _OQS_SIG_snova_SNOVA_III_S_AES_verify_with_ctx_str =
+      _OQS_SIG_snova_SNOVA_III_S_AES_verify_with_ctx_strPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           int,
@@ -51529,40 +63287,40 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_snova_SNOVA_25_8_3_keypair(
+  OQS_STATUS OQS_SIG_snova_SNOVA_III_S_keypair(
     ffi.Pointer<ffi.Uint8> public_key,
     ffi.Pointer<ffi.Uint8> secret_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_snova_SNOVA_25_8_3_keypair(public_key, secret_key),
+      _OQS_SIG_snova_SNOVA_III_S_keypair(public_key, secret_key),
     );
   }
 
-  late final _OQS_SIG_snova_SNOVA_25_8_3_keypairPtr =
+  late final _OQS_SIG_snova_SNOVA_III_S_keypairPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
         >
-      >('OQS_SIG_snova_SNOVA_25_8_3_keypair');
-  late final _OQS_SIG_snova_SNOVA_25_8_3_keypair =
-      _OQS_SIG_snova_SNOVA_25_8_3_keypairPtr.asFunction<
+      >('OQS_SIG_snova_SNOVA_III_S_keypair');
+  late final _OQS_SIG_snova_SNOVA_III_S_keypair =
+      _OQS_SIG_snova_SNOVA_III_S_keypairPtr.asFunction<
         int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
       >();
 
-  ffi.Pointer<OQS_SIG> OQS_SIG_snova_SNOVA_25_8_3_new() {
-    return _OQS_SIG_snova_SNOVA_25_8_3_new();
+  ffi.Pointer<OQS_SIG> OQS_SIG_snova_SNOVA_III_S_new() {
+    return _OQS_SIG_snova_SNOVA_III_S_new();
   }
 
-  late final _OQS_SIG_snova_SNOVA_25_8_3_newPtr =
+  late final _OQS_SIG_snova_SNOVA_III_S_newPtr =
       _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
-        'OQS_SIG_snova_SNOVA_25_8_3_new',
+        'OQS_SIG_snova_SNOVA_III_S_new',
       );
-  late final _OQS_SIG_snova_SNOVA_25_8_3_new =
-      _OQS_SIG_snova_SNOVA_25_8_3_newPtr.asFunction<
+  late final _OQS_SIG_snova_SNOVA_III_S_new =
+      _OQS_SIG_snova_SNOVA_III_S_newPtr.asFunction<
         ffi.Pointer<OQS_SIG> Function()
       >();
 
-  OQS_STATUS OQS_SIG_snova_SNOVA_25_8_3_sign(
+  OQS_STATUS OQS_SIG_snova_SNOVA_III_S_sign(
     ffi.Pointer<ffi.Uint8> signature,
     ffi.Pointer<ffi.Size> signature_len,
     ffi.Pointer<ffi.Uint8> message,
@@ -51570,7 +63328,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> secret_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_snova_SNOVA_25_8_3_sign(
+      _OQS_SIG_snova_SNOVA_III_S_sign(
         signature,
         signature_len,
         message,
@@ -51580,7 +63338,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_snova_SNOVA_25_8_3_signPtr =
+  late final _OQS_SIG_snova_SNOVA_III_S_signPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -51591,9 +63349,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_snova_SNOVA_25_8_3_sign');
-  late final _OQS_SIG_snova_SNOVA_25_8_3_sign =
-      _OQS_SIG_snova_SNOVA_25_8_3_signPtr.asFunction<
+      >('OQS_SIG_snova_SNOVA_III_S_sign');
+  late final _OQS_SIG_snova_SNOVA_III_S_sign =
+      _OQS_SIG_snova_SNOVA_III_S_signPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           ffi.Pointer<ffi.Size>,
@@ -51603,7 +63361,7 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_snova_SNOVA_25_8_3_sign_with_ctx_str(
+  OQS_STATUS OQS_SIG_snova_SNOVA_III_S_sign_with_ctx_str(
     ffi.Pointer<ffi.Uint8> signature,
     ffi.Pointer<ffi.Size> signature_len,
     ffi.Pointer<ffi.Uint8> message,
@@ -51613,7 +63371,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> secret_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_snova_SNOVA_25_8_3_sign_with_ctx_str(
+      _OQS_SIG_snova_SNOVA_III_S_sign_with_ctx_str(
         signature,
         signature_len,
         message,
@@ -51625,7 +63383,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_snova_SNOVA_25_8_3_sign_with_ctx_strPtr =
+  late final _OQS_SIG_snova_SNOVA_III_S_sign_with_ctx_strPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -51638,9 +63396,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_snova_SNOVA_25_8_3_sign_with_ctx_str');
-  late final _OQS_SIG_snova_SNOVA_25_8_3_sign_with_ctx_str =
-      _OQS_SIG_snova_SNOVA_25_8_3_sign_with_ctx_strPtr.asFunction<
+      >('OQS_SIG_snova_SNOVA_III_S_sign_with_ctx_str');
+  late final _OQS_SIG_snova_SNOVA_III_S_sign_with_ctx_str =
+      _OQS_SIG_snova_SNOVA_III_S_sign_with_ctx_strPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           ffi.Pointer<ffi.Size>,
@@ -51652,7 +63410,7 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_snova_SNOVA_25_8_3_verify(
+  OQS_STATUS OQS_SIG_snova_SNOVA_III_S_verify(
     ffi.Pointer<ffi.Uint8> message,
     int message_len,
     ffi.Pointer<ffi.Uint8> signature,
@@ -51660,7 +63418,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> public_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_snova_SNOVA_25_8_3_verify(
+      _OQS_SIG_snova_SNOVA_III_S_verify(
         message,
         message_len,
         signature,
@@ -51670,7 +63428,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_snova_SNOVA_25_8_3_verifyPtr =
+  late final _OQS_SIG_snova_SNOVA_III_S_verifyPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -51681,9 +63439,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_snova_SNOVA_25_8_3_verify');
-  late final _OQS_SIG_snova_SNOVA_25_8_3_verify =
-      _OQS_SIG_snova_SNOVA_25_8_3_verifyPtr.asFunction<
+      >('OQS_SIG_snova_SNOVA_III_S_verify');
+  late final _OQS_SIG_snova_SNOVA_III_S_verify =
+      _OQS_SIG_snova_SNOVA_III_S_verifyPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           int,
@@ -51693,7 +63451,7 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_snova_SNOVA_25_8_3_verify_with_ctx_str(
+  OQS_STATUS OQS_SIG_snova_SNOVA_III_S_verify_with_ctx_str(
     ffi.Pointer<ffi.Uint8> message,
     int message_len,
     ffi.Pointer<ffi.Uint8> signature,
@@ -51703,7 +63461,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> public_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_snova_SNOVA_25_8_3_verify_with_ctx_str(
+      _OQS_SIG_snova_SNOVA_III_S_verify_with_ctx_str(
         message,
         message_len,
         signature,
@@ -51715,7 +63473,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_snova_SNOVA_25_8_3_verify_with_ctx_strPtr =
+  late final _OQS_SIG_snova_SNOVA_III_S_verify_with_ctx_strPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -51728,9 +63486,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_snova_SNOVA_25_8_3_verify_with_ctx_str');
-  late final _OQS_SIG_snova_SNOVA_25_8_3_verify_with_ctx_str =
-      _OQS_SIG_snova_SNOVA_25_8_3_verify_with_ctx_strPtr.asFunction<
+      >('OQS_SIG_snova_SNOVA_III_S_verify_with_ctx_str');
+  late final _OQS_SIG_snova_SNOVA_III_S_verify_with_ctx_str =
+      _OQS_SIG_snova_SNOVA_III_S_verify_with_ctx_strPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           int,
@@ -51742,40 +63500,40 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_snova_SNOVA_29_6_5_keypair(
+  OQS_STATUS OQS_SIG_snova_SNOVA_I_B_AES_keypair(
     ffi.Pointer<ffi.Uint8> public_key,
     ffi.Pointer<ffi.Uint8> secret_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_snova_SNOVA_29_6_5_keypair(public_key, secret_key),
+      _OQS_SIG_snova_SNOVA_I_B_AES_keypair(public_key, secret_key),
     );
   }
 
-  late final _OQS_SIG_snova_SNOVA_29_6_5_keypairPtr =
+  late final _OQS_SIG_snova_SNOVA_I_B_AES_keypairPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
         >
-      >('OQS_SIG_snova_SNOVA_29_6_5_keypair');
-  late final _OQS_SIG_snova_SNOVA_29_6_5_keypair =
-      _OQS_SIG_snova_SNOVA_29_6_5_keypairPtr.asFunction<
+      >('OQS_SIG_snova_SNOVA_I_B_AES_keypair');
+  late final _OQS_SIG_snova_SNOVA_I_B_AES_keypair =
+      _OQS_SIG_snova_SNOVA_I_B_AES_keypairPtr.asFunction<
         int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
       >();
 
-  ffi.Pointer<OQS_SIG> OQS_SIG_snova_SNOVA_29_6_5_new() {
-    return _OQS_SIG_snova_SNOVA_29_6_5_new();
+  ffi.Pointer<OQS_SIG> OQS_SIG_snova_SNOVA_I_B_AES_new() {
+    return _OQS_SIG_snova_SNOVA_I_B_AES_new();
   }
 
-  late final _OQS_SIG_snova_SNOVA_29_6_5_newPtr =
+  late final _OQS_SIG_snova_SNOVA_I_B_AES_newPtr =
       _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
-        'OQS_SIG_snova_SNOVA_29_6_5_new',
+        'OQS_SIG_snova_SNOVA_I_B_AES_new',
       );
-  late final _OQS_SIG_snova_SNOVA_29_6_5_new =
-      _OQS_SIG_snova_SNOVA_29_6_5_newPtr.asFunction<
+  late final _OQS_SIG_snova_SNOVA_I_B_AES_new =
+      _OQS_SIG_snova_SNOVA_I_B_AES_newPtr.asFunction<
         ffi.Pointer<OQS_SIG> Function()
       >();
 
-  OQS_STATUS OQS_SIG_snova_SNOVA_29_6_5_sign(
+  OQS_STATUS OQS_SIG_snova_SNOVA_I_B_AES_sign(
     ffi.Pointer<ffi.Uint8> signature,
     ffi.Pointer<ffi.Size> signature_len,
     ffi.Pointer<ffi.Uint8> message,
@@ -51783,7 +63541,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> secret_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_snova_SNOVA_29_6_5_sign(
+      _OQS_SIG_snova_SNOVA_I_B_AES_sign(
         signature,
         signature_len,
         message,
@@ -51793,7 +63551,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_snova_SNOVA_29_6_5_signPtr =
+  late final _OQS_SIG_snova_SNOVA_I_B_AES_signPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -51804,9 +63562,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_snova_SNOVA_29_6_5_sign');
-  late final _OQS_SIG_snova_SNOVA_29_6_5_sign =
-      _OQS_SIG_snova_SNOVA_29_6_5_signPtr.asFunction<
+      >('OQS_SIG_snova_SNOVA_I_B_AES_sign');
+  late final _OQS_SIG_snova_SNOVA_I_B_AES_sign =
+      _OQS_SIG_snova_SNOVA_I_B_AES_signPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           ffi.Pointer<ffi.Size>,
@@ -51816,7 +63574,7 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_snova_SNOVA_29_6_5_sign_with_ctx_str(
+  OQS_STATUS OQS_SIG_snova_SNOVA_I_B_AES_sign_with_ctx_str(
     ffi.Pointer<ffi.Uint8> signature,
     ffi.Pointer<ffi.Size> signature_len,
     ffi.Pointer<ffi.Uint8> message,
@@ -51826,7 +63584,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> secret_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_snova_SNOVA_29_6_5_sign_with_ctx_str(
+      _OQS_SIG_snova_SNOVA_I_B_AES_sign_with_ctx_str(
         signature,
         signature_len,
         message,
@@ -51838,7 +63596,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_snova_SNOVA_29_6_5_sign_with_ctx_strPtr =
+  late final _OQS_SIG_snova_SNOVA_I_B_AES_sign_with_ctx_strPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -51851,9 +63609,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_snova_SNOVA_29_6_5_sign_with_ctx_str');
-  late final _OQS_SIG_snova_SNOVA_29_6_5_sign_with_ctx_str =
-      _OQS_SIG_snova_SNOVA_29_6_5_sign_with_ctx_strPtr.asFunction<
+      >('OQS_SIG_snova_SNOVA_I_B_AES_sign_with_ctx_str');
+  late final _OQS_SIG_snova_SNOVA_I_B_AES_sign_with_ctx_str =
+      _OQS_SIG_snova_SNOVA_I_B_AES_sign_with_ctx_strPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           ffi.Pointer<ffi.Size>,
@@ -51865,7 +63623,7 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_snova_SNOVA_29_6_5_verify(
+  OQS_STATUS OQS_SIG_snova_SNOVA_I_B_AES_verify(
     ffi.Pointer<ffi.Uint8> message,
     int message_len,
     ffi.Pointer<ffi.Uint8> signature,
@@ -51873,7 +63631,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> public_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_snova_SNOVA_29_6_5_verify(
+      _OQS_SIG_snova_SNOVA_I_B_AES_verify(
         message,
         message_len,
         signature,
@@ -51883,7 +63641,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_snova_SNOVA_29_6_5_verifyPtr =
+  late final _OQS_SIG_snova_SNOVA_I_B_AES_verifyPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -51894,9 +63652,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_snova_SNOVA_29_6_5_verify');
-  late final _OQS_SIG_snova_SNOVA_29_6_5_verify =
-      _OQS_SIG_snova_SNOVA_29_6_5_verifyPtr.asFunction<
+      >('OQS_SIG_snova_SNOVA_I_B_AES_verify');
+  late final _OQS_SIG_snova_SNOVA_I_B_AES_verify =
+      _OQS_SIG_snova_SNOVA_I_B_AES_verifyPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           int,
@@ -51906,7 +63664,7 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_snova_SNOVA_29_6_5_verify_with_ctx_str(
+  OQS_STATUS OQS_SIG_snova_SNOVA_I_B_AES_verify_with_ctx_str(
     ffi.Pointer<ffi.Uint8> message,
     int message_len,
     ffi.Pointer<ffi.Uint8> signature,
@@ -51916,7 +63674,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> public_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_snova_SNOVA_29_6_5_verify_with_ctx_str(
+      _OQS_SIG_snova_SNOVA_I_B_AES_verify_with_ctx_str(
         message,
         message_len,
         signature,
@@ -51928,7 +63686,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_snova_SNOVA_29_6_5_verify_with_ctx_strPtr =
+  late final _OQS_SIG_snova_SNOVA_I_B_AES_verify_with_ctx_strPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -51941,9 +63699,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_snova_SNOVA_29_6_5_verify_with_ctx_str');
-  late final _OQS_SIG_snova_SNOVA_29_6_5_verify_with_ctx_str =
-      _OQS_SIG_snova_SNOVA_29_6_5_verify_with_ctx_strPtr.asFunction<
+      >('OQS_SIG_snova_SNOVA_I_B_AES_verify_with_ctx_str');
+  late final _OQS_SIG_snova_SNOVA_I_B_AES_verify_with_ctx_str =
+      _OQS_SIG_snova_SNOVA_I_B_AES_verify_with_ctx_strPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           int,
@@ -51955,40 +63713,40 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_snova_SNOVA_37_17_2_keypair(
+  OQS_STATUS OQS_SIG_snova_SNOVA_I_B_keypair(
     ffi.Pointer<ffi.Uint8> public_key,
     ffi.Pointer<ffi.Uint8> secret_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_snova_SNOVA_37_17_2_keypair(public_key, secret_key),
+      _OQS_SIG_snova_SNOVA_I_B_keypair(public_key, secret_key),
     );
   }
 
-  late final _OQS_SIG_snova_SNOVA_37_17_2_keypairPtr =
+  late final _OQS_SIG_snova_SNOVA_I_B_keypairPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
         >
-      >('OQS_SIG_snova_SNOVA_37_17_2_keypair');
-  late final _OQS_SIG_snova_SNOVA_37_17_2_keypair =
-      _OQS_SIG_snova_SNOVA_37_17_2_keypairPtr.asFunction<
+      >('OQS_SIG_snova_SNOVA_I_B_keypair');
+  late final _OQS_SIG_snova_SNOVA_I_B_keypair =
+      _OQS_SIG_snova_SNOVA_I_B_keypairPtr.asFunction<
         int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
       >();
 
-  ffi.Pointer<OQS_SIG> OQS_SIG_snova_SNOVA_37_17_2_new() {
-    return _OQS_SIG_snova_SNOVA_37_17_2_new();
+  ffi.Pointer<OQS_SIG> OQS_SIG_snova_SNOVA_I_B_new() {
+    return _OQS_SIG_snova_SNOVA_I_B_new();
   }
 
-  late final _OQS_SIG_snova_SNOVA_37_17_2_newPtr =
+  late final _OQS_SIG_snova_SNOVA_I_B_newPtr =
       _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
-        'OQS_SIG_snova_SNOVA_37_17_2_new',
+        'OQS_SIG_snova_SNOVA_I_B_new',
       );
-  late final _OQS_SIG_snova_SNOVA_37_17_2_new =
-      _OQS_SIG_snova_SNOVA_37_17_2_newPtr.asFunction<
+  late final _OQS_SIG_snova_SNOVA_I_B_new =
+      _OQS_SIG_snova_SNOVA_I_B_newPtr.asFunction<
         ffi.Pointer<OQS_SIG> Function()
       >();
 
-  OQS_STATUS OQS_SIG_snova_SNOVA_37_17_2_sign(
+  OQS_STATUS OQS_SIG_snova_SNOVA_I_B_sign(
     ffi.Pointer<ffi.Uint8> signature,
     ffi.Pointer<ffi.Size> signature_len,
     ffi.Pointer<ffi.Uint8> message,
@@ -51996,7 +63754,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> secret_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_snova_SNOVA_37_17_2_sign(
+      _OQS_SIG_snova_SNOVA_I_B_sign(
         signature,
         signature_len,
         message,
@@ -52006,7 +63764,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_snova_SNOVA_37_17_2_signPtr =
+  late final _OQS_SIG_snova_SNOVA_I_B_signPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -52017,9 +63775,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_snova_SNOVA_37_17_2_sign');
-  late final _OQS_SIG_snova_SNOVA_37_17_2_sign =
-      _OQS_SIG_snova_SNOVA_37_17_2_signPtr.asFunction<
+      >('OQS_SIG_snova_SNOVA_I_B_sign');
+  late final _OQS_SIG_snova_SNOVA_I_B_sign =
+      _OQS_SIG_snova_SNOVA_I_B_signPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           ffi.Pointer<ffi.Size>,
@@ -52029,7 +63787,7 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_snova_SNOVA_37_17_2_sign_with_ctx_str(
+  OQS_STATUS OQS_SIG_snova_SNOVA_I_B_sign_with_ctx_str(
     ffi.Pointer<ffi.Uint8> signature,
     ffi.Pointer<ffi.Size> signature_len,
     ffi.Pointer<ffi.Uint8> message,
@@ -52039,7 +63797,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> secret_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_snova_SNOVA_37_17_2_sign_with_ctx_str(
+      _OQS_SIG_snova_SNOVA_I_B_sign_with_ctx_str(
         signature,
         signature_len,
         message,
@@ -52051,7 +63809,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_snova_SNOVA_37_17_2_sign_with_ctx_strPtr =
+  late final _OQS_SIG_snova_SNOVA_I_B_sign_with_ctx_strPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -52064,9 +63822,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_snova_SNOVA_37_17_2_sign_with_ctx_str');
-  late final _OQS_SIG_snova_SNOVA_37_17_2_sign_with_ctx_str =
-      _OQS_SIG_snova_SNOVA_37_17_2_sign_with_ctx_strPtr.asFunction<
+      >('OQS_SIG_snova_SNOVA_I_B_sign_with_ctx_str');
+  late final _OQS_SIG_snova_SNOVA_I_B_sign_with_ctx_str =
+      _OQS_SIG_snova_SNOVA_I_B_sign_with_ctx_strPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           ffi.Pointer<ffi.Size>,
@@ -52078,7 +63836,7 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_snova_SNOVA_37_17_2_verify(
+  OQS_STATUS OQS_SIG_snova_SNOVA_I_B_verify(
     ffi.Pointer<ffi.Uint8> message,
     int message_len,
     ffi.Pointer<ffi.Uint8> signature,
@@ -52086,7 +63844,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> public_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_snova_SNOVA_37_17_2_verify(
+      _OQS_SIG_snova_SNOVA_I_B_verify(
         message,
         message_len,
         signature,
@@ -52096,7 +63854,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_snova_SNOVA_37_17_2_verifyPtr =
+  late final _OQS_SIG_snova_SNOVA_I_B_verifyPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -52107,9 +63865,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_snova_SNOVA_37_17_2_verify');
-  late final _OQS_SIG_snova_SNOVA_37_17_2_verify =
-      _OQS_SIG_snova_SNOVA_37_17_2_verifyPtr.asFunction<
+      >('OQS_SIG_snova_SNOVA_I_B_verify');
+  late final _OQS_SIG_snova_SNOVA_I_B_verify =
+      _OQS_SIG_snova_SNOVA_I_B_verifyPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           int,
@@ -52119,7 +63877,7 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_snova_SNOVA_37_17_2_verify_with_ctx_str(
+  OQS_STATUS OQS_SIG_snova_SNOVA_I_B_verify_with_ctx_str(
     ffi.Pointer<ffi.Uint8> message,
     int message_len,
     ffi.Pointer<ffi.Uint8> signature,
@@ -52129,7 +63887,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> public_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_snova_SNOVA_37_17_2_verify_with_ctx_str(
+      _OQS_SIG_snova_SNOVA_I_B_verify_with_ctx_str(
         message,
         message_len,
         signature,
@@ -52141,7 +63899,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_snova_SNOVA_37_17_2_verify_with_ctx_strPtr =
+  late final _OQS_SIG_snova_SNOVA_I_B_verify_with_ctx_strPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -52154,9 +63912,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_snova_SNOVA_37_17_2_verify_with_ctx_str');
-  late final _OQS_SIG_snova_SNOVA_37_17_2_verify_with_ctx_str =
-      _OQS_SIG_snova_SNOVA_37_17_2_verify_with_ctx_strPtr.asFunction<
+      >('OQS_SIG_snova_SNOVA_I_B_verify_with_ctx_str');
+  late final _OQS_SIG_snova_SNOVA_I_B_verify_with_ctx_str =
+      _OQS_SIG_snova_SNOVA_I_B_verify_with_ctx_strPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           int,
@@ -52168,40 +63926,40 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_snova_SNOVA_37_8_4_keypair(
+  OQS_STATUS OQS_SIG_snova_SNOVA_I_K_AES_keypair(
     ffi.Pointer<ffi.Uint8> public_key,
     ffi.Pointer<ffi.Uint8> secret_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_snova_SNOVA_37_8_4_keypair(public_key, secret_key),
+      _OQS_SIG_snova_SNOVA_I_K_AES_keypair(public_key, secret_key),
     );
   }
 
-  late final _OQS_SIG_snova_SNOVA_37_8_4_keypairPtr =
+  late final _OQS_SIG_snova_SNOVA_I_K_AES_keypairPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
         >
-      >('OQS_SIG_snova_SNOVA_37_8_4_keypair');
-  late final _OQS_SIG_snova_SNOVA_37_8_4_keypair =
-      _OQS_SIG_snova_SNOVA_37_8_4_keypairPtr.asFunction<
+      >('OQS_SIG_snova_SNOVA_I_K_AES_keypair');
+  late final _OQS_SIG_snova_SNOVA_I_K_AES_keypair =
+      _OQS_SIG_snova_SNOVA_I_K_AES_keypairPtr.asFunction<
         int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
       >();
 
-  ffi.Pointer<OQS_SIG> OQS_SIG_snova_SNOVA_37_8_4_new() {
-    return _OQS_SIG_snova_SNOVA_37_8_4_new();
+  ffi.Pointer<OQS_SIG> OQS_SIG_snova_SNOVA_I_K_AES_new() {
+    return _OQS_SIG_snova_SNOVA_I_K_AES_new();
   }
 
-  late final _OQS_SIG_snova_SNOVA_37_8_4_newPtr =
+  late final _OQS_SIG_snova_SNOVA_I_K_AES_newPtr =
       _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
-        'OQS_SIG_snova_SNOVA_37_8_4_new',
+        'OQS_SIG_snova_SNOVA_I_K_AES_new',
       );
-  late final _OQS_SIG_snova_SNOVA_37_8_4_new =
-      _OQS_SIG_snova_SNOVA_37_8_4_newPtr.asFunction<
+  late final _OQS_SIG_snova_SNOVA_I_K_AES_new =
+      _OQS_SIG_snova_SNOVA_I_K_AES_newPtr.asFunction<
         ffi.Pointer<OQS_SIG> Function()
       >();
 
-  OQS_STATUS OQS_SIG_snova_SNOVA_37_8_4_sign(
+  OQS_STATUS OQS_SIG_snova_SNOVA_I_K_AES_sign(
     ffi.Pointer<ffi.Uint8> signature,
     ffi.Pointer<ffi.Size> signature_len,
     ffi.Pointer<ffi.Uint8> message,
@@ -52209,7 +63967,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> secret_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_snova_SNOVA_37_8_4_sign(
+      _OQS_SIG_snova_SNOVA_I_K_AES_sign(
         signature,
         signature_len,
         message,
@@ -52219,7 +63977,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_snova_SNOVA_37_8_4_signPtr =
+  late final _OQS_SIG_snova_SNOVA_I_K_AES_signPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -52230,9 +63988,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_snova_SNOVA_37_8_4_sign');
-  late final _OQS_SIG_snova_SNOVA_37_8_4_sign =
-      _OQS_SIG_snova_SNOVA_37_8_4_signPtr.asFunction<
+      >('OQS_SIG_snova_SNOVA_I_K_AES_sign');
+  late final _OQS_SIG_snova_SNOVA_I_K_AES_sign =
+      _OQS_SIG_snova_SNOVA_I_K_AES_signPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           ffi.Pointer<ffi.Size>,
@@ -52242,7 +64000,7 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_snova_SNOVA_37_8_4_sign_with_ctx_str(
+  OQS_STATUS OQS_SIG_snova_SNOVA_I_K_AES_sign_with_ctx_str(
     ffi.Pointer<ffi.Uint8> signature,
     ffi.Pointer<ffi.Size> signature_len,
     ffi.Pointer<ffi.Uint8> message,
@@ -52252,7 +64010,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> secret_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_snova_SNOVA_37_8_4_sign_with_ctx_str(
+      _OQS_SIG_snova_SNOVA_I_K_AES_sign_with_ctx_str(
         signature,
         signature_len,
         message,
@@ -52264,7 +64022,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_snova_SNOVA_37_8_4_sign_with_ctx_strPtr =
+  late final _OQS_SIG_snova_SNOVA_I_K_AES_sign_with_ctx_strPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -52277,9 +64035,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_snova_SNOVA_37_8_4_sign_with_ctx_str');
-  late final _OQS_SIG_snova_SNOVA_37_8_4_sign_with_ctx_str =
-      _OQS_SIG_snova_SNOVA_37_8_4_sign_with_ctx_strPtr.asFunction<
+      >('OQS_SIG_snova_SNOVA_I_K_AES_sign_with_ctx_str');
+  late final _OQS_SIG_snova_SNOVA_I_K_AES_sign_with_ctx_str =
+      _OQS_SIG_snova_SNOVA_I_K_AES_sign_with_ctx_strPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           ffi.Pointer<ffi.Size>,
@@ -52291,7 +64049,7 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_snova_SNOVA_37_8_4_verify(
+  OQS_STATUS OQS_SIG_snova_SNOVA_I_K_AES_verify(
     ffi.Pointer<ffi.Uint8> message,
     int message_len,
     ffi.Pointer<ffi.Uint8> signature,
@@ -52299,7 +64057,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> public_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_snova_SNOVA_37_8_4_verify(
+      _OQS_SIG_snova_SNOVA_I_K_AES_verify(
         message,
         message_len,
         signature,
@@ -52309,7 +64067,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_snova_SNOVA_37_8_4_verifyPtr =
+  late final _OQS_SIG_snova_SNOVA_I_K_AES_verifyPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -52320,9 +64078,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_snova_SNOVA_37_8_4_verify');
-  late final _OQS_SIG_snova_SNOVA_37_8_4_verify =
-      _OQS_SIG_snova_SNOVA_37_8_4_verifyPtr.asFunction<
+      >('OQS_SIG_snova_SNOVA_I_K_AES_verify');
+  late final _OQS_SIG_snova_SNOVA_I_K_AES_verify =
+      _OQS_SIG_snova_SNOVA_I_K_AES_verifyPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           int,
@@ -52332,7 +64090,7 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_snova_SNOVA_37_8_4_verify_with_ctx_str(
+  OQS_STATUS OQS_SIG_snova_SNOVA_I_K_AES_verify_with_ctx_str(
     ffi.Pointer<ffi.Uint8> message,
     int message_len,
     ffi.Pointer<ffi.Uint8> signature,
@@ -52342,7 +64100,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> public_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_snova_SNOVA_37_8_4_verify_with_ctx_str(
+      _OQS_SIG_snova_SNOVA_I_K_AES_verify_with_ctx_str(
         message,
         message_len,
         signature,
@@ -52354,7 +64112,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_snova_SNOVA_37_8_4_verify_with_ctx_strPtr =
+  late final _OQS_SIG_snova_SNOVA_I_K_AES_verify_with_ctx_strPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -52367,9 +64125,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_snova_SNOVA_37_8_4_verify_with_ctx_str');
-  late final _OQS_SIG_snova_SNOVA_37_8_4_verify_with_ctx_str =
-      _OQS_SIG_snova_SNOVA_37_8_4_verify_with_ctx_strPtr.asFunction<
+      >('OQS_SIG_snova_SNOVA_I_K_AES_verify_with_ctx_str');
+  late final _OQS_SIG_snova_SNOVA_I_K_AES_verify_with_ctx_str =
+      _OQS_SIG_snova_SNOVA_I_K_AES_verify_with_ctx_strPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           int,
@@ -52381,40 +64139,40 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_snova_SNOVA_49_11_3_keypair(
+  OQS_STATUS OQS_SIG_snova_SNOVA_I_K_keypair(
     ffi.Pointer<ffi.Uint8> public_key,
     ffi.Pointer<ffi.Uint8> secret_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_snova_SNOVA_49_11_3_keypair(public_key, secret_key),
+      _OQS_SIG_snova_SNOVA_I_K_keypair(public_key, secret_key),
     );
   }
 
-  late final _OQS_SIG_snova_SNOVA_49_11_3_keypairPtr =
+  late final _OQS_SIG_snova_SNOVA_I_K_keypairPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
         >
-      >('OQS_SIG_snova_SNOVA_49_11_3_keypair');
-  late final _OQS_SIG_snova_SNOVA_49_11_3_keypair =
-      _OQS_SIG_snova_SNOVA_49_11_3_keypairPtr.asFunction<
+      >('OQS_SIG_snova_SNOVA_I_K_keypair');
+  late final _OQS_SIG_snova_SNOVA_I_K_keypair =
+      _OQS_SIG_snova_SNOVA_I_K_keypairPtr.asFunction<
         int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
       >();
 
-  ffi.Pointer<OQS_SIG> OQS_SIG_snova_SNOVA_49_11_3_new() {
-    return _OQS_SIG_snova_SNOVA_49_11_3_new();
+  ffi.Pointer<OQS_SIG> OQS_SIG_snova_SNOVA_I_K_new() {
+    return _OQS_SIG_snova_SNOVA_I_K_new();
   }
 
-  late final _OQS_SIG_snova_SNOVA_49_11_3_newPtr =
+  late final _OQS_SIG_snova_SNOVA_I_K_newPtr =
       _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
-        'OQS_SIG_snova_SNOVA_49_11_3_new',
+        'OQS_SIG_snova_SNOVA_I_K_new',
       );
-  late final _OQS_SIG_snova_SNOVA_49_11_3_new =
-      _OQS_SIG_snova_SNOVA_49_11_3_newPtr.asFunction<
+  late final _OQS_SIG_snova_SNOVA_I_K_new =
+      _OQS_SIG_snova_SNOVA_I_K_newPtr.asFunction<
         ffi.Pointer<OQS_SIG> Function()
       >();
 
-  OQS_STATUS OQS_SIG_snova_SNOVA_49_11_3_sign(
+  OQS_STATUS OQS_SIG_snova_SNOVA_I_K_sign(
     ffi.Pointer<ffi.Uint8> signature,
     ffi.Pointer<ffi.Size> signature_len,
     ffi.Pointer<ffi.Uint8> message,
@@ -52422,7 +64180,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> secret_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_snova_SNOVA_49_11_3_sign(
+      _OQS_SIG_snova_SNOVA_I_K_sign(
         signature,
         signature_len,
         message,
@@ -52432,7 +64190,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_snova_SNOVA_49_11_3_signPtr =
+  late final _OQS_SIG_snova_SNOVA_I_K_signPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -52443,9 +64201,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_snova_SNOVA_49_11_3_sign');
-  late final _OQS_SIG_snova_SNOVA_49_11_3_sign =
-      _OQS_SIG_snova_SNOVA_49_11_3_signPtr.asFunction<
+      >('OQS_SIG_snova_SNOVA_I_K_sign');
+  late final _OQS_SIG_snova_SNOVA_I_K_sign =
+      _OQS_SIG_snova_SNOVA_I_K_signPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           ffi.Pointer<ffi.Size>,
@@ -52455,7 +64213,7 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_snova_SNOVA_49_11_3_sign_with_ctx_str(
+  OQS_STATUS OQS_SIG_snova_SNOVA_I_K_sign_with_ctx_str(
     ffi.Pointer<ffi.Uint8> signature,
     ffi.Pointer<ffi.Size> signature_len,
     ffi.Pointer<ffi.Uint8> message,
@@ -52465,7 +64223,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> secret_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_snova_SNOVA_49_11_3_sign_with_ctx_str(
+      _OQS_SIG_snova_SNOVA_I_K_sign_with_ctx_str(
         signature,
         signature_len,
         message,
@@ -52477,7 +64235,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_snova_SNOVA_49_11_3_sign_with_ctx_strPtr =
+  late final _OQS_SIG_snova_SNOVA_I_K_sign_with_ctx_strPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -52490,9 +64248,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_snova_SNOVA_49_11_3_sign_with_ctx_str');
-  late final _OQS_SIG_snova_SNOVA_49_11_3_sign_with_ctx_str =
-      _OQS_SIG_snova_SNOVA_49_11_3_sign_with_ctx_strPtr.asFunction<
+      >('OQS_SIG_snova_SNOVA_I_K_sign_with_ctx_str');
+  late final _OQS_SIG_snova_SNOVA_I_K_sign_with_ctx_str =
+      _OQS_SIG_snova_SNOVA_I_K_sign_with_ctx_strPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           ffi.Pointer<ffi.Size>,
@@ -52504,7 +64262,7 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_snova_SNOVA_49_11_3_verify(
+  OQS_STATUS OQS_SIG_snova_SNOVA_I_K_verify(
     ffi.Pointer<ffi.Uint8> message,
     int message_len,
     ffi.Pointer<ffi.Uint8> signature,
@@ -52512,7 +64270,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> public_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_snova_SNOVA_49_11_3_verify(
+      _OQS_SIG_snova_SNOVA_I_K_verify(
         message,
         message_len,
         signature,
@@ -52522,7 +64280,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_snova_SNOVA_49_11_3_verifyPtr =
+  late final _OQS_SIG_snova_SNOVA_I_K_verifyPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -52533,9 +64291,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_snova_SNOVA_49_11_3_verify');
-  late final _OQS_SIG_snova_SNOVA_49_11_3_verify =
-      _OQS_SIG_snova_SNOVA_49_11_3_verifyPtr.asFunction<
+      >('OQS_SIG_snova_SNOVA_I_K_verify');
+  late final _OQS_SIG_snova_SNOVA_I_K_verify =
+      _OQS_SIG_snova_SNOVA_I_K_verifyPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           int,
@@ -52545,7 +64303,7 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_snova_SNOVA_49_11_3_verify_with_ctx_str(
+  OQS_STATUS OQS_SIG_snova_SNOVA_I_K_verify_with_ctx_str(
     ffi.Pointer<ffi.Uint8> message,
     int message_len,
     ffi.Pointer<ffi.Uint8> signature,
@@ -52555,7 +64313,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> public_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_snova_SNOVA_49_11_3_verify_with_ctx_str(
+      _OQS_SIG_snova_SNOVA_I_K_verify_with_ctx_str(
         message,
         message_len,
         signature,
@@ -52567,7 +64325,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_snova_SNOVA_49_11_3_verify_with_ctx_strPtr =
+  late final _OQS_SIG_snova_SNOVA_I_K_verify_with_ctx_strPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -52580,9 +64338,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_snova_SNOVA_49_11_3_verify_with_ctx_str');
-  late final _OQS_SIG_snova_SNOVA_49_11_3_verify_with_ctx_str =
-      _OQS_SIG_snova_SNOVA_49_11_3_verify_with_ctx_strPtr.asFunction<
+      >('OQS_SIG_snova_SNOVA_I_K_verify_with_ctx_str');
+  late final _OQS_SIG_snova_SNOVA_I_K_verify_with_ctx_str =
+      _OQS_SIG_snova_SNOVA_I_K_verify_with_ctx_strPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           int,
@@ -52594,40 +64352,40 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_snova_SNOVA_56_25_2_keypair(
+  OQS_STATUS OQS_SIG_snova_SNOVA_I_S_AES_keypair(
     ffi.Pointer<ffi.Uint8> public_key,
     ffi.Pointer<ffi.Uint8> secret_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_snova_SNOVA_56_25_2_keypair(public_key, secret_key),
+      _OQS_SIG_snova_SNOVA_I_S_AES_keypair(public_key, secret_key),
     );
   }
 
-  late final _OQS_SIG_snova_SNOVA_56_25_2_keypairPtr =
+  late final _OQS_SIG_snova_SNOVA_I_S_AES_keypairPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
         >
-      >('OQS_SIG_snova_SNOVA_56_25_2_keypair');
-  late final _OQS_SIG_snova_SNOVA_56_25_2_keypair =
-      _OQS_SIG_snova_SNOVA_56_25_2_keypairPtr.asFunction<
+      >('OQS_SIG_snova_SNOVA_I_S_AES_keypair');
+  late final _OQS_SIG_snova_SNOVA_I_S_AES_keypair =
+      _OQS_SIG_snova_SNOVA_I_S_AES_keypairPtr.asFunction<
         int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
       >();
 
-  ffi.Pointer<OQS_SIG> OQS_SIG_snova_SNOVA_56_25_2_new() {
-    return _OQS_SIG_snova_SNOVA_56_25_2_new();
+  ffi.Pointer<OQS_SIG> OQS_SIG_snova_SNOVA_I_S_AES_new() {
+    return _OQS_SIG_snova_SNOVA_I_S_AES_new();
   }
 
-  late final _OQS_SIG_snova_SNOVA_56_25_2_newPtr =
+  late final _OQS_SIG_snova_SNOVA_I_S_AES_newPtr =
       _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
-        'OQS_SIG_snova_SNOVA_56_25_2_new',
+        'OQS_SIG_snova_SNOVA_I_S_AES_new',
       );
-  late final _OQS_SIG_snova_SNOVA_56_25_2_new =
-      _OQS_SIG_snova_SNOVA_56_25_2_newPtr.asFunction<
+  late final _OQS_SIG_snova_SNOVA_I_S_AES_new =
+      _OQS_SIG_snova_SNOVA_I_S_AES_newPtr.asFunction<
         ffi.Pointer<OQS_SIG> Function()
       >();
 
-  OQS_STATUS OQS_SIG_snova_SNOVA_56_25_2_sign(
+  OQS_STATUS OQS_SIG_snova_SNOVA_I_S_AES_sign(
     ffi.Pointer<ffi.Uint8> signature,
     ffi.Pointer<ffi.Size> signature_len,
     ffi.Pointer<ffi.Uint8> message,
@@ -52635,7 +64393,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> secret_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_snova_SNOVA_56_25_2_sign(
+      _OQS_SIG_snova_SNOVA_I_S_AES_sign(
         signature,
         signature_len,
         message,
@@ -52645,7 +64403,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_snova_SNOVA_56_25_2_signPtr =
+  late final _OQS_SIG_snova_SNOVA_I_S_AES_signPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -52656,9 +64414,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_snova_SNOVA_56_25_2_sign');
-  late final _OQS_SIG_snova_SNOVA_56_25_2_sign =
-      _OQS_SIG_snova_SNOVA_56_25_2_signPtr.asFunction<
+      >('OQS_SIG_snova_SNOVA_I_S_AES_sign');
+  late final _OQS_SIG_snova_SNOVA_I_S_AES_sign =
+      _OQS_SIG_snova_SNOVA_I_S_AES_signPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           ffi.Pointer<ffi.Size>,
@@ -52668,7 +64426,7 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_snova_SNOVA_56_25_2_sign_with_ctx_str(
+  OQS_STATUS OQS_SIG_snova_SNOVA_I_S_AES_sign_with_ctx_str(
     ffi.Pointer<ffi.Uint8> signature,
     ffi.Pointer<ffi.Size> signature_len,
     ffi.Pointer<ffi.Uint8> message,
@@ -52678,7 +64436,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> secret_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_snova_SNOVA_56_25_2_sign_with_ctx_str(
+      _OQS_SIG_snova_SNOVA_I_S_AES_sign_with_ctx_str(
         signature,
         signature_len,
         message,
@@ -52690,7 +64448,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_snova_SNOVA_56_25_2_sign_with_ctx_strPtr =
+  late final _OQS_SIG_snova_SNOVA_I_S_AES_sign_with_ctx_strPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -52703,9 +64461,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_snova_SNOVA_56_25_2_sign_with_ctx_str');
-  late final _OQS_SIG_snova_SNOVA_56_25_2_sign_with_ctx_str =
-      _OQS_SIG_snova_SNOVA_56_25_2_sign_with_ctx_strPtr.asFunction<
+      >('OQS_SIG_snova_SNOVA_I_S_AES_sign_with_ctx_str');
+  late final _OQS_SIG_snova_SNOVA_I_S_AES_sign_with_ctx_str =
+      _OQS_SIG_snova_SNOVA_I_S_AES_sign_with_ctx_strPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           ffi.Pointer<ffi.Size>,
@@ -52717,7 +64475,7 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_snova_SNOVA_56_25_2_verify(
+  OQS_STATUS OQS_SIG_snova_SNOVA_I_S_AES_verify(
     ffi.Pointer<ffi.Uint8> message,
     int message_len,
     ffi.Pointer<ffi.Uint8> signature,
@@ -52725,7 +64483,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> public_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_snova_SNOVA_56_25_2_verify(
+      _OQS_SIG_snova_SNOVA_I_S_AES_verify(
         message,
         message_len,
         signature,
@@ -52735,7 +64493,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_snova_SNOVA_56_25_2_verifyPtr =
+  late final _OQS_SIG_snova_SNOVA_I_S_AES_verifyPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -52746,9 +64504,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_snova_SNOVA_56_25_2_verify');
-  late final _OQS_SIG_snova_SNOVA_56_25_2_verify =
-      _OQS_SIG_snova_SNOVA_56_25_2_verifyPtr.asFunction<
+      >('OQS_SIG_snova_SNOVA_I_S_AES_verify');
+  late final _OQS_SIG_snova_SNOVA_I_S_AES_verify =
+      _OQS_SIG_snova_SNOVA_I_S_AES_verifyPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           int,
@@ -52758,7 +64516,7 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_snova_SNOVA_56_25_2_verify_with_ctx_str(
+  OQS_STATUS OQS_SIG_snova_SNOVA_I_S_AES_verify_with_ctx_str(
     ffi.Pointer<ffi.Uint8> message,
     int message_len,
     ffi.Pointer<ffi.Uint8> signature,
@@ -52768,7 +64526,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> public_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_snova_SNOVA_56_25_2_verify_with_ctx_str(
+      _OQS_SIG_snova_SNOVA_I_S_AES_verify_with_ctx_str(
         message,
         message_len,
         signature,
@@ -52780,7 +64538,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_snova_SNOVA_56_25_2_verify_with_ctx_strPtr =
+  late final _OQS_SIG_snova_SNOVA_I_S_AES_verify_with_ctx_strPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -52793,9 +64551,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_snova_SNOVA_56_25_2_verify_with_ctx_str');
-  late final _OQS_SIG_snova_SNOVA_56_25_2_verify_with_ctx_str =
-      _OQS_SIG_snova_SNOVA_56_25_2_verify_with_ctx_strPtr.asFunction<
+      >('OQS_SIG_snova_SNOVA_I_S_AES_verify_with_ctx_str');
+  late final _OQS_SIG_snova_SNOVA_I_S_AES_verify_with_ctx_str =
+      _OQS_SIG_snova_SNOVA_I_S_AES_verify_with_ctx_strPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           int,
@@ -52807,40 +64565,40 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_snova_SNOVA_60_10_4_keypair(
+  OQS_STATUS OQS_SIG_snova_SNOVA_I_S_keypair(
     ffi.Pointer<ffi.Uint8> public_key,
     ffi.Pointer<ffi.Uint8> secret_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_snova_SNOVA_60_10_4_keypair(public_key, secret_key),
+      _OQS_SIG_snova_SNOVA_I_S_keypair(public_key, secret_key),
     );
   }
 
-  late final _OQS_SIG_snova_SNOVA_60_10_4_keypairPtr =
+  late final _OQS_SIG_snova_SNOVA_I_S_keypairPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
         >
-      >('OQS_SIG_snova_SNOVA_60_10_4_keypair');
-  late final _OQS_SIG_snova_SNOVA_60_10_4_keypair =
-      _OQS_SIG_snova_SNOVA_60_10_4_keypairPtr.asFunction<
+      >('OQS_SIG_snova_SNOVA_I_S_keypair');
+  late final _OQS_SIG_snova_SNOVA_I_S_keypair =
+      _OQS_SIG_snova_SNOVA_I_S_keypairPtr.asFunction<
         int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
       >();
 
-  ffi.Pointer<OQS_SIG> OQS_SIG_snova_SNOVA_60_10_4_new() {
-    return _OQS_SIG_snova_SNOVA_60_10_4_new();
+  ffi.Pointer<OQS_SIG> OQS_SIG_snova_SNOVA_I_S_new() {
+    return _OQS_SIG_snova_SNOVA_I_S_new();
   }
 
-  late final _OQS_SIG_snova_SNOVA_60_10_4_newPtr =
+  late final _OQS_SIG_snova_SNOVA_I_S_newPtr =
       _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
-        'OQS_SIG_snova_SNOVA_60_10_4_new',
+        'OQS_SIG_snova_SNOVA_I_S_new',
       );
-  late final _OQS_SIG_snova_SNOVA_60_10_4_new =
-      _OQS_SIG_snova_SNOVA_60_10_4_newPtr.asFunction<
+  late final _OQS_SIG_snova_SNOVA_I_S_new =
+      _OQS_SIG_snova_SNOVA_I_S_newPtr.asFunction<
         ffi.Pointer<OQS_SIG> Function()
       >();
 
-  OQS_STATUS OQS_SIG_snova_SNOVA_60_10_4_sign(
+  OQS_STATUS OQS_SIG_snova_SNOVA_I_S_sign(
     ffi.Pointer<ffi.Uint8> signature,
     ffi.Pointer<ffi.Size> signature_len,
     ffi.Pointer<ffi.Uint8> message,
@@ -52848,7 +64606,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> secret_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_snova_SNOVA_60_10_4_sign(
+      _OQS_SIG_snova_SNOVA_I_S_sign(
         signature,
         signature_len,
         message,
@@ -52858,7 +64616,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_snova_SNOVA_60_10_4_signPtr =
+  late final _OQS_SIG_snova_SNOVA_I_S_signPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -52869,9 +64627,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_snova_SNOVA_60_10_4_sign');
-  late final _OQS_SIG_snova_SNOVA_60_10_4_sign =
-      _OQS_SIG_snova_SNOVA_60_10_4_signPtr.asFunction<
+      >('OQS_SIG_snova_SNOVA_I_S_sign');
+  late final _OQS_SIG_snova_SNOVA_I_S_sign =
+      _OQS_SIG_snova_SNOVA_I_S_signPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           ffi.Pointer<ffi.Size>,
@@ -52881,7 +64639,7 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_snova_SNOVA_60_10_4_sign_with_ctx_str(
+  OQS_STATUS OQS_SIG_snova_SNOVA_I_S_sign_with_ctx_str(
     ffi.Pointer<ffi.Uint8> signature,
     ffi.Pointer<ffi.Size> signature_len,
     ffi.Pointer<ffi.Uint8> message,
@@ -52891,7 +64649,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> secret_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_snova_SNOVA_60_10_4_sign_with_ctx_str(
+      _OQS_SIG_snova_SNOVA_I_S_sign_with_ctx_str(
         signature,
         signature_len,
         message,
@@ -52903,7 +64661,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_snova_SNOVA_60_10_4_sign_with_ctx_strPtr =
+  late final _OQS_SIG_snova_SNOVA_I_S_sign_with_ctx_strPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -52916,9 +64674,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_snova_SNOVA_60_10_4_sign_with_ctx_str');
-  late final _OQS_SIG_snova_SNOVA_60_10_4_sign_with_ctx_str =
-      _OQS_SIG_snova_SNOVA_60_10_4_sign_with_ctx_strPtr.asFunction<
+      >('OQS_SIG_snova_SNOVA_I_S_sign_with_ctx_str');
+  late final _OQS_SIG_snova_SNOVA_I_S_sign_with_ctx_str =
+      _OQS_SIG_snova_SNOVA_I_S_sign_with_ctx_strPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           ffi.Pointer<ffi.Size>,
@@ -52930,7 +64688,7 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_snova_SNOVA_60_10_4_verify(
+  OQS_STATUS OQS_SIG_snova_SNOVA_I_S_verify(
     ffi.Pointer<ffi.Uint8> message,
     int message_len,
     ffi.Pointer<ffi.Uint8> signature,
@@ -52938,7 +64696,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> public_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_snova_SNOVA_60_10_4_verify(
+      _OQS_SIG_snova_SNOVA_I_S_verify(
         message,
         message_len,
         signature,
@@ -52948,7 +64706,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_snova_SNOVA_60_10_4_verifyPtr =
+  late final _OQS_SIG_snova_SNOVA_I_S_verifyPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -52959,9 +64717,9 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_snova_SNOVA_60_10_4_verify');
-  late final _OQS_SIG_snova_SNOVA_60_10_4_verify =
-      _OQS_SIG_snova_SNOVA_60_10_4_verifyPtr.asFunction<
+      >('OQS_SIG_snova_SNOVA_I_S_verify');
+  late final _OQS_SIG_snova_SNOVA_I_S_verify =
+      _OQS_SIG_snova_SNOVA_I_S_verifyPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           int,
@@ -52971,7 +64729,7 @@ class LibOQSBindings {
         )
       >();
 
-  OQS_STATUS OQS_SIG_snova_SNOVA_60_10_4_verify_with_ctx_str(
+  OQS_STATUS OQS_SIG_snova_SNOVA_I_S_verify_with_ctx_str(
     ffi.Pointer<ffi.Uint8> message,
     int message_len,
     ffi.Pointer<ffi.Uint8> signature,
@@ -52981,7 +64739,7 @@ class LibOQSBindings {
     ffi.Pointer<ffi.Uint8> public_key,
   ) {
     return OQS_STATUS.fromValue(
-      _OQS_SIG_snova_SNOVA_60_10_4_verify_with_ctx_str(
+      _OQS_SIG_snova_SNOVA_I_S_verify_with_ctx_str(
         message,
         message_len,
         signature,
@@ -52993,7 +64751,7 @@ class LibOQSBindings {
     );
   }
 
-  late final _OQS_SIG_snova_SNOVA_60_10_4_verify_with_ctx_strPtr =
+  late final _OQS_SIG_snova_SNOVA_I_S_verify_with_ctx_strPtr =
       _lookup<
         ffi.NativeFunction<
           ffi.Int Function(
@@ -53006,9 +64764,1926 @@ class LibOQSBindings {
             ffi.Pointer<ffi.Uint8>,
           )
         >
-      >('OQS_SIG_snova_SNOVA_60_10_4_verify_with_ctx_str');
-  late final _OQS_SIG_snova_SNOVA_60_10_4_verify_with_ctx_str =
-      _OQS_SIG_snova_SNOVA_60_10_4_verify_with_ctx_strPtr.asFunction<
+      >('OQS_SIG_snova_SNOVA_I_S_verify_with_ctx_str');
+  late final _OQS_SIG_snova_SNOVA_I_S_verify_with_ctx_str =
+      _OQS_SIG_snova_SNOVA_I_S_verify_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_snova_SNOVA_V_B_AES_keypair(
+    ffi.Pointer<ffi.Uint8> public_key,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_snova_SNOVA_V_B_AES_keypair(public_key, secret_key),
+    );
+  }
+
+  late final _OQS_SIG_snova_SNOVA_V_B_AES_keypairPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+        >
+      >('OQS_SIG_snova_SNOVA_V_B_AES_keypair');
+  late final _OQS_SIG_snova_SNOVA_V_B_AES_keypair =
+      _OQS_SIG_snova_SNOVA_V_B_AES_keypairPtr.asFunction<
+        int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+      >();
+
+  ffi.Pointer<OQS_SIG> OQS_SIG_snova_SNOVA_V_B_AES_new() {
+    return _OQS_SIG_snova_SNOVA_V_B_AES_new();
+  }
+
+  late final _OQS_SIG_snova_SNOVA_V_B_AES_newPtr =
+      _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
+        'OQS_SIG_snova_SNOVA_V_B_AES_new',
+      );
+  late final _OQS_SIG_snova_SNOVA_V_B_AES_new =
+      _OQS_SIG_snova_SNOVA_V_B_AES_newPtr.asFunction<
+        ffi.Pointer<OQS_SIG> Function()
+      >();
+
+  OQS_STATUS OQS_SIG_snova_SNOVA_V_B_AES_sign(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_snova_SNOVA_V_B_AES_sign(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_snova_SNOVA_V_B_AES_signPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_snova_SNOVA_V_B_AES_sign');
+  late final _OQS_SIG_snova_SNOVA_V_B_AES_sign =
+      _OQS_SIG_snova_SNOVA_V_B_AES_signPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_snova_SNOVA_V_B_AES_sign_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_snova_SNOVA_V_B_AES_sign_with_ctx_str(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        ctx,
+        ctxlen,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_snova_SNOVA_V_B_AES_sign_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_snova_SNOVA_V_B_AES_sign_with_ctx_str');
+  late final _OQS_SIG_snova_SNOVA_V_B_AES_sign_with_ctx_str =
+      _OQS_SIG_snova_SNOVA_V_B_AES_sign_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_snova_SNOVA_V_B_AES_verify(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_snova_SNOVA_V_B_AES_verify(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_snova_SNOVA_V_B_AES_verifyPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_snova_SNOVA_V_B_AES_verify');
+  late final _OQS_SIG_snova_SNOVA_V_B_AES_verify =
+      _OQS_SIG_snova_SNOVA_V_B_AES_verifyPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_snova_SNOVA_V_B_AES_verify_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_snova_SNOVA_V_B_AES_verify_with_ctx_str(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        ctx,
+        ctxlen,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_snova_SNOVA_V_B_AES_verify_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_snova_SNOVA_V_B_AES_verify_with_ctx_str');
+  late final _OQS_SIG_snova_SNOVA_V_B_AES_verify_with_ctx_str =
+      _OQS_SIG_snova_SNOVA_V_B_AES_verify_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_snova_SNOVA_V_B_keypair(
+    ffi.Pointer<ffi.Uint8> public_key,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_snova_SNOVA_V_B_keypair(public_key, secret_key),
+    );
+  }
+
+  late final _OQS_SIG_snova_SNOVA_V_B_keypairPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+        >
+      >('OQS_SIG_snova_SNOVA_V_B_keypair');
+  late final _OQS_SIG_snova_SNOVA_V_B_keypair =
+      _OQS_SIG_snova_SNOVA_V_B_keypairPtr.asFunction<
+        int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+      >();
+
+  ffi.Pointer<OQS_SIG> OQS_SIG_snova_SNOVA_V_B_new() {
+    return _OQS_SIG_snova_SNOVA_V_B_new();
+  }
+
+  late final _OQS_SIG_snova_SNOVA_V_B_newPtr =
+      _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
+        'OQS_SIG_snova_SNOVA_V_B_new',
+      );
+  late final _OQS_SIG_snova_SNOVA_V_B_new =
+      _OQS_SIG_snova_SNOVA_V_B_newPtr.asFunction<
+        ffi.Pointer<OQS_SIG> Function()
+      >();
+
+  OQS_STATUS OQS_SIG_snova_SNOVA_V_B_sign(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_snova_SNOVA_V_B_sign(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_snova_SNOVA_V_B_signPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_snova_SNOVA_V_B_sign');
+  late final _OQS_SIG_snova_SNOVA_V_B_sign =
+      _OQS_SIG_snova_SNOVA_V_B_signPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_snova_SNOVA_V_B_sign_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_snova_SNOVA_V_B_sign_with_ctx_str(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        ctx,
+        ctxlen,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_snova_SNOVA_V_B_sign_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_snova_SNOVA_V_B_sign_with_ctx_str');
+  late final _OQS_SIG_snova_SNOVA_V_B_sign_with_ctx_str =
+      _OQS_SIG_snova_SNOVA_V_B_sign_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_snova_SNOVA_V_B_verify(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_snova_SNOVA_V_B_verify(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_snova_SNOVA_V_B_verifyPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_snova_SNOVA_V_B_verify');
+  late final _OQS_SIG_snova_SNOVA_V_B_verify =
+      _OQS_SIG_snova_SNOVA_V_B_verifyPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_snova_SNOVA_V_B_verify_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_snova_SNOVA_V_B_verify_with_ctx_str(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        ctx,
+        ctxlen,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_snova_SNOVA_V_B_verify_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_snova_SNOVA_V_B_verify_with_ctx_str');
+  late final _OQS_SIG_snova_SNOVA_V_B_verify_with_ctx_str =
+      _OQS_SIG_snova_SNOVA_V_B_verify_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_snova_SNOVA_V_K_AES_keypair(
+    ffi.Pointer<ffi.Uint8> public_key,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_snova_SNOVA_V_K_AES_keypair(public_key, secret_key),
+    );
+  }
+
+  late final _OQS_SIG_snova_SNOVA_V_K_AES_keypairPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+        >
+      >('OQS_SIG_snova_SNOVA_V_K_AES_keypair');
+  late final _OQS_SIG_snova_SNOVA_V_K_AES_keypair =
+      _OQS_SIG_snova_SNOVA_V_K_AES_keypairPtr.asFunction<
+        int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+      >();
+
+  ffi.Pointer<OQS_SIG> OQS_SIG_snova_SNOVA_V_K_AES_new() {
+    return _OQS_SIG_snova_SNOVA_V_K_AES_new();
+  }
+
+  late final _OQS_SIG_snova_SNOVA_V_K_AES_newPtr =
+      _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
+        'OQS_SIG_snova_SNOVA_V_K_AES_new',
+      );
+  late final _OQS_SIG_snova_SNOVA_V_K_AES_new =
+      _OQS_SIG_snova_SNOVA_V_K_AES_newPtr.asFunction<
+        ffi.Pointer<OQS_SIG> Function()
+      >();
+
+  OQS_STATUS OQS_SIG_snova_SNOVA_V_K_AES_sign(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_snova_SNOVA_V_K_AES_sign(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_snova_SNOVA_V_K_AES_signPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_snova_SNOVA_V_K_AES_sign');
+  late final _OQS_SIG_snova_SNOVA_V_K_AES_sign =
+      _OQS_SIG_snova_SNOVA_V_K_AES_signPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_snova_SNOVA_V_K_AES_sign_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_snova_SNOVA_V_K_AES_sign_with_ctx_str(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        ctx,
+        ctxlen,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_snova_SNOVA_V_K_AES_sign_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_snova_SNOVA_V_K_AES_sign_with_ctx_str');
+  late final _OQS_SIG_snova_SNOVA_V_K_AES_sign_with_ctx_str =
+      _OQS_SIG_snova_SNOVA_V_K_AES_sign_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_snova_SNOVA_V_K_AES_verify(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_snova_SNOVA_V_K_AES_verify(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_snova_SNOVA_V_K_AES_verifyPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_snova_SNOVA_V_K_AES_verify');
+  late final _OQS_SIG_snova_SNOVA_V_K_AES_verify =
+      _OQS_SIG_snova_SNOVA_V_K_AES_verifyPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_snova_SNOVA_V_K_AES_verify_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_snova_SNOVA_V_K_AES_verify_with_ctx_str(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        ctx,
+        ctxlen,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_snova_SNOVA_V_K_AES_verify_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_snova_SNOVA_V_K_AES_verify_with_ctx_str');
+  late final _OQS_SIG_snova_SNOVA_V_K_AES_verify_with_ctx_str =
+      _OQS_SIG_snova_SNOVA_V_K_AES_verify_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_snova_SNOVA_V_K_keypair(
+    ffi.Pointer<ffi.Uint8> public_key,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_snova_SNOVA_V_K_keypair(public_key, secret_key),
+    );
+  }
+
+  late final _OQS_SIG_snova_SNOVA_V_K_keypairPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+        >
+      >('OQS_SIG_snova_SNOVA_V_K_keypair');
+  late final _OQS_SIG_snova_SNOVA_V_K_keypair =
+      _OQS_SIG_snova_SNOVA_V_K_keypairPtr.asFunction<
+        int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+      >();
+
+  ffi.Pointer<OQS_SIG> OQS_SIG_snova_SNOVA_V_K_new() {
+    return _OQS_SIG_snova_SNOVA_V_K_new();
+  }
+
+  late final _OQS_SIG_snova_SNOVA_V_K_newPtr =
+      _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
+        'OQS_SIG_snova_SNOVA_V_K_new',
+      );
+  late final _OQS_SIG_snova_SNOVA_V_K_new =
+      _OQS_SIG_snova_SNOVA_V_K_newPtr.asFunction<
+        ffi.Pointer<OQS_SIG> Function()
+      >();
+
+  OQS_STATUS OQS_SIG_snova_SNOVA_V_K_sign(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_snova_SNOVA_V_K_sign(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_snova_SNOVA_V_K_signPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_snova_SNOVA_V_K_sign');
+  late final _OQS_SIG_snova_SNOVA_V_K_sign =
+      _OQS_SIG_snova_SNOVA_V_K_signPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_snova_SNOVA_V_K_sign_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_snova_SNOVA_V_K_sign_with_ctx_str(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        ctx,
+        ctxlen,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_snova_SNOVA_V_K_sign_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_snova_SNOVA_V_K_sign_with_ctx_str');
+  late final _OQS_SIG_snova_SNOVA_V_K_sign_with_ctx_str =
+      _OQS_SIG_snova_SNOVA_V_K_sign_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_snova_SNOVA_V_K_verify(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_snova_SNOVA_V_K_verify(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_snova_SNOVA_V_K_verifyPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_snova_SNOVA_V_K_verify');
+  late final _OQS_SIG_snova_SNOVA_V_K_verify =
+      _OQS_SIG_snova_SNOVA_V_K_verifyPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_snova_SNOVA_V_K_verify_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_snova_SNOVA_V_K_verify_with_ctx_str(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        ctx,
+        ctxlen,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_snova_SNOVA_V_K_verify_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_snova_SNOVA_V_K_verify_with_ctx_str');
+  late final _OQS_SIG_snova_SNOVA_V_K_verify_with_ctx_str =
+      _OQS_SIG_snova_SNOVA_V_K_verify_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_snova_SNOVA_V_S_AES_keypair(
+    ffi.Pointer<ffi.Uint8> public_key,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_snova_SNOVA_V_S_AES_keypair(public_key, secret_key),
+    );
+  }
+
+  late final _OQS_SIG_snova_SNOVA_V_S_AES_keypairPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+        >
+      >('OQS_SIG_snova_SNOVA_V_S_AES_keypair');
+  late final _OQS_SIG_snova_SNOVA_V_S_AES_keypair =
+      _OQS_SIG_snova_SNOVA_V_S_AES_keypairPtr.asFunction<
+        int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+      >();
+
+  ffi.Pointer<OQS_SIG> OQS_SIG_snova_SNOVA_V_S_AES_new() {
+    return _OQS_SIG_snova_SNOVA_V_S_AES_new();
+  }
+
+  late final _OQS_SIG_snova_SNOVA_V_S_AES_newPtr =
+      _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
+        'OQS_SIG_snova_SNOVA_V_S_AES_new',
+      );
+  late final _OQS_SIG_snova_SNOVA_V_S_AES_new =
+      _OQS_SIG_snova_SNOVA_V_S_AES_newPtr.asFunction<
+        ffi.Pointer<OQS_SIG> Function()
+      >();
+
+  OQS_STATUS OQS_SIG_snova_SNOVA_V_S_AES_sign(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_snova_SNOVA_V_S_AES_sign(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_snova_SNOVA_V_S_AES_signPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_snova_SNOVA_V_S_AES_sign');
+  late final _OQS_SIG_snova_SNOVA_V_S_AES_sign =
+      _OQS_SIG_snova_SNOVA_V_S_AES_signPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_snova_SNOVA_V_S_AES_sign_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_snova_SNOVA_V_S_AES_sign_with_ctx_str(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        ctx,
+        ctxlen,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_snova_SNOVA_V_S_AES_sign_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_snova_SNOVA_V_S_AES_sign_with_ctx_str');
+  late final _OQS_SIG_snova_SNOVA_V_S_AES_sign_with_ctx_str =
+      _OQS_SIG_snova_SNOVA_V_S_AES_sign_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_snova_SNOVA_V_S_AES_verify(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_snova_SNOVA_V_S_AES_verify(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_snova_SNOVA_V_S_AES_verifyPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_snova_SNOVA_V_S_AES_verify');
+  late final _OQS_SIG_snova_SNOVA_V_S_AES_verify =
+      _OQS_SIG_snova_SNOVA_V_S_AES_verifyPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_snova_SNOVA_V_S_AES_verify_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_snova_SNOVA_V_S_AES_verify_with_ctx_str(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        ctx,
+        ctxlen,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_snova_SNOVA_V_S_AES_verify_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_snova_SNOVA_V_S_AES_verify_with_ctx_str');
+  late final _OQS_SIG_snova_SNOVA_V_S_AES_verify_with_ctx_str =
+      _OQS_SIG_snova_SNOVA_V_S_AES_verify_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_snova_SNOVA_V_S_keypair(
+    ffi.Pointer<ffi.Uint8> public_key,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_snova_SNOVA_V_S_keypair(public_key, secret_key),
+    );
+  }
+
+  late final _OQS_SIG_snova_SNOVA_V_S_keypairPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+        >
+      >('OQS_SIG_snova_SNOVA_V_S_keypair');
+  late final _OQS_SIG_snova_SNOVA_V_S_keypair =
+      _OQS_SIG_snova_SNOVA_V_S_keypairPtr.asFunction<
+        int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+      >();
+
+  ffi.Pointer<OQS_SIG> OQS_SIG_snova_SNOVA_V_S_new() {
+    return _OQS_SIG_snova_SNOVA_V_S_new();
+  }
+
+  late final _OQS_SIG_snova_SNOVA_V_S_newPtr =
+      _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
+        'OQS_SIG_snova_SNOVA_V_S_new',
+      );
+  late final _OQS_SIG_snova_SNOVA_V_S_new =
+      _OQS_SIG_snova_SNOVA_V_S_newPtr.asFunction<
+        ffi.Pointer<OQS_SIG> Function()
+      >();
+
+  OQS_STATUS OQS_SIG_snova_SNOVA_V_S_sign(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_snova_SNOVA_V_S_sign(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_snova_SNOVA_V_S_signPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_snova_SNOVA_V_S_sign');
+  late final _OQS_SIG_snova_SNOVA_V_S_sign =
+      _OQS_SIG_snova_SNOVA_V_S_signPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_snova_SNOVA_V_S_sign_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_snova_SNOVA_V_S_sign_with_ctx_str(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        ctx,
+        ctxlen,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_snova_SNOVA_V_S_sign_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_snova_SNOVA_V_S_sign_with_ctx_str');
+  late final _OQS_SIG_snova_SNOVA_V_S_sign_with_ctx_str =
+      _OQS_SIG_snova_SNOVA_V_S_sign_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_snova_SNOVA_V_S_verify(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_snova_SNOVA_V_S_verify(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_snova_SNOVA_V_S_verifyPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_snova_SNOVA_V_S_verify');
+  late final _OQS_SIG_snova_SNOVA_V_S_verify =
+      _OQS_SIG_snova_SNOVA_V_S_verifyPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_snova_SNOVA_V_S_verify_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_snova_SNOVA_V_S_verify_with_ctx_str(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        ctx,
+        ctxlen,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_snova_SNOVA_V_S_verify_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_snova_SNOVA_V_S_verify_with_ctx_str');
+  late final _OQS_SIG_snova_SNOVA_V_S_verify_with_ctx_str =
+      _OQS_SIG_snova_SNOVA_V_S_verify_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_sqisign_p324_3_keypair(
+    ffi.Pointer<ffi.Uint8> public_key,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_sqisign_p324_3_keypair(public_key, secret_key),
+    );
+  }
+
+  late final _OQS_SIG_sqisign_p324_3_keypairPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+        >
+      >('OQS_SIG_sqisign_p324_3_keypair');
+  late final _OQS_SIG_sqisign_p324_3_keypair =
+      _OQS_SIG_sqisign_p324_3_keypairPtr.asFunction<
+        int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+      >();
+
+  ffi.Pointer<OQS_SIG> OQS_SIG_sqisign_p324_3_new() {
+    return _OQS_SIG_sqisign_p324_3_new();
+  }
+
+  late final _OQS_SIG_sqisign_p324_3_newPtr =
+      _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
+        'OQS_SIG_sqisign_p324_3_new',
+      );
+  late final _OQS_SIG_sqisign_p324_3_new =
+      _OQS_SIG_sqisign_p324_3_newPtr.asFunction<
+        ffi.Pointer<OQS_SIG> Function()
+      >();
+
+  OQS_STATUS OQS_SIG_sqisign_p324_3_sign(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_sqisign_p324_3_sign(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_sqisign_p324_3_signPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_sqisign_p324_3_sign');
+  late final _OQS_SIG_sqisign_p324_3_sign =
+      _OQS_SIG_sqisign_p324_3_signPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_sqisign_p324_3_sign_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_sqisign_p324_3_sign_with_ctx_str(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        ctx,
+        ctxlen,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_sqisign_p324_3_sign_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_sqisign_p324_3_sign_with_ctx_str');
+  late final _OQS_SIG_sqisign_p324_3_sign_with_ctx_str =
+      _OQS_SIG_sqisign_p324_3_sign_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_sqisign_p324_3_verify(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_sqisign_p324_3_verify(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_sqisign_p324_3_verifyPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_sqisign_p324_3_verify');
+  late final _OQS_SIG_sqisign_p324_3_verify =
+      _OQS_SIG_sqisign_p324_3_verifyPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_sqisign_p324_3_verify_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_sqisign_p324_3_verify_with_ctx_str(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        ctx,
+        ctxlen,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_sqisign_p324_3_verify_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_sqisign_p324_3_verify_with_ctx_str');
+  late final _OQS_SIG_sqisign_p324_3_verify_with_ctx_str =
+      _OQS_SIG_sqisign_p324_3_verify_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_sqisign_p500_27_keypair(
+    ffi.Pointer<ffi.Uint8> public_key,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_sqisign_p500_27_keypair(public_key, secret_key),
+    );
+  }
+
+  late final _OQS_SIG_sqisign_p500_27_keypairPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+        >
+      >('OQS_SIG_sqisign_p500_27_keypair');
+  late final _OQS_SIG_sqisign_p500_27_keypair =
+      _OQS_SIG_sqisign_p500_27_keypairPtr.asFunction<
+        int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+      >();
+
+  ffi.Pointer<OQS_SIG> OQS_SIG_sqisign_p500_27_new() {
+    return _OQS_SIG_sqisign_p500_27_new();
+  }
+
+  late final _OQS_SIG_sqisign_p500_27_newPtr =
+      _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
+        'OQS_SIG_sqisign_p500_27_new',
+      );
+  late final _OQS_SIG_sqisign_p500_27_new =
+      _OQS_SIG_sqisign_p500_27_newPtr.asFunction<
+        ffi.Pointer<OQS_SIG> Function()
+      >();
+
+  OQS_STATUS OQS_SIG_sqisign_p500_27_sign(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_sqisign_p500_27_sign(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_sqisign_p500_27_signPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_sqisign_p500_27_sign');
+  late final _OQS_SIG_sqisign_p500_27_sign =
+      _OQS_SIG_sqisign_p500_27_signPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_sqisign_p500_27_sign_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_sqisign_p500_27_sign_with_ctx_str(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        ctx,
+        ctxlen,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_sqisign_p500_27_sign_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_sqisign_p500_27_sign_with_ctx_str');
+  late final _OQS_SIG_sqisign_p500_27_sign_with_ctx_str =
+      _OQS_SIG_sqisign_p500_27_sign_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_sqisign_p500_27_verify(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_sqisign_p500_27_verify(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_sqisign_p500_27_verifyPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_sqisign_p500_27_verify');
+  late final _OQS_SIG_sqisign_p500_27_verify =
+      _OQS_SIG_sqisign_p500_27_verifyPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_sqisign_p500_27_verify_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_sqisign_p500_27_verify_with_ctx_str(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        ctx,
+        ctxlen,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_sqisign_p500_27_verify_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_sqisign_p500_27_verify_with_ctx_str');
+  late final _OQS_SIG_sqisign_p500_27_verify_with_ctx_str =
+      _OQS_SIG_sqisign_p500_27_verify_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_sqisign_p664_17_keypair(
+    ffi.Pointer<ffi.Uint8> public_key,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_sqisign_p664_17_keypair(public_key, secret_key),
+    );
+  }
+
+  late final _OQS_SIG_sqisign_p664_17_keypairPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+        >
+      >('OQS_SIG_sqisign_p664_17_keypair');
+  late final _OQS_SIG_sqisign_p664_17_keypair =
+      _OQS_SIG_sqisign_p664_17_keypairPtr.asFunction<
+        int Function(ffi.Pointer<ffi.Uint8>, ffi.Pointer<ffi.Uint8>)
+      >();
+
+  ffi.Pointer<OQS_SIG> OQS_SIG_sqisign_p664_17_new() {
+    return _OQS_SIG_sqisign_p664_17_new();
+  }
+
+  late final _OQS_SIG_sqisign_p664_17_newPtr =
+      _lookup<ffi.NativeFunction<ffi.Pointer<OQS_SIG> Function()>>(
+        'OQS_SIG_sqisign_p664_17_new',
+      );
+  late final _OQS_SIG_sqisign_p664_17_new =
+      _OQS_SIG_sqisign_p664_17_newPtr.asFunction<
+        ffi.Pointer<OQS_SIG> Function()
+      >();
+
+  OQS_STATUS OQS_SIG_sqisign_p664_17_sign(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_sqisign_p664_17_sign(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_sqisign_p664_17_signPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_sqisign_p664_17_sign');
+  late final _OQS_SIG_sqisign_p664_17_sign =
+      _OQS_SIG_sqisign_p664_17_signPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_sqisign_p664_17_sign_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> signature,
+    ffi.Pointer<ffi.Size> signature_len,
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> secret_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_sqisign_p664_17_sign_with_ctx_str(
+        signature,
+        signature_len,
+        message,
+        message_len,
+        ctx,
+        ctxlen,
+        secret_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_sqisign_p664_17_sign_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Pointer<ffi.Size>,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_sqisign_p664_17_sign_with_ctx_str');
+  late final _OQS_SIG_sqisign_p664_17_sign_with_ctx_str =
+      _OQS_SIG_sqisign_p664_17_sign_with_ctx_strPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          ffi.Pointer<ffi.Size>,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_sqisign_p664_17_verify(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_sqisign_p664_17_verify(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_sqisign_p664_17_verifyPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_sqisign_p664_17_verify');
+  late final _OQS_SIG_sqisign_p664_17_verify =
+      _OQS_SIG_sqisign_p664_17_verifyPtr.asFunction<
+        int Function(
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+          int,
+          ffi.Pointer<ffi.Uint8>,
+        )
+      >();
+
+  OQS_STATUS OQS_SIG_sqisign_p664_17_verify_with_ctx_str(
+    ffi.Pointer<ffi.Uint8> message,
+    int message_len,
+    ffi.Pointer<ffi.Uint8> signature,
+    int signature_len,
+    ffi.Pointer<ffi.Uint8> ctx,
+    int ctxlen,
+    ffi.Pointer<ffi.Uint8> public_key,
+  ) {
+    return OQS_STATUS.fromValue(
+      _OQS_SIG_sqisign_p664_17_verify_with_ctx_str(
+        message,
+        message_len,
+        signature,
+        signature_len,
+        ctx,
+        ctxlen,
+        public_key,
+      ),
+    );
+  }
+
+  late final _OQS_SIG_sqisign_p664_17_verify_with_ctx_strPtr =
+      _lookup<
+        ffi.NativeFunction<
+          ffi.Int Function(
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+            ffi.Size,
+            ffi.Pointer<ffi.Uint8>,
+          )
+        >
+      >('OQS_SIG_sqisign_p664_17_verify_with_ctx_str');
+  late final _OQS_SIG_sqisign_p664_17_verify_with_ctx_str =
+      _OQS_SIG_sqisign_p664_17_verify_with_ctx_strPtr.asFunction<
         int Function(
           ffi.Pointer<ffi.Uint8>,
           int,
@@ -55587,6 +69262,13 @@ class LibOQSBindings {
 
   /// Signature verification algorithm.
   ///
+  /// Caller is responsible for ensuring that `public_key` is exactly
+  /// `length_public_key` bytes long, based on the `length_*` members in this object
+  /// or the per-scheme compile-time macros `OQS_SIG_*_length_*`. This function
+  /// cannot check the length of `public_key`: a shorter buffer causes an
+  /// out-of-bounds read, and a public key of the wrong length (for example, one for
+  /// a different parameter set) may not be detected.
+  ///
   /// @param[in] sig The OQS_SIG object representing the signature scheme.
   /// @param[in] message The message represented as a byte string.
   /// @param[in] message_len The length of the message.
@@ -55640,6 +69322,13 @@ class LibOQSBindings {
       >();
 
   /// Signature verification algorithm, with custom context string.
+  ///
+  /// Caller is responsible for ensuring that `public_key` is exactly
+  /// `length_public_key` bytes long, based on the `length_*` members in this object
+  /// or the per-scheme compile-time macros `OQS_SIG_*_length_*`. This function
+  /// cannot check the length of `public_key`: a shorter buffer causes an
+  /// out-of-bounds read, and a public key of the wrong length (for example, one for
+  /// a different parameter set) may not be detected.
   ///
   /// @param[in] sig The OQS_SIG object representing the signature scheme.
   /// @param[in] message The message represented as a byte string.
@@ -55876,12 +69565,6 @@ const int BYTE_ORDER = 1234;
 
 const int CHARCLASS_NAME_MAX = 2048;
 
-const int CHAR_BIT = 8;
-
-const int CHAR_MAX = 127;
-
-const int CHAR_MIN = -128;
-
 const String CMAKE_BUILD_TYPE = 'Release';
 
 const int COLL_WEIGHTS_MAX = 255;
@@ -55962,10 +69645,6 @@ const int INT_LEAST8_MAX = 127;
 
 const int INT_LEAST8_MIN = -128;
 
-const int INT_MAX = 2147483647;
-
-const int INT_MIN = -2147483648;
-
 const int LINE_MAX = 2048;
 
 const int LITTLE_ENDIAN = 1234;
@@ -55975,10 +69654,6 @@ const int LLONG_MAX = 9223372036854775807;
 const int LLONG_MIN = -9223372036854775808;
 
 const int LOGIN_NAME_MAX = 256;
-
-const int LONG_MAX = 9223372036854775807;
-
-const int LONG_MIN = -9223372036854775808;
 
 const int L_ctermid = 9;
 
@@ -55997,8 +69672,6 @@ const int NAME_MAX = 255;
 const int NFDBITS = 64;
 
 const int NGROUPS_MAX = 65536;
-
-const int NULL = 0;
 
 /// Data structure implemented by cryptographic provider for AES operations.
 final class OQS_AES_callbacks extends ffi.Struct {
@@ -56190,6 +69863,49 @@ final class OQS_AES_callbacks extends ffi.Struct {
   >
   AES256_CTR_inc_stream_blks;
 
+  /// Implementation of function OQS_AES192_ECB_load_schedule.
+  external ffi.Pointer<
+    ffi.NativeFunction<
+      ffi.Void Function(
+        ffi.Pointer<ffi.Uint8> key,
+        ffi.Pointer<ffi.Pointer<ffi.Void>> ctx,
+      )
+    >
+  >
+  AES192_ECB_load_schedule;
+
+  /// Implementation of function OQS_AES192_free_schedule.
+  external ffi.Pointer<
+    ffi.NativeFunction<ffi.Void Function(ffi.Pointer<ffi.Void> ctx)>
+  >
+  AES192_free_schedule;
+
+  /// Implementation of function OQS_AES192_ECB_enc.
+  external ffi.Pointer<
+    ffi.NativeFunction<
+      ffi.Void Function(
+        ffi.Pointer<ffi.Uint8> plaintext,
+        ffi.Size plaintext_len,
+        ffi.Pointer<ffi.Uint8> key,
+        ffi.Pointer<ffi.Uint8> ciphertext,
+      )
+    >
+  >
+  AES192_ECB_enc;
+
+  /// Implementation of function OQS_AES192_ECB_enc_sch.
+  external ffi.Pointer<
+    ffi.NativeFunction<
+      ffi.Void Function(
+        ffi.Pointer<ffi.Uint8> plaintext,
+        ffi.Size plaintext_len,
+        ffi.Pointer<ffi.Void> schedule,
+        ffi.Pointer<ffi.Uint8> ciphertext,
+      )
+    >
+  >
+  AES192_ECB_enc_sch;
+
   static ffi.Pointer<OQS_AES_callbacks> $allocate(
     ffi.Allocator $allocator, {
     required ffi.Pointer<
@@ -56346,6 +70062,41 @@ final class OQS_AES_callbacks extends ffi.Struct {
       >
     >
     AES256_CTR_inc_stream_blks,
+    required ffi.Pointer<
+      ffi.NativeFunction<
+        ffi.Void Function(
+          ffi.Pointer<ffi.Uint8> key,
+          ffi.Pointer<ffi.Pointer<ffi.Void>> ctx,
+        )
+      >
+    >
+    AES192_ECB_load_schedule,
+    required ffi.Pointer<
+      ffi.NativeFunction<ffi.Void Function(ffi.Pointer<ffi.Void> ctx)>
+    >
+    AES192_free_schedule,
+    required ffi.Pointer<
+      ffi.NativeFunction<
+        ffi.Void Function(
+          ffi.Pointer<ffi.Uint8> plaintext,
+          ffi.Size plaintext_len,
+          ffi.Pointer<ffi.Uint8> key,
+          ffi.Pointer<ffi.Uint8> ciphertext,
+        )
+      >
+    >
+    AES192_ECB_enc,
+    required ffi.Pointer<
+      ffi.NativeFunction<
+        ffi.Void Function(
+          ffi.Pointer<ffi.Uint8> plaintext,
+          ffi.Size plaintext_len,
+          ffi.Pointer<ffi.Void> schedule,
+          ffi.Pointer<ffi.Uint8> ciphertext,
+        )
+      >
+    >
+    AES192_ECB_enc_sch,
   }) => $allocator<OQS_AES_callbacks>()
     ..ref.AES128_ECB_load_schedule = AES128_ECB_load_schedule
     ..ref.AES128_CTR_inc_init = AES128_CTR_inc_init
@@ -56363,10 +70114,14 @@ final class OQS_AES_callbacks extends ffi.Struct {
     ..ref.AES256_ECB_enc = AES256_ECB_enc
     ..ref.AES256_ECB_enc_sch = AES256_ECB_enc_sch
     ..ref.AES256_CTR_inc_stream_iv = AES256_CTR_inc_stream_iv
-    ..ref.AES256_CTR_inc_stream_blks = AES256_CTR_inc_stream_blks;
+    ..ref.AES256_CTR_inc_stream_blks = AES256_CTR_inc_stream_blks
+    ..ref.AES192_ECB_load_schedule = AES192_ECB_load_schedule
+    ..ref.AES192_free_schedule = AES192_free_schedule
+    ..ref.AES192_ECB_enc = AES192_ECB_enc
+    ..ref.AES192_ECB_enc_sch = AES192_ECB_enc_sch;
 }
 
-const String OQS_COMPILE_BUILD_TARGET = 'x86_64-Linux-6.17.0-1020-azure';
+const String OQS_COMPILE_BUILD_TARGET = 'x86_64-Linux-7.0.0-1021-aws';
 
 /// CPU runtime detection flags
 enum OQS_CPU_EXT {
@@ -56423,8 +70178,6 @@ const int OQS_DIST_X86_64_BUILD = 1;
 
 const int OQS_ENABLE_KEM_BIKE = 1;
 
-const int OQS_ENABLE_KEM_CLASSIC_MCELIECE = 1;
-
 const int OQS_ENABLE_KEM_FRODOKEM = 1;
 
 const int OQS_ENABLE_KEM_HQC = 1;
@@ -56442,46 +70195,6 @@ const int OQS_ENABLE_KEM_bike_l1 = 1;
 const int OQS_ENABLE_KEM_bike_l3 = 1;
 
 const int OQS_ENABLE_KEM_bike_l5 = 1;
-
-const int OQS_ENABLE_KEM_classic_mceliece_348864 = 1;
-
-const int OQS_ENABLE_KEM_classic_mceliece_348864_avx2 = 1;
-
-const int OQS_ENABLE_KEM_classic_mceliece_348864f = 1;
-
-const int OQS_ENABLE_KEM_classic_mceliece_348864f_avx2 = 1;
-
-const int OQS_ENABLE_KEM_classic_mceliece_460896 = 1;
-
-const int OQS_ENABLE_KEM_classic_mceliece_460896_avx2 = 1;
-
-const int OQS_ENABLE_KEM_classic_mceliece_460896f = 1;
-
-const int OQS_ENABLE_KEM_classic_mceliece_460896f_avx2 = 1;
-
-const int OQS_ENABLE_KEM_classic_mceliece_6688128 = 1;
-
-const int OQS_ENABLE_KEM_classic_mceliece_6688128_avx2 = 1;
-
-const int OQS_ENABLE_KEM_classic_mceliece_6688128f = 1;
-
-const int OQS_ENABLE_KEM_classic_mceliece_6688128f_avx2 = 1;
-
-const int OQS_ENABLE_KEM_classic_mceliece_6960119 = 1;
-
-const int OQS_ENABLE_KEM_classic_mceliece_6960119_avx2 = 1;
-
-const int OQS_ENABLE_KEM_classic_mceliece_6960119f = 1;
-
-const int OQS_ENABLE_KEM_classic_mceliece_6960119f_avx2 = 1;
-
-const int OQS_ENABLE_KEM_classic_mceliece_8192128 = 1;
-
-const int OQS_ENABLE_KEM_classic_mceliece_8192128_avx2 = 1;
-
-const int OQS_ENABLE_KEM_classic_mceliece_8192128f = 1;
-
-const int OQS_ENABLE_KEM_classic_mceliece_8192128f_avx2 = 1;
 
 const int OQS_ENABLE_KEM_efrodokem_1344_aes = 1;
 
@@ -56509,9 +70222,15 @@ const int OQS_ENABLE_KEM_frodokem_976_shake = 1;
 
 const int OQS_ENABLE_KEM_hqc_1 = 1;
 
+const int OQS_ENABLE_KEM_hqc_1_x86_64 = 1;
+
 const int OQS_ENABLE_KEM_hqc_3 = 1;
 
+const int OQS_ENABLE_KEM_hqc_3_x86_64 = 1;
+
 const int OQS_ENABLE_KEM_hqc_5 = 1;
+
+const int OQS_ENABLE_KEM_hqc_5_x86_64 = 1;
 
 const int OQS_ENABLE_KEM_kyber_1024 = 1;
 
@@ -56563,6 +70282,8 @@ const int OQS_ENABLE_SHA3_xkcp_low_avx2 = 1;
 
 const int OQS_ENABLE_SIG_CROSS = 1;
 
+const int OQS_ENABLE_SIG_FAEST = 1;
+
 const int OQS_ENABLE_SIG_FALCON = 1;
 
 const int OQS_ENABLE_SIG_MAYO = 1;
@@ -56571,9 +70292,15 @@ const int OQS_ENABLE_SIG_ML_DSA = 1;
 
 const int OQS_ENABLE_SIG_MQOM = 1;
 
+const int OQS_ENABLE_SIG_QRUOV = 1;
+
+const int OQS_ENABLE_SIG_SDITH = 1;
+
 const int OQS_ENABLE_SIG_SLH_DSA = 1;
 
 const int OQS_ENABLE_SIG_SNOVA = 1;
+
+const int OQS_ENABLE_SIG_SQISIGN = 1;
 
 const int OQS_ENABLE_SIG_UOV = 1;
 
@@ -56649,6 +70376,30 @@ const int OQS_ENABLE_SIG_cross_rsdpg_256_small = 1;
 
 const int OQS_ENABLE_SIG_cross_rsdpg_256_small_avx2 = 1;
 
+const int OQS_ENABLE_SIG_faest_128f = 1;
+
+const int OQS_ENABLE_SIG_faest_128s = 1;
+
+const int OQS_ENABLE_SIG_faest_192f = 1;
+
+const int OQS_ENABLE_SIG_faest_192s = 1;
+
+const int OQS_ENABLE_SIG_faest_256f = 1;
+
+const int OQS_ENABLE_SIG_faest_256s = 1;
+
+const int OQS_ENABLE_SIG_faest_em_128f = 1;
+
+const int OQS_ENABLE_SIG_faest_em_128s = 1;
+
+const int OQS_ENABLE_SIG_faest_em_192f = 1;
+
+const int OQS_ENABLE_SIG_faest_em_192s = 1;
+
+const int OQS_ENABLE_SIG_faest_em_256f = 1;
+
+const int OQS_ENABLE_SIG_faest_em_256s = 1;
+
 const int OQS_ENABLE_SIG_falcon_1024 = 1;
 
 const int OQS_ENABLE_SIG_falcon_1024_avx2 = 1;
@@ -56683,63 +70434,267 @@ const int OQS_ENABLE_SIG_mayo_5_avx2 = 1;
 
 const int OQS_ENABLE_SIG_ml_dsa_44 = 1;
 
+const int OQS_ENABLE_SIG_ml_dsa_44_extmu = 1;
+
+const int OQS_ENABLE_SIG_ml_dsa_44_extmu_x86_64 = 1;
+
 const int OQS_ENABLE_SIG_ml_dsa_44_x86_64 = 1;
 
 const int OQS_ENABLE_SIG_ml_dsa_65 = 1;
+
+const int OQS_ENABLE_SIG_ml_dsa_65_extmu = 1;
+
+const int OQS_ENABLE_SIG_ml_dsa_65_extmu_x86_64 = 1;
 
 const int OQS_ENABLE_SIG_ml_dsa_65_x86_64 = 1;
 
 const int OQS_ENABLE_SIG_ml_dsa_87 = 1;
 
+const int OQS_ENABLE_SIG_ml_dsa_87_extmu = 1;
+
+const int OQS_ENABLE_SIG_ml_dsa_87_extmu_x86_64 = 1;
+
 const int OQS_ENABLE_SIG_ml_dsa_87_x86_64 = 1;
 
-const int OQS_ENABLE_SIG_mqom_mqom2_cat1_gf16_fast_r3 = 1;
+const int OQS_ENABLE_SIG_mqom_mqom3_cat1_gf16_fast_ct = 1;
 
-const int OQS_ENABLE_SIG_mqom_mqom2_cat1_gf16_fast_r3_avx2 = 1;
+const int OQS_ENABLE_SIG_mqom_mqom3_cat1_gf16_fast_ct_avx2 = 1;
 
-const int OQS_ENABLE_SIG_mqom_mqom2_cat1_gf16_fast_r5 = 1;
+const int OQS_ENABLE_SIG_mqom_mqom3_cat1_gf16_fast_ot = 1;
 
-const int OQS_ENABLE_SIG_mqom_mqom2_cat1_gf16_fast_r5_avx2 = 1;
+const int OQS_ENABLE_SIG_mqom_mqom3_cat1_gf16_fast_ot_avx2 = 1;
 
-const int OQS_ENABLE_SIG_mqom_mqom2_cat1_gf16_short_r3 = 1;
+const int OQS_ENABLE_SIG_mqom_mqom3_cat1_gf16_short_ct = 1;
 
-const int OQS_ENABLE_SIG_mqom_mqom2_cat1_gf16_short_r3_avx2 = 1;
+const int OQS_ENABLE_SIG_mqom_mqom3_cat1_gf16_short_ct_avx2 = 1;
 
-const int OQS_ENABLE_SIG_mqom_mqom2_cat1_gf16_short_r5 = 1;
+const int OQS_ENABLE_SIG_mqom_mqom3_cat1_gf16_short_ot = 1;
 
-const int OQS_ENABLE_SIG_mqom_mqom2_cat1_gf16_short_r5_avx2 = 1;
+const int OQS_ENABLE_SIG_mqom_mqom3_cat1_gf16_short_ot_avx2 = 1;
 
-const int OQS_ENABLE_SIG_mqom_mqom2_cat3_gf16_fast_r3 = 1;
+const int OQS_ENABLE_SIG_mqom_mqom3_cat1_gf2_shorter_ct = 1;
 
-const int OQS_ENABLE_SIG_mqom_mqom2_cat3_gf16_fast_r3_avx2 = 1;
+const int OQS_ENABLE_SIG_mqom_mqom3_cat1_gf2_shorter_ct_avx2 = 1;
 
-const int OQS_ENABLE_SIG_mqom_mqom2_cat3_gf16_fast_r5 = 1;
+const int OQS_ENABLE_SIG_mqom_mqom3_cat1_gf2_shorter_ot = 1;
 
-const int OQS_ENABLE_SIG_mqom_mqom2_cat3_gf16_fast_r5_avx2 = 1;
+const int OQS_ENABLE_SIG_mqom_mqom3_cat1_gf2_shorter_ot_avx2 = 1;
 
-const int OQS_ENABLE_SIG_mqom_mqom2_cat3_gf16_short_r3 = 1;
+const int OQS_ENABLE_SIG_mqom_mqom3_cat3_gf16_fast_ct = 1;
 
-const int OQS_ENABLE_SIG_mqom_mqom2_cat3_gf16_short_r3_avx2 = 1;
+const int OQS_ENABLE_SIG_mqom_mqom3_cat3_gf16_fast_ct_avx2 = 1;
 
-const int OQS_ENABLE_SIG_mqom_mqom2_cat3_gf16_short_r5 = 1;
+const int OQS_ENABLE_SIG_mqom_mqom3_cat3_gf16_fast_ot = 1;
 
-const int OQS_ENABLE_SIG_mqom_mqom2_cat3_gf16_short_r5_avx2 = 1;
+const int OQS_ENABLE_SIG_mqom_mqom3_cat3_gf16_fast_ot_avx2 = 1;
 
-const int OQS_ENABLE_SIG_mqom_mqom2_cat5_gf16_fast_r3 = 1;
+const int OQS_ENABLE_SIG_mqom_mqom3_cat3_gf16_short_ct = 1;
 
-const int OQS_ENABLE_SIG_mqom_mqom2_cat5_gf16_fast_r3_avx2 = 1;
+const int OQS_ENABLE_SIG_mqom_mqom3_cat3_gf16_short_ct_avx2 = 1;
 
-const int OQS_ENABLE_SIG_mqom_mqom2_cat5_gf16_fast_r5 = 1;
+const int OQS_ENABLE_SIG_mqom_mqom3_cat3_gf16_short_ot = 1;
 
-const int OQS_ENABLE_SIG_mqom_mqom2_cat5_gf16_fast_r5_avx2 = 1;
+const int OQS_ENABLE_SIG_mqom_mqom3_cat3_gf16_short_ot_avx2 = 1;
 
-const int OQS_ENABLE_SIG_mqom_mqom2_cat5_gf16_short_r3 = 1;
+const int OQS_ENABLE_SIG_mqom_mqom3_cat3_gf2_shorter_ct = 1;
 
-const int OQS_ENABLE_SIG_mqom_mqom2_cat5_gf16_short_r3_avx2 = 1;
+const int OQS_ENABLE_SIG_mqom_mqom3_cat3_gf2_shorter_ct_avx2 = 1;
 
-const int OQS_ENABLE_SIG_mqom_mqom2_cat5_gf16_short_r5 = 1;
+const int OQS_ENABLE_SIG_mqom_mqom3_cat3_gf2_shorter_ot = 1;
 
-const int OQS_ENABLE_SIG_mqom_mqom2_cat5_gf16_short_r5_avx2 = 1;
+const int OQS_ENABLE_SIG_mqom_mqom3_cat3_gf2_shorter_ot_avx2 = 1;
+
+const int OQS_ENABLE_SIG_mqom_mqom3_cat5_gf16_fast_ct = 1;
+
+const int OQS_ENABLE_SIG_mqom_mqom3_cat5_gf16_fast_ct_avx2 = 1;
+
+const int OQS_ENABLE_SIG_mqom_mqom3_cat5_gf16_fast_ot = 1;
+
+const int OQS_ENABLE_SIG_mqom_mqom3_cat5_gf16_fast_ot_avx2 = 1;
+
+const int OQS_ENABLE_SIG_mqom_mqom3_cat5_gf16_short_ct = 1;
+
+const int OQS_ENABLE_SIG_mqom_mqom3_cat5_gf16_short_ct_avx2 = 1;
+
+const int OQS_ENABLE_SIG_mqom_mqom3_cat5_gf16_short_ot = 1;
+
+const int OQS_ENABLE_SIG_mqom_mqom3_cat5_gf16_short_ot_avx2 = 1;
+
+const int OQS_ENABLE_SIG_mqom_mqom3_cat5_gf2_shorter_ct = 1;
+
+const int OQS_ENABLE_SIG_mqom_mqom3_cat5_gf2_shorter_ct_avx2 = 1;
+
+const int OQS_ENABLE_SIG_mqom_mqom3_cat5_gf2_shorter_ot = 1;
+
+const int OQS_ENABLE_SIG_mqom_mqom3_cat5_gf2_shorter_ot_avx2 = 1;
+
+const int OQS_ENABLE_SIG_qruov_1q127L10aes = 1;
+
+const int OQS_ENABLE_SIG_qruov_1q127L10aes_avx2 = 1;
+
+const int OQS_ENABLE_SIG_qruov_1q127L10shake = 1;
+
+const int OQS_ENABLE_SIG_qruov_1q127L10shake_avx2 = 1;
+
+const int OQS_ENABLE_SIG_qruov_1q127L3aes = 1;
+
+const int OQS_ENABLE_SIG_qruov_1q127L3aes_avx2 = 1;
+
+const int OQS_ENABLE_SIG_qruov_1q127L3shake = 1;
+
+const int OQS_ENABLE_SIG_qruov_1q127L3shake_avx2 = 1;
+
+const int OQS_ENABLE_SIG_qruov_1q31L10aes = 1;
+
+const int OQS_ENABLE_SIG_qruov_1q31L10aes_avx2 = 1;
+
+const int OQS_ENABLE_SIG_qruov_1q31L10shake = 1;
+
+const int OQS_ENABLE_SIG_qruov_1q31L10shake_avx2 = 1;
+
+const int OQS_ENABLE_SIG_qruov_1q31L3aes = 1;
+
+const int OQS_ENABLE_SIG_qruov_1q31L3aes_avx2 = 1;
+
+const int OQS_ENABLE_SIG_qruov_1q31L3shake = 1;
+
+const int OQS_ENABLE_SIG_qruov_1q31L3shake_avx2 = 1;
+
+const int OQS_ENABLE_SIG_qruov_1q7L10aes = 1;
+
+const int OQS_ENABLE_SIG_qruov_1q7L10aes_avx2 = 1;
+
+const int OQS_ENABLE_SIG_qruov_1q7L10shake = 1;
+
+const int OQS_ENABLE_SIG_qruov_1q7L10shake_avx2 = 1;
+
+const int OQS_ENABLE_SIG_qruov_3q127L10aes = 1;
+
+const int OQS_ENABLE_SIG_qruov_3q127L10aes_avx2 = 1;
+
+const int OQS_ENABLE_SIG_qruov_3q127L10shake = 1;
+
+const int OQS_ENABLE_SIG_qruov_3q127L10shake_avx2 = 1;
+
+const int OQS_ENABLE_SIG_qruov_3q127L3aes = 1;
+
+const int OQS_ENABLE_SIG_qruov_3q127L3aes_avx2 = 1;
+
+const int OQS_ENABLE_SIG_qruov_3q127L3shake = 1;
+
+const int OQS_ENABLE_SIG_qruov_3q127L3shake_avx2 = 1;
+
+const int OQS_ENABLE_SIG_qruov_3q31L10aes = 1;
+
+const int OQS_ENABLE_SIG_qruov_3q31L10aes_avx2 = 1;
+
+const int OQS_ENABLE_SIG_qruov_3q31L10shake = 1;
+
+const int OQS_ENABLE_SIG_qruov_3q31L10shake_avx2 = 1;
+
+const int OQS_ENABLE_SIG_qruov_3q31L3aes = 1;
+
+const int OQS_ENABLE_SIG_qruov_3q31L3aes_avx2 = 1;
+
+const int OQS_ENABLE_SIG_qruov_3q31L3shake = 1;
+
+const int OQS_ENABLE_SIG_qruov_3q31L3shake_avx2 = 1;
+
+const int OQS_ENABLE_SIG_qruov_3q7L10aes = 1;
+
+const int OQS_ENABLE_SIG_qruov_3q7L10aes_avx2 = 1;
+
+const int OQS_ENABLE_SIG_qruov_3q7L10shake = 1;
+
+const int OQS_ENABLE_SIG_qruov_3q7L10shake_avx2 = 1;
+
+const int OQS_ENABLE_SIG_qruov_5q127L10aes = 1;
+
+const int OQS_ENABLE_SIG_qruov_5q127L10aes_avx2 = 1;
+
+const int OQS_ENABLE_SIG_qruov_5q127L10shake = 1;
+
+const int OQS_ENABLE_SIG_qruov_5q127L10shake_avx2 = 1;
+
+const int OQS_ENABLE_SIG_qruov_5q127L3aes = 1;
+
+const int OQS_ENABLE_SIG_qruov_5q127L3aes_avx2 = 1;
+
+const int OQS_ENABLE_SIG_qruov_5q127L3shake = 1;
+
+const int OQS_ENABLE_SIG_qruov_5q127L3shake_avx2 = 1;
+
+const int OQS_ENABLE_SIG_qruov_5q31L10aes = 1;
+
+const int OQS_ENABLE_SIG_qruov_5q31L10aes_avx2 = 1;
+
+const int OQS_ENABLE_SIG_qruov_5q31L10shake = 1;
+
+const int OQS_ENABLE_SIG_qruov_5q31L10shake_avx2 = 1;
+
+const int OQS_ENABLE_SIG_qruov_5q31L3aes = 1;
+
+const int OQS_ENABLE_SIG_qruov_5q31L3aes_avx2 = 1;
+
+const int OQS_ENABLE_SIG_qruov_5q31L3shake = 1;
+
+const int OQS_ENABLE_SIG_qruov_5q31L3shake_avx2 = 1;
+
+const int OQS_ENABLE_SIG_qruov_5q7L10aes = 1;
+
+const int OQS_ENABLE_SIG_qruov_5q7L10aes_avx2 = 1;
+
+const int OQS_ENABLE_SIG_qruov_5q7L10shake = 1;
+
+const int OQS_ENABLE_SIG_qruov_5q7L10shake_avx2 = 1;
+
+const int OQS_ENABLE_SIG_sdith_l1_gf2_fast = 1;
+
+const int OQS_ENABLE_SIG_sdith_l1_gf2_fast_avx2 = 1;
+
+const int OQS_ENABLE_SIG_sdith_l1_gf2_fast_cipherpow = 1;
+
+const int OQS_ENABLE_SIG_sdith_l1_gf2_fast_cipherpow_avx2 = 1;
+
+const int OQS_ENABLE_SIG_sdith_l1_gf2_short = 1;
+
+const int OQS_ENABLE_SIG_sdith_l1_gf2_short_avx2 = 1;
+
+const int OQS_ENABLE_SIG_sdith_l1_gf2_short_cipherpow = 1;
+
+const int OQS_ENABLE_SIG_sdith_l1_gf2_short_cipherpow_avx2 = 1;
+
+const int OQS_ENABLE_SIG_sdith_l3_gf2_fast = 1;
+
+const int OQS_ENABLE_SIG_sdith_l3_gf2_fast_avx2 = 1;
+
+const int OQS_ENABLE_SIG_sdith_l3_gf2_fast_cipherpow = 1;
+
+const int OQS_ENABLE_SIG_sdith_l3_gf2_fast_cipherpow_avx2 = 1;
+
+const int OQS_ENABLE_SIG_sdith_l3_gf2_short = 1;
+
+const int OQS_ENABLE_SIG_sdith_l3_gf2_short_avx2 = 1;
+
+const int OQS_ENABLE_SIG_sdith_l3_gf2_short_cipherpow = 1;
+
+const int OQS_ENABLE_SIG_sdith_l3_gf2_short_cipherpow_avx2 = 1;
+
+const int OQS_ENABLE_SIG_sdith_l5_gf2_fast = 1;
+
+const int OQS_ENABLE_SIG_sdith_l5_gf2_fast_avx2 = 1;
+
+const int OQS_ENABLE_SIG_sdith_l5_gf2_fast_cipherpow = 1;
+
+const int OQS_ENABLE_SIG_sdith_l5_gf2_fast_cipherpow_avx2 = 1;
+
+const int OQS_ENABLE_SIG_sdith_l5_gf2_short = 1;
+
+const int OQS_ENABLE_SIG_sdith_l5_gf2_short_avx2 = 1;
+
+const int OQS_ENABLE_SIG_sdith_l5_gf2_short_cipherpow = 1;
+
+const int OQS_ENABLE_SIG_sdith_l5_gf2_short_cipherpow_avx2 = 1;
 
 const int OQS_ENABLE_SIG_slh_dsa_pure_sha2_128f = 1;
 
@@ -57053,53 +71008,89 @@ const int OQS_ENABLE_SIG_slh_dsa_shake_256_prehash_shake_256f = 1;
 
 const int OQS_ENABLE_SIG_slh_dsa_shake_256_prehash_shake_256s = 1;
 
-const int OQS_ENABLE_SIG_snova_SNOVA_24_5_4 = 1;
+const int OQS_ENABLE_SIG_snova_SNOVA_III_B = 1;
 
-const int OQS_ENABLE_SIG_snova_SNOVA_24_5_4_SHAKE = 1;
+const int OQS_ENABLE_SIG_snova_SNOVA_III_B_AES = 1;
 
-const int OQS_ENABLE_SIG_snova_SNOVA_24_5_4_SHAKE_avx2 = 1;
+const int OQS_ENABLE_SIG_snova_SNOVA_III_B_AES_avx2 = 1;
 
-const int OQS_ENABLE_SIG_snova_SNOVA_24_5_4_SHAKE_esk = 1;
+const int OQS_ENABLE_SIG_snova_SNOVA_III_B_avx2 = 1;
 
-const int OQS_ENABLE_SIG_snova_SNOVA_24_5_4_SHAKE_esk_avx2 = 1;
+const int OQS_ENABLE_SIG_snova_SNOVA_III_K = 1;
 
-const int OQS_ENABLE_SIG_snova_SNOVA_24_5_4_avx2 = 1;
+const int OQS_ENABLE_SIG_snova_SNOVA_III_K_AES = 1;
 
-const int OQS_ENABLE_SIG_snova_SNOVA_24_5_4_esk = 1;
+const int OQS_ENABLE_SIG_snova_SNOVA_III_K_AES_avx2 = 1;
 
-const int OQS_ENABLE_SIG_snova_SNOVA_24_5_4_esk_avx2 = 1;
+const int OQS_ENABLE_SIG_snova_SNOVA_III_K_avx2 = 1;
 
-const int OQS_ENABLE_SIG_snova_SNOVA_24_5_5 = 1;
+const int OQS_ENABLE_SIG_snova_SNOVA_III_S = 1;
 
-const int OQS_ENABLE_SIG_snova_SNOVA_24_5_5_avx2 = 1;
+const int OQS_ENABLE_SIG_snova_SNOVA_III_S_AES = 1;
 
-const int OQS_ENABLE_SIG_snova_SNOVA_25_8_3 = 1;
+const int OQS_ENABLE_SIG_snova_SNOVA_III_S_AES_avx2 = 1;
 
-const int OQS_ENABLE_SIG_snova_SNOVA_25_8_3_avx2 = 1;
+const int OQS_ENABLE_SIG_snova_SNOVA_III_S_avx2 = 1;
 
-const int OQS_ENABLE_SIG_snova_SNOVA_29_6_5 = 1;
+const int OQS_ENABLE_SIG_snova_SNOVA_I_B = 1;
 
-const int OQS_ENABLE_SIG_snova_SNOVA_29_6_5_avx2 = 1;
+const int OQS_ENABLE_SIG_snova_SNOVA_I_B_AES = 1;
 
-const int OQS_ENABLE_SIG_snova_SNOVA_37_17_2 = 1;
+const int OQS_ENABLE_SIG_snova_SNOVA_I_B_AES_avx2 = 1;
 
-const int OQS_ENABLE_SIG_snova_SNOVA_37_17_2_avx2 = 1;
+const int OQS_ENABLE_SIG_snova_SNOVA_I_B_avx2 = 1;
 
-const int OQS_ENABLE_SIG_snova_SNOVA_37_8_4 = 1;
+const int OQS_ENABLE_SIG_snova_SNOVA_I_K = 1;
 
-const int OQS_ENABLE_SIG_snova_SNOVA_37_8_4_avx2 = 1;
+const int OQS_ENABLE_SIG_snova_SNOVA_I_K_AES = 1;
 
-const int OQS_ENABLE_SIG_snova_SNOVA_49_11_3 = 1;
+const int OQS_ENABLE_SIG_snova_SNOVA_I_K_AES_avx2 = 1;
 
-const int OQS_ENABLE_SIG_snova_SNOVA_49_11_3_avx2 = 1;
+const int OQS_ENABLE_SIG_snova_SNOVA_I_K_avx2 = 1;
 
-const int OQS_ENABLE_SIG_snova_SNOVA_56_25_2 = 1;
+const int OQS_ENABLE_SIG_snova_SNOVA_I_S = 1;
 
-const int OQS_ENABLE_SIG_snova_SNOVA_56_25_2_avx2 = 1;
+const int OQS_ENABLE_SIG_snova_SNOVA_I_S_AES = 1;
 
-const int OQS_ENABLE_SIG_snova_SNOVA_60_10_4 = 1;
+const int OQS_ENABLE_SIG_snova_SNOVA_I_S_AES_avx2 = 1;
 
-const int OQS_ENABLE_SIG_snova_SNOVA_60_10_4_avx2 = 1;
+const int OQS_ENABLE_SIG_snova_SNOVA_I_S_avx2 = 1;
+
+const int OQS_ENABLE_SIG_snova_SNOVA_V_B = 1;
+
+const int OQS_ENABLE_SIG_snova_SNOVA_V_B_AES = 1;
+
+const int OQS_ENABLE_SIG_snova_SNOVA_V_B_AES_avx2 = 1;
+
+const int OQS_ENABLE_SIG_snova_SNOVA_V_B_avx2 = 1;
+
+const int OQS_ENABLE_SIG_snova_SNOVA_V_K = 1;
+
+const int OQS_ENABLE_SIG_snova_SNOVA_V_K_AES = 1;
+
+const int OQS_ENABLE_SIG_snova_SNOVA_V_K_AES_avx2 = 1;
+
+const int OQS_ENABLE_SIG_snova_SNOVA_V_K_avx2 = 1;
+
+const int OQS_ENABLE_SIG_snova_SNOVA_V_S = 1;
+
+const int OQS_ENABLE_SIG_snova_SNOVA_V_S_AES = 1;
+
+const int OQS_ENABLE_SIG_snova_SNOVA_V_S_AES_avx2 = 1;
+
+const int OQS_ENABLE_SIG_snova_SNOVA_V_S_avx2 = 1;
+
+const int OQS_ENABLE_SIG_sqisign_p324_3 = 1;
+
+const int OQS_ENABLE_SIG_sqisign_p324_3_broadwell = 1;
+
+const int OQS_ENABLE_SIG_sqisign_p500_27 = 1;
+
+const int OQS_ENABLE_SIG_sqisign_p500_27_broadwell = 1;
+
+const int OQS_ENABLE_SIG_sqisign_p664_17 = 1;
+
+const int OQS_ENABLE_SIG_sqisign_p664_17_broadwell = 1;
 
 const int OQS_ENABLE_SIG_uov_ov_III = 1;
 
@@ -57500,126 +71491,6 @@ const int OQS_KEM_bike_l5_length_secret_key = 16494;
 
 const int OQS_KEM_bike_l5_length_shared_secret = 32;
 
-const int OQS_KEM_classic_mceliece_348864_length_ciphertext = 96;
-
-const int OQS_KEM_classic_mceliece_348864_length_encaps_seed = 0;
-
-const int OQS_KEM_classic_mceliece_348864_length_keypair_seed = 0;
-
-const int OQS_KEM_classic_mceliece_348864_length_public_key = 261120;
-
-const int OQS_KEM_classic_mceliece_348864_length_secret_key = 6492;
-
-const int OQS_KEM_classic_mceliece_348864_length_shared_secret = 32;
-
-const int OQS_KEM_classic_mceliece_348864f_length_ciphertext = 96;
-
-const int OQS_KEM_classic_mceliece_348864f_length_encaps_seed = 0;
-
-const int OQS_KEM_classic_mceliece_348864f_length_keypair_seed = 0;
-
-const int OQS_KEM_classic_mceliece_348864f_length_public_key = 261120;
-
-const int OQS_KEM_classic_mceliece_348864f_length_secret_key = 6492;
-
-const int OQS_KEM_classic_mceliece_348864f_length_shared_secret = 32;
-
-const int OQS_KEM_classic_mceliece_460896_length_ciphertext = 156;
-
-const int OQS_KEM_classic_mceliece_460896_length_encaps_seed = 0;
-
-const int OQS_KEM_classic_mceliece_460896_length_keypair_seed = 0;
-
-const int OQS_KEM_classic_mceliece_460896_length_public_key = 524160;
-
-const int OQS_KEM_classic_mceliece_460896_length_secret_key = 13608;
-
-const int OQS_KEM_classic_mceliece_460896_length_shared_secret = 32;
-
-const int OQS_KEM_classic_mceliece_460896f_length_ciphertext = 156;
-
-const int OQS_KEM_classic_mceliece_460896f_length_encaps_seed = 0;
-
-const int OQS_KEM_classic_mceliece_460896f_length_keypair_seed = 0;
-
-const int OQS_KEM_classic_mceliece_460896f_length_public_key = 524160;
-
-const int OQS_KEM_classic_mceliece_460896f_length_secret_key = 13608;
-
-const int OQS_KEM_classic_mceliece_460896f_length_shared_secret = 32;
-
-const int OQS_KEM_classic_mceliece_6688128_length_ciphertext = 208;
-
-const int OQS_KEM_classic_mceliece_6688128_length_encaps_seed = 0;
-
-const int OQS_KEM_classic_mceliece_6688128_length_keypair_seed = 0;
-
-const int OQS_KEM_classic_mceliece_6688128_length_public_key = 1044992;
-
-const int OQS_KEM_classic_mceliece_6688128_length_secret_key = 13932;
-
-const int OQS_KEM_classic_mceliece_6688128_length_shared_secret = 32;
-
-const int OQS_KEM_classic_mceliece_6688128f_length_ciphertext = 208;
-
-const int OQS_KEM_classic_mceliece_6688128f_length_encaps_seed = 0;
-
-const int OQS_KEM_classic_mceliece_6688128f_length_keypair_seed = 0;
-
-const int OQS_KEM_classic_mceliece_6688128f_length_public_key = 1044992;
-
-const int OQS_KEM_classic_mceliece_6688128f_length_secret_key = 13932;
-
-const int OQS_KEM_classic_mceliece_6688128f_length_shared_secret = 32;
-
-const int OQS_KEM_classic_mceliece_6960119_length_ciphertext = 194;
-
-const int OQS_KEM_classic_mceliece_6960119_length_encaps_seed = 0;
-
-const int OQS_KEM_classic_mceliece_6960119_length_keypair_seed = 0;
-
-const int OQS_KEM_classic_mceliece_6960119_length_public_key = 1047319;
-
-const int OQS_KEM_classic_mceliece_6960119_length_secret_key = 13948;
-
-const int OQS_KEM_classic_mceliece_6960119_length_shared_secret = 32;
-
-const int OQS_KEM_classic_mceliece_6960119f_length_ciphertext = 194;
-
-const int OQS_KEM_classic_mceliece_6960119f_length_encaps_seed = 0;
-
-const int OQS_KEM_classic_mceliece_6960119f_length_keypair_seed = 0;
-
-const int OQS_KEM_classic_mceliece_6960119f_length_public_key = 1047319;
-
-const int OQS_KEM_classic_mceliece_6960119f_length_secret_key = 13948;
-
-const int OQS_KEM_classic_mceliece_6960119f_length_shared_secret = 32;
-
-const int OQS_KEM_classic_mceliece_8192128_length_ciphertext = 208;
-
-const int OQS_KEM_classic_mceliece_8192128_length_encaps_seed = 0;
-
-const int OQS_KEM_classic_mceliece_8192128_length_keypair_seed = 0;
-
-const int OQS_KEM_classic_mceliece_8192128_length_public_key = 1357824;
-
-const int OQS_KEM_classic_mceliece_8192128_length_secret_key = 14120;
-
-const int OQS_KEM_classic_mceliece_8192128_length_shared_secret = 32;
-
-const int OQS_KEM_classic_mceliece_8192128f_length_ciphertext = 208;
-
-const int OQS_KEM_classic_mceliece_8192128f_length_encaps_seed = 0;
-
-const int OQS_KEM_classic_mceliece_8192128f_length_keypair_seed = 0;
-
-const int OQS_KEM_classic_mceliece_8192128f_length_public_key = 1357824;
-
-const int OQS_KEM_classic_mceliece_8192128f_length_secret_key = 14120;
-
-const int OQS_KEM_classic_mceliece_8192128f_length_shared_secret = 32;
-
 const int OQS_KEM_efrodokem_1344_aes_length_ciphertext = 21632;
 
 const int OQS_KEM_efrodokem_1344_aes_length_encaps_seed = 0;
@@ -57772,7 +71643,7 @@ const int OQS_KEM_hqc_1_length_keypair_seed = 0;
 
 const int OQS_KEM_hqc_1_length_public_key = 2241;
 
-const int OQS_KEM_hqc_1_length_secret_key = 2321;
+const int OQS_KEM_hqc_1_length_secret_key = 32;
 
 const int OQS_KEM_hqc_1_length_shared_secret = 32;
 
@@ -57784,7 +71655,7 @@ const int OQS_KEM_hqc_3_length_keypair_seed = 0;
 
 const int OQS_KEM_hqc_3_length_public_key = 4514;
 
-const int OQS_KEM_hqc_3_length_secret_key = 4602;
+const int OQS_KEM_hqc_3_length_secret_key = 32;
 
 const int OQS_KEM_hqc_3_length_shared_secret = 32;
 
@@ -57796,7 +71667,7 @@ const int OQS_KEM_hqc_5_length_keypair_seed = 0;
 
 const int OQS_KEM_hqc_5_length_public_key = 7237;
 
-const int OQS_KEM_hqc_5_length_secret_key = 7333;
+const int OQS_KEM_hqc_5_length_secret_key = 32;
 
 const int OQS_KEM_hqc_5_length_shared_secret = 32;
 
@@ -57955,8 +71826,6 @@ const int OQS_KEM_ntruprime_sntrup761_length_public_key = 1158;
 const int OQS_KEM_ntruprime_sntrup761_length_secret_key = 1763;
 
 const int OQS_KEM_ntruprime_sntrup761_length_shared_secret = 32;
-
-const int OQS_LIBJADE_BUILD = 0;
 
 const String OQS_OPT_TARGET = 'generic';
 
@@ -60223,6 +74092,30 @@ const String OQS_SIG_alg_cross_rsdpg_256_fast = 'cross-rsdpg-256-fast';
 
 const String OQS_SIG_alg_cross_rsdpg_256_small = 'cross-rsdpg-256-small';
 
+const String OQS_SIG_alg_faest_128f = 'FAEST-128F';
+
+const String OQS_SIG_alg_faest_128s = 'FAEST-128S';
+
+const String OQS_SIG_alg_faest_192f = 'FAEST-192F';
+
+const String OQS_SIG_alg_faest_192s = 'FAEST-192S';
+
+const String OQS_SIG_alg_faest_256f = 'FAEST-256F';
+
+const String OQS_SIG_alg_faest_256s = 'FAEST-256S';
+
+const String OQS_SIG_alg_faest_em_128f = 'FAEST-EM-128F';
+
+const String OQS_SIG_alg_faest_em_128s = 'FAEST-EM-128S';
+
+const String OQS_SIG_alg_faest_em_192f = 'FAEST-EM-192F';
+
+const String OQS_SIG_alg_faest_em_192s = 'FAEST-EM-192S';
+
+const String OQS_SIG_alg_faest_em_256f = 'FAEST-EM-256F';
+
+const String OQS_SIG_alg_faest_em_256s = 'FAEST-EM-256S';
+
 const String OQS_SIG_alg_falcon_1024 = 'Falcon-1024';
 
 const String OQS_SIG_alg_falcon_512 = 'Falcon-512';
@@ -60241,45 +74134,159 @@ const String OQS_SIG_alg_mayo_5 = 'MAYO-5';
 
 const String OQS_SIG_alg_ml_dsa_44 = 'ML-DSA-44';
 
+const String OQS_SIG_alg_ml_dsa_44_extmu = 'ML-DSA-44-extmu';
+
 const String OQS_SIG_alg_ml_dsa_65 = 'ML-DSA-65';
+
+const String OQS_SIG_alg_ml_dsa_65_extmu = 'ML-DSA-65-extmu';
 
 const String OQS_SIG_alg_ml_dsa_87 = 'ML-DSA-87';
 
-const String OQS_SIG_alg_mqom_mqom2_cat1_gf16_fast_r3 =
-    'mqom2_cat1_gf16_fast_r3';
+const String OQS_SIG_alg_ml_dsa_87_extmu = 'ML-DSA-87-extmu';
 
-const String OQS_SIG_alg_mqom_mqom2_cat1_gf16_fast_r5 =
-    'mqom2_cat1_gf16_fast_r5';
+const String OQS_SIG_alg_mqom_mqom3_cat1_gf16_fast_ct =
+    'mqom3_cat1_gf16_fast_ct';
 
-const String OQS_SIG_alg_mqom_mqom2_cat1_gf16_short_r3 =
-    'mqom2_cat1_gf16_short_r3';
+const String OQS_SIG_alg_mqom_mqom3_cat1_gf16_fast_ot =
+    'mqom3_cat1_gf16_fast_ot';
 
-const String OQS_SIG_alg_mqom_mqom2_cat1_gf16_short_r5 =
-    'mqom2_cat1_gf16_short_r5';
+const String OQS_SIG_alg_mqom_mqom3_cat1_gf16_short_ct =
+    'mqom3_cat1_gf16_short_ct';
 
-const String OQS_SIG_alg_mqom_mqom2_cat3_gf16_fast_r3 =
-    'mqom2_cat3_gf16_fast_r3';
+const String OQS_SIG_alg_mqom_mqom3_cat1_gf16_short_ot =
+    'mqom3_cat1_gf16_short_ot';
 
-const String OQS_SIG_alg_mqom_mqom2_cat3_gf16_fast_r5 =
-    'mqom2_cat3_gf16_fast_r5';
+const String OQS_SIG_alg_mqom_mqom3_cat1_gf2_shorter_ct =
+    'mqom3_cat1_gf2_shorter_ct';
 
-const String OQS_SIG_alg_mqom_mqom2_cat3_gf16_short_r3 =
-    'mqom2_cat3_gf16_short_r3';
+const String OQS_SIG_alg_mqom_mqom3_cat1_gf2_shorter_ot =
+    'mqom3_cat1_gf2_shorter_ot';
 
-const String OQS_SIG_alg_mqom_mqom2_cat3_gf16_short_r5 =
-    'mqom2_cat3_gf16_short_r5';
+const String OQS_SIG_alg_mqom_mqom3_cat3_gf16_fast_ct =
+    'mqom3_cat3_gf16_fast_ct';
 
-const String OQS_SIG_alg_mqom_mqom2_cat5_gf16_fast_r3 =
-    'mqom2_cat5_gf16_fast_r3';
+const String OQS_SIG_alg_mqom_mqom3_cat3_gf16_fast_ot =
+    'mqom3_cat3_gf16_fast_ot';
 
-const String OQS_SIG_alg_mqom_mqom2_cat5_gf16_fast_r5 =
-    'mqom2_cat5_gf16_fast_r5';
+const String OQS_SIG_alg_mqom_mqom3_cat3_gf16_short_ct =
+    'mqom3_cat3_gf16_short_ct';
 
-const String OQS_SIG_alg_mqom_mqom2_cat5_gf16_short_r3 =
-    'mqom2_cat5_gf16_short_r3';
+const String OQS_SIG_alg_mqom_mqom3_cat3_gf16_short_ot =
+    'mqom3_cat3_gf16_short_ot';
 
-const String OQS_SIG_alg_mqom_mqom2_cat5_gf16_short_r5 =
-    'mqom2_cat5_gf16_short_r5';
+const String OQS_SIG_alg_mqom_mqom3_cat3_gf2_shorter_ct =
+    'mqom3_cat3_gf2_shorter_ct';
+
+const String OQS_SIG_alg_mqom_mqom3_cat3_gf2_shorter_ot =
+    'mqom3_cat3_gf2_shorter_ot';
+
+const String OQS_SIG_alg_mqom_mqom3_cat5_gf16_fast_ct =
+    'mqom3_cat5_gf16_fast_ct';
+
+const String OQS_SIG_alg_mqom_mqom3_cat5_gf16_fast_ot =
+    'mqom3_cat5_gf16_fast_ot';
+
+const String OQS_SIG_alg_mqom_mqom3_cat5_gf16_short_ct =
+    'mqom3_cat5_gf16_short_ct';
+
+const String OQS_SIG_alg_mqom_mqom3_cat5_gf16_short_ot =
+    'mqom3_cat5_gf16_short_ot';
+
+const String OQS_SIG_alg_mqom_mqom3_cat5_gf2_shorter_ct =
+    'mqom3_cat5_gf2_shorter_ct';
+
+const String OQS_SIG_alg_mqom_mqom3_cat5_gf2_shorter_ot =
+    'mqom3_cat5_gf2_shorter_ot';
+
+const String OQS_SIG_alg_qruov_1q127L10aes = 'QRUOV-1q127L10-aes';
+
+const String OQS_SIG_alg_qruov_1q127L10shake = 'QRUOV-1q127L10-shake';
+
+const String OQS_SIG_alg_qruov_1q127L3aes = 'QRUOV-1q127L3-aes';
+
+const String OQS_SIG_alg_qruov_1q127L3shake = 'QRUOV-1q127L3-shake';
+
+const String OQS_SIG_alg_qruov_1q31L10aes = 'QRUOV-1q31L10-aes';
+
+const String OQS_SIG_alg_qruov_1q31L10shake = 'QRUOV-1q31L10-shake';
+
+const String OQS_SIG_alg_qruov_1q31L3aes = 'QRUOV-1q31L3-aes';
+
+const String OQS_SIG_alg_qruov_1q31L3shake = 'QRUOV-1q31L3-shake';
+
+const String OQS_SIG_alg_qruov_1q7L10aes = 'QRUOV-1q7L10-aes';
+
+const String OQS_SIG_alg_qruov_1q7L10shake = 'QRUOV-1q7L10-shake';
+
+const String OQS_SIG_alg_qruov_3q127L10aes = 'QRUOV-3q127L10-aes';
+
+const String OQS_SIG_alg_qruov_3q127L10shake = 'QRUOV-3q127L10-shake';
+
+const String OQS_SIG_alg_qruov_3q127L3aes = 'QRUOV-3q127L3-aes';
+
+const String OQS_SIG_alg_qruov_3q127L3shake = 'QRUOV-3q127L3-shake';
+
+const String OQS_SIG_alg_qruov_3q31L10aes = 'QRUOV-3q31L10-aes';
+
+const String OQS_SIG_alg_qruov_3q31L10shake = 'QRUOV-3q31L10-shake';
+
+const String OQS_SIG_alg_qruov_3q31L3aes = 'QRUOV-3q31L3-aes';
+
+const String OQS_SIG_alg_qruov_3q31L3shake = 'QRUOV-3q31L3-shake';
+
+const String OQS_SIG_alg_qruov_3q7L10aes = 'QRUOV-3q7L10-aes';
+
+const String OQS_SIG_alg_qruov_3q7L10shake = 'QRUOV-3q7L10-shake';
+
+const String OQS_SIG_alg_qruov_5q127L10aes = 'QRUOV-5q127L10-aes';
+
+const String OQS_SIG_alg_qruov_5q127L10shake = 'QRUOV-5q127L10-shake';
+
+const String OQS_SIG_alg_qruov_5q127L3aes = 'QRUOV-5q127L3-aes';
+
+const String OQS_SIG_alg_qruov_5q127L3shake = 'QRUOV-5q127L3-shake';
+
+const String OQS_SIG_alg_qruov_5q31L10aes = 'QRUOV-5q31L10-aes';
+
+const String OQS_SIG_alg_qruov_5q31L10shake = 'QRUOV-5q31L10-shake';
+
+const String OQS_SIG_alg_qruov_5q31L3aes = 'QRUOV-5q31L3-aes';
+
+const String OQS_SIG_alg_qruov_5q31L3shake = 'QRUOV-5q31L3-shake';
+
+const String OQS_SIG_alg_qruov_5q7L10aes = 'QRUOV-5q7L10-aes';
+
+const String OQS_SIG_alg_qruov_5q7L10shake = 'QRUOV-5q7L10-shake';
+
+const String OQS_SIG_alg_sdith_l1_gf2_fast = 'SDitH3-L1-gf2-fast';
+
+const String OQS_SIG_alg_sdith_l1_gf2_fast_cipherpow =
+    'SDitH3-L1-gf2-fast-cipherpow';
+
+const String OQS_SIG_alg_sdith_l1_gf2_short = 'SDitH3-L1-gf2-short';
+
+const String OQS_SIG_alg_sdith_l1_gf2_short_cipherpow =
+    'SDitH3-L1-gf2-short-cipherpow';
+
+const String OQS_SIG_alg_sdith_l3_gf2_fast = 'SDitH3-L3-gf2-fast';
+
+const String OQS_SIG_alg_sdith_l3_gf2_fast_cipherpow =
+    'SDitH3-L3-gf2-fast-cipherpow';
+
+const String OQS_SIG_alg_sdith_l3_gf2_short = 'SDitH3-L3-gf2-short';
+
+const String OQS_SIG_alg_sdith_l3_gf2_short_cipherpow =
+    'SDitH3-L3-gf2-short-cipherpow';
+
+const String OQS_SIG_alg_sdith_l5_gf2_fast = 'SDitH3-L5-gf2-fast';
+
+const String OQS_SIG_alg_sdith_l5_gf2_fast_cipherpow =
+    'SDitH3-L5-gf2-fast-cipherpow';
+
+const String OQS_SIG_alg_sdith_l5_gf2_short = 'SDitH3-L5-gf2-short';
+
+const String OQS_SIG_alg_sdith_l5_gf2_short_cipherpow =
+    'SDitH3-L5-gf2-short-cipherpow';
 
 const String OQS_SIG_alg_slh_dsa_pure_sha2_128f = 'SLH_DSA_PURE_SHA2_128F';
 
@@ -60737,30 +74744,47 @@ const String OQS_SIG_alg_slh_dsa_shake_256_prehash_shake_256f =
 const String OQS_SIG_alg_slh_dsa_shake_256_prehash_shake_256s =
     'SLH_DSA_SHAKE_256_PREHASH_SHAKE_256S';
 
-const String OQS_SIG_alg_snova_SNOVA_24_5_4 = 'SNOVA_24_5_4';
+const String OQS_SIG_alg_snova_SNOVA_III_B = 'SNOVA_III_B';
 
-const String OQS_SIG_alg_snova_SNOVA_24_5_4_SHAKE = 'SNOVA_24_5_4_SHAKE';
+const String OQS_SIG_alg_snova_SNOVA_III_B_AES = 'SNOVA_III_B_AES';
 
-const String OQS_SIG_alg_snova_SNOVA_24_5_4_SHAKE_esk =
-    'SNOVA_24_5_4_SHAKE_esk';
+const String OQS_SIG_alg_snova_SNOVA_III_K = 'SNOVA_III_K';
 
-const String OQS_SIG_alg_snova_SNOVA_24_5_4_esk = 'SNOVA_24_5_4_esk';
+const String OQS_SIG_alg_snova_SNOVA_III_K_AES = 'SNOVA_III_K_AES';
 
-const String OQS_SIG_alg_snova_SNOVA_24_5_5 = 'SNOVA_24_5_5';
+const String OQS_SIG_alg_snova_SNOVA_III_S = 'SNOVA_III_S';
 
-const String OQS_SIG_alg_snova_SNOVA_25_8_3 = 'SNOVA_25_8_3';
+const String OQS_SIG_alg_snova_SNOVA_III_S_AES = 'SNOVA_III_S_AES';
 
-const String OQS_SIG_alg_snova_SNOVA_29_6_5 = 'SNOVA_29_6_5';
+const String OQS_SIG_alg_snova_SNOVA_I_B = 'SNOVA_I_B';
 
-const String OQS_SIG_alg_snova_SNOVA_37_17_2 = 'SNOVA_37_17_2';
+const String OQS_SIG_alg_snova_SNOVA_I_B_AES = 'SNOVA_I_B_AES';
 
-const String OQS_SIG_alg_snova_SNOVA_37_8_4 = 'SNOVA_37_8_4';
+const String OQS_SIG_alg_snova_SNOVA_I_K = 'SNOVA_I_K';
 
-const String OQS_SIG_alg_snova_SNOVA_49_11_3 = 'SNOVA_49_11_3';
+const String OQS_SIG_alg_snova_SNOVA_I_K_AES = 'SNOVA_I_K_AES';
 
-const String OQS_SIG_alg_snova_SNOVA_56_25_2 = 'SNOVA_56_25_2';
+const String OQS_SIG_alg_snova_SNOVA_I_S = 'SNOVA_I_S';
 
-const String OQS_SIG_alg_snova_SNOVA_60_10_4 = 'SNOVA_60_10_4';
+const String OQS_SIG_alg_snova_SNOVA_I_S_AES = 'SNOVA_I_S_AES';
+
+const String OQS_SIG_alg_snova_SNOVA_V_B = 'SNOVA_V_B';
+
+const String OQS_SIG_alg_snova_SNOVA_V_B_AES = 'SNOVA_V_B_AES';
+
+const String OQS_SIG_alg_snova_SNOVA_V_K = 'SNOVA_V_K';
+
+const String OQS_SIG_alg_snova_SNOVA_V_K_AES = 'SNOVA_V_K_AES';
+
+const String OQS_SIG_alg_snova_SNOVA_V_S = 'SNOVA_V_S';
+
+const String OQS_SIG_alg_snova_SNOVA_V_S_AES = 'SNOVA_V_S_AES';
+
+const String OQS_SIG_alg_sqisign_p324_3 = 'SQIsign-p324-3';
+
+const String OQS_SIG_alg_sqisign_p500_27 = 'SQIsign-p500-27';
+
+const String OQS_SIG_alg_sqisign_p664_17 = 'SQIsign-p664-17';
 
 const String OQS_SIG_alg_uov_ov_III = 'OV-III';
 
@@ -60786,7 +74810,7 @@ const String OQS_SIG_alg_uov_ov_V_pkc = 'OV-V-pkc';
 
 const String OQS_SIG_alg_uov_ov_V_pkc_skc = 'OV-V-pkc-skc';
 
-const int OQS_SIG_algs_length = 221;
+const int OQS_SIG_algs_length = 293;
 
 const int OQS_SIG_cross_rsdp_128_balanced_length_public_key = 77;
 
@@ -60896,6 +74920,78 @@ const int OQS_SIG_cross_rsdpg_256_small_length_secret_key = 64;
 
 const int OQS_SIG_cross_rsdpg_256_small_length_signature = 36454;
 
+const int OQS_SIG_faest_128f_length_public_key = 32;
+
+const int OQS_SIG_faest_128f_length_secret_key = 32;
+
+const int OQS_SIG_faest_128f_length_signature = 5170;
+
+const int OQS_SIG_faest_128s_length_public_key = 32;
+
+const int OQS_SIG_faest_128s_length_secret_key = 32;
+
+const int OQS_SIG_faest_128s_length_signature = 4066;
+
+const int OQS_SIG_faest_192f_length_public_key = 48;
+
+const int OQS_SIG_faest_192f_length_secret_key = 40;
+
+const int OQS_SIG_faest_192f_length_signature = 11738;
+
+const int OQS_SIG_faest_192s_length_public_key = 48;
+
+const int OQS_SIG_faest_192s_length_secret_key = 40;
+
+const int OQS_SIG_faest_192s_length_signature = 9410;
+
+const int OQS_SIG_faest_256f_length_public_key = 48;
+
+const int OQS_SIG_faest_256f_length_secret_key = 48;
+
+const int OQS_SIG_faest_256f_length_signature = 20856;
+
+const int OQS_SIG_faest_256s_length_public_key = 48;
+
+const int OQS_SIG_faest_256s_length_secret_key = 48;
+
+const int OQS_SIG_faest_256s_length_signature = 16626;
+
+const int OQS_SIG_faest_em_128f_length_public_key = 32;
+
+const int OQS_SIG_faest_em_128f_length_secret_key = 32;
+
+const int OQS_SIG_faest_em_128f_length_signature = 4170;
+
+const int OQS_SIG_faest_em_128s_length_public_key = 32;
+
+const int OQS_SIG_faest_em_128s_length_secret_key = 32;
+
+const int OQS_SIG_faest_em_128s_length_signature = 3466;
+
+const int OQS_SIG_faest_em_192f_length_public_key = 48;
+
+const int OQS_SIG_faest_em_192f_length_secret_key = 48;
+
+const int OQS_SIG_faest_em_192f_length_signature = 9818;
+
+const int OQS_SIG_faest_em_192s_length_public_key = 48;
+
+const int OQS_SIG_faest_em_192s_length_secret_key = 48;
+
+const int OQS_SIG_faest_em_192s_length_signature = 7874;
+
+const int OQS_SIG_faest_em_256f_length_public_key = 64;
+
+const int OQS_SIG_faest_em_256f_length_secret_key = 64;
+
+const int OQS_SIG_faest_em_256f_length_signature = 18084;
+
+const int OQS_SIG_faest_em_256s_length_public_key = 64;
+
+const int OQS_SIG_faest_em_256s_length_secret_key = 64;
+
+const int OQS_SIG_faest_em_256s_length_signature = 14554;
+
 const int OQS_SIG_falcon_1024_length_public_key = 1793;
 
 const int OQS_SIG_falcon_1024_length_secret_key = 2305;
@@ -60920,17 +75016,17 @@ const int OQS_SIG_falcon_padded_512_length_secret_key = 1281;
 
 const int OQS_SIG_falcon_padded_512_length_signature = 666;
 
-const int OQS_SIG_mayo_1_length_public_key = 1420;
+const int OQS_SIG_mayo_1_length_public_key = 1456;
 
 const int OQS_SIG_mayo_1_length_secret_key = 24;
 
-const int OQS_SIG_mayo_1_length_signature = 454;
+const int OQS_SIG_mayo_1_length_signature = 464;
 
-const int OQS_SIG_mayo_2_length_public_key = 4912;
+const int OQS_SIG_mayo_2_length_public_key = 2928;
 
 const int OQS_SIG_mayo_2_length_secret_key = 24;
 
-const int OQS_SIG_mayo_2_length_signature = 186;
+const int OQS_SIG_mayo_2_length_signature = 239;
 
 const int OQS_SIG_mayo_3_length_public_key = 2986;
 
@@ -60944,11 +75040,27 @@ const int OQS_SIG_mayo_5_length_secret_key = 40;
 
 const int OQS_SIG_mayo_5_length_signature = 964;
 
+const int OQS_SIG_ml_dsa_44_extmu_length_mu = 64;
+
+const int OQS_SIG_ml_dsa_44_extmu_length_public_key = 1312;
+
+const int OQS_SIG_ml_dsa_44_extmu_length_secret_key = 2560;
+
+const int OQS_SIG_ml_dsa_44_extmu_length_signature = 2420;
+
 const int OQS_SIG_ml_dsa_44_length_public_key = 1312;
 
 const int OQS_SIG_ml_dsa_44_length_secret_key = 2560;
 
 const int OQS_SIG_ml_dsa_44_length_signature = 2420;
+
+const int OQS_SIG_ml_dsa_65_extmu_length_mu = 64;
+
+const int OQS_SIG_ml_dsa_65_extmu_length_public_key = 1952;
+
+const int OQS_SIG_ml_dsa_65_extmu_length_secret_key = 4032;
+
+const int OQS_SIG_ml_dsa_65_extmu_length_signature = 3309;
 
 const int OQS_SIG_ml_dsa_65_length_public_key = 1952;
 
@@ -60956,83 +75068,379 @@ const int OQS_SIG_ml_dsa_65_length_secret_key = 4032;
 
 const int OQS_SIG_ml_dsa_65_length_signature = 3309;
 
+const int OQS_SIG_ml_dsa_87_extmu_length_mu = 64;
+
+const int OQS_SIG_ml_dsa_87_extmu_length_public_key = 2592;
+
+const int OQS_SIG_ml_dsa_87_extmu_length_secret_key = 4896;
+
+const int OQS_SIG_ml_dsa_87_extmu_length_signature = 4627;
+
 const int OQS_SIG_ml_dsa_87_length_public_key = 2592;
 
 const int OQS_SIG_ml_dsa_87_length_secret_key = 4896;
 
 const int OQS_SIG_ml_dsa_87_length_signature = 4627;
 
-const int OQS_SIG_mqom_mqom2_cat1_gf16_fast_r3_length_public_key = 60;
+const int OQS_SIG_mqom_mqom3_cat1_gf16_fast_ct_length_public_key = 64;
 
-const int OQS_SIG_mqom_mqom2_cat1_gf16_fast_r3_length_secret_key = 88;
+const int OQS_SIG_mqom_mqom3_cat1_gf16_fast_ct_length_secret_key = 96;
 
-const int OQS_SIG_mqom_mqom2_cat1_gf16_fast_r3_length_signature = 3484;
+const int OQS_SIG_mqom_mqom3_cat1_gf16_fast_ct_length_signature = 3316;
 
-const int OQS_SIG_mqom_mqom2_cat1_gf16_fast_r5_length_public_key = 60;
+const int OQS_SIG_mqom_mqom3_cat1_gf16_fast_ot_length_public_key = 64;
 
-const int OQS_SIG_mqom_mqom2_cat1_gf16_fast_r5_length_secret_key = 88;
+const int OQS_SIG_mqom_mqom3_cat1_gf16_fast_ot_length_secret_key = 96;
 
-const int OQS_SIG_mqom_mqom2_cat1_gf16_fast_r5_length_signature = 3280;
+const int OQS_SIG_mqom_mqom3_cat1_gf16_fast_ot_length_signature = 3316;
 
-const int OQS_SIG_mqom_mqom2_cat1_gf16_short_r3_length_public_key = 60;
+const int OQS_SIG_mqom_mqom3_cat1_gf16_short_ct_length_public_key = 64;
 
-const int OQS_SIG_mqom_mqom2_cat1_gf16_short_r3_length_secret_key = 88;
+const int OQS_SIG_mqom_mqom3_cat1_gf16_short_ct_length_secret_key = 96;
 
-const int OQS_SIG_mqom_mqom2_cat1_gf16_short_r3_length_signature = 3060;
+const int OQS_SIG_mqom_mqom3_cat1_gf16_short_ct_length_signature = 2932;
 
-const int OQS_SIG_mqom_mqom2_cat1_gf16_short_r5_length_public_key = 60;
+const int OQS_SIG_mqom_mqom3_cat1_gf16_short_ot_length_public_key = 64;
 
-const int OQS_SIG_mqom_mqom2_cat1_gf16_short_r5_length_secret_key = 88;
+const int OQS_SIG_mqom_mqom3_cat1_gf16_short_ot_length_secret_key = 96;
 
-const int OQS_SIG_mqom_mqom2_cat1_gf16_short_r5_length_signature = 2916;
+const int OQS_SIG_mqom_mqom3_cat1_gf16_short_ot_length_signature = 2932;
 
-const int OQS_SIG_mqom_mqom2_cat3_gf16_fast_r3_length_public_key = 90;
+const int OQS_SIG_mqom_mqom3_cat1_gf2_shorter_ct_length_public_key = 52;
 
-const int OQS_SIG_mqom_mqom2_cat3_gf16_fast_r3_length_secret_key = 132;
+const int OQS_SIG_mqom_mqom3_cat1_gf2_shorter_ct_length_secret_key = 72;
 
-const int OQS_SIG_mqom_mqom2_cat3_gf16_fast_r3_length_signature = 8224;
+const int OQS_SIG_mqom_mqom3_cat1_gf2_shorter_ct_length_signature = 2492;
 
-const int OQS_SIG_mqom_mqom2_cat3_gf16_fast_r5_length_public_key = 90;
+const int OQS_SIG_mqom_mqom3_cat1_gf2_shorter_ot_length_public_key = 52;
 
-const int OQS_SIG_mqom_mqom2_cat3_gf16_fast_r5_length_secret_key = 132;
+const int OQS_SIG_mqom_mqom3_cat1_gf2_shorter_ot_length_secret_key = 72;
 
-const int OQS_SIG_mqom_mqom2_cat3_gf16_fast_r5_length_signature = 7738;
+const int OQS_SIG_mqom_mqom3_cat1_gf2_shorter_ot_length_signature = 2492;
 
-const int OQS_SIG_mqom_mqom2_cat3_gf16_short_r3_length_public_key = 90;
+const int OQS_SIG_mqom_mqom3_cat3_gf16_fast_ct_length_public_key = 96;
 
-const int OQS_SIG_mqom_mqom2_cat3_gf16_short_r3_length_secret_key = 132;
+const int OQS_SIG_mqom_mqom3_cat3_gf16_fast_ct_length_secret_key = 144;
 
-const int OQS_SIG_mqom_mqom2_cat3_gf16_short_r3_length_signature = 6820;
+const int OQS_SIG_mqom_mqom3_cat3_gf16_fast_ct_length_signature = 7564;
 
-const int OQS_SIG_mqom_mqom2_cat3_gf16_short_r5_length_public_key = 90;
+const int OQS_SIG_mqom_mqom3_cat3_gf16_fast_ot_length_public_key = 96;
 
-const int OQS_SIG_mqom_mqom2_cat3_gf16_short_r5_length_secret_key = 132;
+const int OQS_SIG_mqom_mqom3_cat3_gf16_fast_ot_length_secret_key = 144;
 
-const int OQS_SIG_mqom_mqom2_cat3_gf16_short_r5_length_signature = 6496;
+const int OQS_SIG_mqom_mqom3_cat3_gf16_fast_ot_length_signature = 7660;
 
-const int OQS_SIG_mqom_mqom2_cat5_gf16_fast_r3_length_public_key = 122;
+const int OQS_SIG_mqom_mqom3_cat3_gf16_short_ct_length_public_key = 96;
 
-const int OQS_SIG_mqom_mqom2_cat5_gf16_fast_r3_length_secret_key = 180;
+const int OQS_SIG_mqom_mqom3_cat3_gf16_short_ct_length_secret_key = 144;
 
-const int OQS_SIG_mqom_mqom2_cat5_gf16_fast_r3_length_signature = 14708;
+const int OQS_SIG_mqom_mqom3_cat3_gf16_short_ct_length_signature = 6556;
 
-const int OQS_SIG_mqom_mqom2_cat5_gf16_fast_r5_length_public_key = 122;
+const int OQS_SIG_mqom_mqom3_cat3_gf16_short_ot_length_public_key = 96;
 
-const int OQS_SIG_mqom_mqom2_cat5_gf16_fast_r5_length_secret_key = 180;
+const int OQS_SIG_mqom_mqom3_cat3_gf16_short_ot_length_secret_key = 144;
 
-const int OQS_SIG_mqom_mqom2_cat5_gf16_fast_r5_length_signature = 13772;
+const int OQS_SIG_mqom_mqom3_cat3_gf16_short_ot_length_signature = 6556;
 
-const int OQS_SIG_mqom_mqom2_cat5_gf16_short_r3_length_public_key = 122;
+const int OQS_SIG_mqom_mqom3_cat3_gf2_shorter_ct_length_public_key = 78;
 
-const int OQS_SIG_mqom_mqom2_cat5_gf16_short_r3_length_secret_key = 180;
+const int OQS_SIG_mqom_mqom3_cat3_gf2_shorter_ct_length_secret_key = 108;
 
-const int OQS_SIG_mqom_mqom2_cat5_gf16_short_r3_length_signature = 12664;
+const int OQS_SIG_mqom_mqom3_cat3_gf2_shorter_ct_length_signature = 5932;
 
-const int OQS_SIG_mqom_mqom2_cat5_gf16_short_r5_length_public_key = 122;
+const int OQS_SIG_mqom_mqom3_cat3_gf2_shorter_ot_length_public_key = 78;
 
-const int OQS_SIG_mqom_mqom2_cat5_gf16_short_r5_length_secret_key = 180;
+const int OQS_SIG_mqom_mqom3_cat3_gf2_shorter_ot_length_secret_key = 108;
 
-const int OQS_SIG_mqom_mqom2_cat5_gf16_short_r5_length_signature = 12014;
+const int OQS_SIG_mqom_mqom3_cat3_gf2_shorter_ot_length_signature = 5890;
+
+const int OQS_SIG_mqom_mqom3_cat5_gf16_fast_ct_length_public_key = 128;
+
+const int OQS_SIG_mqom_mqom3_cat5_gf16_fast_ct_length_secret_key = 192;
+
+const int OQS_SIG_mqom_mqom3_cat5_gf16_fast_ct_length_signature = 13540;
+
+const int OQS_SIG_mqom_mqom3_cat5_gf16_fast_ot_length_public_key = 128;
+
+const int OQS_SIG_mqom_mqom3_cat5_gf16_fast_ot_length_secret_key = 192;
+
+const int OQS_SIG_mqom_mqom3_cat5_gf16_fast_ot_length_signature = 13380;
+
+const int OQS_SIG_mqom_mqom3_cat5_gf16_short_ct_length_public_key = 128;
+
+const int OQS_SIG_mqom_mqom3_cat5_gf16_short_ct_length_secret_key = 192;
+
+const int OQS_SIG_mqom_mqom3_cat5_gf16_short_ct_length_signature = 12100;
+
+const int OQS_SIG_mqom_mqom3_cat5_gf16_short_ot_length_public_key = 128;
+
+const int OQS_SIG_mqom_mqom3_cat5_gf16_short_ot_length_secret_key = 192;
+
+const int OQS_SIG_mqom_mqom3_cat5_gf16_short_ot_length_signature = 11716;
+
+const int OQS_SIG_mqom_mqom3_cat5_gf2_shorter_ct_length_public_key = 104;
+
+const int OQS_SIG_mqom_mqom3_cat5_gf2_shorter_ct_length_secret_key = 144;
+
+const int OQS_SIG_mqom_mqom3_cat5_gf2_shorter_ct_length_signature = 10836;
+
+const int OQS_SIG_mqom_mqom3_cat5_gf2_shorter_ot_length_public_key = 104;
+
+const int OQS_SIG_mqom_mqom3_cat5_gf2_shorter_ot_length_secret_key = 144;
+
+const int OQS_SIG_mqom_mqom3_cat5_gf2_shorter_ot_length_signature = 10804;
+
+const int OQS_SIG_qruov_1q127L10aes_length_public_key = 11041;
+
+const int OQS_SIG_qruov_1q127L10aes_length_secret_key = 32;
+
+const int OQS_SIG_qruov_1q127L10aes_length_signature = 541;
+
+const int OQS_SIG_qruov_1q127L10shake_length_public_key = 11041;
+
+const int OQS_SIG_qruov_1q127L10shake_length_secret_key = 32;
+
+const int OQS_SIG_qruov_1q127L10shake_length_signature = 541;
+
+const int OQS_SIG_qruov_1q127L3aes_length_public_key = 24256;
+
+const int OQS_SIG_qruov_1q127L3aes_length_secret_key = 32;
+
+const int OQS_SIG_qruov_1q127L3aes_length_signature = 200;
+
+const int OQS_SIG_qruov_1q127L3shake_length_public_key = 24256;
+
+const int OQS_SIG_qruov_1q127L3shake_length_secret_key = 32;
+
+const int OQS_SIG_qruov_1q127L3shake_length_signature = 200;
+
+const int OQS_SIG_qruov_1q31L10aes_length_public_key = 12266;
+
+const int OQS_SIG_qruov_1q31L10aes_length_secret_key = 32;
+
+const int OQS_SIG_qruov_1q31L10aes_length_signature = 435;
+
+const int OQS_SIG_qruov_1q31L10shake_length_public_key = 12266;
+
+const int OQS_SIG_qruov_1q31L10shake_length_secret_key = 32;
+
+const int OQS_SIG_qruov_1q31L10shake_length_signature = 435;
+
+const int OQS_SIG_qruov_1q31L3aes_length_public_key = 23641;
+
+const int OQS_SIG_qruov_1q31L3aes_length_secret_key = 32;
+
+const int OQS_SIG_qruov_1q31L3aes_length_signature = 157;
+
+const int OQS_SIG_qruov_1q31L3shake_length_public_key = 23641;
+
+const int OQS_SIG_qruov_1q31L3shake_length_secret_key = 32;
+
+const int OQS_SIG_qruov_1q31L3shake_length_signature = 157;
+
+const int OQS_SIG_qruov_1q7L10aes_length_public_key = 20641;
+
+const int OQS_SIG_qruov_1q7L10aes_length_secret_key = 32;
+
+const int OQS_SIG_qruov_1q7L10aes_length_signature = 331;
+
+const int OQS_SIG_qruov_1q7L10shake_length_public_key = 20641;
+
+const int OQS_SIG_qruov_1q7L10shake_length_secret_key = 32;
+
+const int OQS_SIG_qruov_1q7L10shake_length_signature = 331;
+
+const int OQS_SIG_qruov_3q127L10aes_length_public_key = 35454;
+
+const int OQS_SIG_qruov_3q127L10aes_length_secret_key = 32;
+
+const int OQS_SIG_qruov_3q127L10aes_length_signature = 821;
+
+const int OQS_SIG_qruov_3q127L10shake_length_public_key = 35454;
+
+const int OQS_SIG_qruov_3q127L10shake_length_secret_key = 32;
+
+const int OQS_SIG_qruov_3q127L10shake_length_signature = 821;
+
+const int OQS_SIG_qruov_3q127L3aes_length_public_key = 71884;
+
+const int OQS_SIG_qruov_3q127L3aes_length_secret_key = 32;
+
+const int OQS_SIG_qruov_3q127L3aes_length_signature = 292;
+
+const int OQS_SIG_qruov_3q127L3shake_length_public_key = 71884;
+
+const int OQS_SIG_qruov_3q127L3shake_length_secret_key = 32;
+
+const int OQS_SIG_qruov_3q127L3shake_length_signature = 292;
+
+const int OQS_SIG_qruov_3q31L10aes_length_public_key = 34391;
+
+const int OQS_SIG_qruov_3q31L10aes_length_secret_key = 32;
+
+const int OQS_SIG_qruov_3q31L10aes_length_signature = 643;
+
+const int OQS_SIG_qruov_3q31L10shake_length_public_key = 34391;
+
+const int OQS_SIG_qruov_3q31L10shake_length_secret_key = 32;
+
+const int OQS_SIG_qruov_3q31L10shake_length_signature = 643;
+
+const int OQS_SIG_qruov_3q31L3aes_length_public_key = 70976;
+
+const int OQS_SIG_qruov_3q31L3aes_length_secret_key = 32;
+
+const int OQS_SIG_qruov_3q31L3aes_length_signature = 233;
+
+const int OQS_SIG_qruov_3q31L3shake_length_public_key = 70976;
+
+const int OQS_SIG_qruov_3q31L3shake_length_secret_key = 32;
+
+const int OQS_SIG_qruov_3q31L3shake_length_signature = 233;
+
+const int OQS_SIG_qruov_3q7L10aes_length_public_key = 55141;
+
+const int OQS_SIG_qruov_3q7L10aes_length_secret_key = 32;
+
+const int OQS_SIG_qruov_3q7L10aes_length_signature = 489;
+
+const int OQS_SIG_qruov_3q7L10shake_length_public_key = 55141;
+
+const int OQS_SIG_qruov_3q7L10shake_length_secret_key = 32;
+
+const int OQS_SIG_qruov_3q7L10shake_length_signature = 489;
+
+const int OQS_SIG_qruov_5q127L10aes_length_public_key = 63541;
+
+const int OQS_SIG_qruov_5q127L10aes_length_secret_key = 32;
+
+const int OQS_SIG_qruov_5q127L10aes_length_signature = 1039;
+
+const int OQS_SIG_qruov_5q127L10shake_length_public_key = 63541;
+
+const int OQS_SIG_qruov_5q127L10shake_length_secret_key = 32;
+
+const int OQS_SIG_qruov_5q127L10shake_length_signature = 1039;
+
+const int OQS_SIG_qruov_5q127L3aes_length_public_key = 173660;
+
+const int OQS_SIG_qruov_5q127L3aes_length_secret_key = 32;
+
+const int OQS_SIG_qruov_5q127L3aes_length_signature = 392;
+
+const int OQS_SIG_qruov_5q127L3shake_length_public_key = 173660;
+
+const int OQS_SIG_qruov_5q127L3shake_length_secret_key = 32;
+
+const int OQS_SIG_qruov_5q127L3shake_length_signature = 392;
+
+const int OQS_SIG_qruov_5q31L10aes_length_public_key = 58516;
+
+const int OQS_SIG_qruov_5q31L10aes_length_secret_key = 32;
+
+const int OQS_SIG_qruov_5q31L10aes_length_signature = 807;
+
+const int OQS_SIG_qruov_5q31L10shake_length_public_key = 58516;
+
+const int OQS_SIG_qruov_5q31L10shake_length_secret_key = 32;
+
+const int OQS_SIG_qruov_5q31L10shake_length_signature = 807;
+
+const int OQS_SIG_qruov_5q31L3aes_length_public_key = 158405;
+
+const int OQS_SIG_qruov_5q31L3aes_length_secret_key = 32;
+
+const int OQS_SIG_qruov_5q31L3aes_length_signature = 306;
+
+const int OQS_SIG_qruov_5q31L3shake_length_public_key = 158405;
+
+const int OQS_SIG_qruov_5q31L3shake_length_secret_key = 32;
+
+const int OQS_SIG_qruov_5q31L3shake_length_signature = 306;
+
+const int OQS_SIG_qruov_5q7L10aes_length_public_key = 135391;
+
+const int OQS_SIG_qruov_5q7L10aes_length_secret_key = 32;
+
+const int OQS_SIG_qruov_5q7L10aes_length_signature = 662;
+
+const int OQS_SIG_qruov_5q7L10shake_length_public_key = 135391;
+
+const int OQS_SIG_qruov_5q7L10shake_length_secret_key = 32;
+
+const int OQS_SIG_qruov_5q7L10shake_length_signature = 662;
+
+const int OQS_SIG_sdith_l1_gf2_fast_cipherpow_length_public_key = 70;
+
+const int OQS_SIG_sdith_l1_gf2_fast_cipherpow_length_secret_key = 147;
+
+const int OQS_SIG_sdith_l1_gf2_fast_cipherpow_length_signature = 4643;
+
+const int OQS_SIG_sdith_l1_gf2_fast_length_public_key = 70;
+
+const int OQS_SIG_sdith_l1_gf2_fast_length_secret_key = 147;
+
+const int OQS_SIG_sdith_l1_gf2_fast_length_signature = 4914;
+
+const int OQS_SIG_sdith_l1_gf2_short_cipherpow_length_public_key = 70;
+
+const int OQS_SIG_sdith_l1_gf2_short_cipherpow_length_secret_key = 147;
+
+const int OQS_SIG_sdith_l1_gf2_short_cipherpow_length_signature = 3721;
+
+const int OQS_SIG_sdith_l1_gf2_short_length_public_key = 70;
+
+const int OQS_SIG_sdith_l1_gf2_short_length_secret_key = 147;
+
+const int OQS_SIG_sdith_l1_gf2_short_length_signature = 3721;
+
+const int OQS_SIG_sdith_l3_gf2_fast_cipherpow_length_public_key = 98;
+
+const int OQS_SIG_sdith_l3_gf2_fast_cipherpow_length_secret_key = 208;
+
+const int OQS_SIG_sdith_l3_gf2_fast_cipherpow_length_signature = 10452;
+
+const int OQS_SIG_sdith_l3_gf2_fast_length_public_key = 98;
+
+const int OQS_SIG_sdith_l3_gf2_fast_length_secret_key = 208;
+
+const int OQS_SIG_sdith_l3_gf2_fast_length_signature = 10852;
+
+const int OQS_SIG_sdith_l3_gf2_short_cipherpow_length_public_key = 98;
+
+const int OQS_SIG_sdith_l3_gf2_short_cipherpow_length_secret_key = 208;
+
+const int OQS_SIG_sdith_l3_gf2_short_cipherpow_length_signature = 8484;
+
+const int OQS_SIG_sdith_l3_gf2_short_length_public_key = 98;
+
+const int OQS_SIG_sdith_l3_gf2_short_length_secret_key = 208;
+
+const int OQS_SIG_sdith_l3_gf2_short_length_signature = 8484;
+
+const int OQS_SIG_sdith_l5_gf2_fast_cipherpow_length_public_key = 132;
+
+const int OQS_SIG_sdith_l5_gf2_fast_cipherpow_length_secret_key = 275;
+
+const int OQS_SIG_sdith_l5_gf2_fast_cipherpow_length_signature = 19144;
+
+const int OQS_SIG_sdith_l5_gf2_fast_length_public_key = 132;
+
+const int OQS_SIG_sdith_l5_gf2_fast_length_secret_key = 275;
+
+const int OQS_SIG_sdith_l5_gf2_fast_length_signature = 19144;
+
+const int OQS_SIG_sdith_l5_gf2_short_cipherpow_length_public_key = 132;
+
+const int OQS_SIG_sdith_l5_gf2_short_cipherpow_length_secret_key = 275;
+
+const int OQS_SIG_sdith_l5_gf2_short_cipherpow_length_signature = 15147;
+
+const int OQS_SIG_sdith_l5_gf2_short_length_public_key = 132;
+
+const int OQS_SIG_sdith_l5_gf2_short_length_secret_key = 275;
+
+const int OQS_SIG_sdith_l5_gf2_short_length_signature = 15147;
 
 const int OQS_SIG_slh_dsa_pure_sha2_128f_length_public_key = 32;
 
@@ -62022,113 +76430,167 @@ const int OQS_SIG_slh_dsa_shake_256_prehash_shake_256s_length_secret_key = 128;
 
 const int OQS_SIG_slh_dsa_shake_256_prehash_shake_256s_length_signature = 29792;
 
-const int OQS_SIG_snova_SNOVA_24_5_4_SHAKE_esk_length_public_key = 1016;
+const int OQS_SIG_snova_SNOVA_III_B_AES_length_public_key = 1416;
 
-const int OQS_SIG_snova_SNOVA_24_5_4_SHAKE_esk_length_secret_key = 36848;
+const int OQS_SIG_snova_SNOVA_III_B_AES_length_secret_key = 96;
 
-const int OQS_SIG_snova_SNOVA_24_5_4_SHAKE_esk_length_signature = 248;
+const int OQS_SIG_snova_SNOVA_III_B_AES_length_signature = 532;
 
-const int OQS_SIG_snova_SNOVA_24_5_4_SHAKE_length_public_key = 1016;
+const int OQS_SIG_snova_SNOVA_III_B_length_public_key = 1416;
 
-const int OQS_SIG_snova_SNOVA_24_5_4_SHAKE_length_secret_key = 48;
+const int OQS_SIG_snova_SNOVA_III_B_length_secret_key = 96;
 
-const int OQS_SIG_snova_SNOVA_24_5_4_SHAKE_length_signature = 248;
+const int OQS_SIG_snova_SNOVA_III_B_length_signature = 532;
 
-const int OQS_SIG_snova_SNOVA_24_5_4_esk_length_public_key = 1016;
+const int OQS_SIG_snova_SNOVA_III_K_AES_length_public_key = 912;
 
-const int OQS_SIG_snova_SNOVA_24_5_4_esk_length_secret_key = 36848;
+const int OQS_SIG_snova_SNOVA_III_K_AES_length_secret_key = 96;
 
-const int OQS_SIG_snova_SNOVA_24_5_4_esk_length_signature = 248;
+const int OQS_SIG_snova_SNOVA_III_K_AES_length_signature = 688;
 
-const int OQS_SIG_snova_SNOVA_24_5_4_length_public_key = 1016;
+const int OQS_SIG_snova_SNOVA_III_K_length_public_key = 912;
 
-const int OQS_SIG_snova_SNOVA_24_5_4_length_secret_key = 48;
+const int OQS_SIG_snova_SNOVA_III_K_length_secret_key = 96;
 
-const int OQS_SIG_snova_SNOVA_24_5_4_length_signature = 248;
+const int OQS_SIG_snova_SNOVA_III_K_length_signature = 688;
 
-const int OQS_SIG_snova_SNOVA_24_5_5_length_public_key = 1579;
+const int OQS_SIG_snova_SNOVA_III_S_AES_length_public_key = 2032;
 
-const int OQS_SIG_snova_SNOVA_24_5_5_length_secret_key = 48;
+const int OQS_SIG_snova_SNOVA_III_S_AES_length_secret_key = 96;
 
-const int OQS_SIG_snova_SNOVA_24_5_5_length_signature = 379;
+const int OQS_SIG_snova_SNOVA_III_S_AES_length_signature = 456;
 
-const int OQS_SIG_snova_SNOVA_25_8_3_length_public_key = 2320;
+const int OQS_SIG_snova_SNOVA_III_S_length_public_key = 2032;
 
-const int OQS_SIG_snova_SNOVA_25_8_3_length_secret_key = 48;
+const int OQS_SIG_snova_SNOVA_III_S_length_secret_key = 96;
 
-const int OQS_SIG_snova_SNOVA_25_8_3_length_signature = 165;
+const int OQS_SIG_snova_SNOVA_III_S_length_signature = 456;
 
-const int OQS_SIG_snova_SNOVA_29_6_5_length_public_key = 2716;
+const int OQS_SIG_snova_SNOVA_I_B_AES_length_public_key = 656;
 
-const int OQS_SIG_snova_SNOVA_29_6_5_length_secret_key = 48;
+const int OQS_SIG_snova_SNOVA_I_B_AES_length_secret_key = 96;
 
-const int OQS_SIG_snova_SNOVA_29_6_5_length_signature = 454;
+const int OQS_SIG_snova_SNOVA_I_B_AES_length_signature = 388;
 
-const int OQS_SIG_snova_SNOVA_37_17_2_length_public_key = 9842;
+const int OQS_SIG_snova_SNOVA_I_B_length_public_key = 656;
 
-const int OQS_SIG_snova_SNOVA_37_17_2_length_secret_key = 48;
+const int OQS_SIG_snova_SNOVA_I_B_length_secret_key = 96;
 
-const int OQS_SIG_snova_SNOVA_37_17_2_length_signature = 124;
+const int OQS_SIG_snova_SNOVA_I_B_length_signature = 388;
 
-const int OQS_SIG_snova_SNOVA_37_8_4_length_public_key = 4112;
+const int OQS_SIG_snova_SNOVA_I_K_AES_length_public_key = 376;
 
-const int OQS_SIG_snova_SNOVA_37_8_4_length_secret_key = 48;
+const int OQS_SIG_snova_SNOVA_I_K_AES_length_secret_key = 96;
 
-const int OQS_SIG_snova_SNOVA_37_8_4_length_signature = 376;
+const int OQS_SIG_snova_SNOVA_I_K_AES_length_signature = 528;
 
-const int OQS_SIG_snova_SNOVA_49_11_3_length_public_key = 6006;
+const int OQS_SIG_snova_SNOVA_I_K_length_public_key = 376;
 
-const int OQS_SIG_snova_SNOVA_49_11_3_length_secret_key = 48;
+const int OQS_SIG_snova_SNOVA_I_K_length_secret_key = 96;
 
-const int OQS_SIG_snova_SNOVA_49_11_3_length_signature = 286;
+const int OQS_SIG_snova_SNOVA_I_K_length_signature = 528;
 
-const int OQS_SIG_snova_SNOVA_56_25_2_length_public_key = 31266;
+const int OQS_SIG_snova_SNOVA_I_S_AES_length_public_key = 1016;
 
-const int OQS_SIG_snova_SNOVA_56_25_2_length_secret_key = 48;
+const int OQS_SIG_snova_SNOVA_I_S_AES_length_secret_key = 96;
 
-const int OQS_SIG_snova_SNOVA_56_25_2_length_signature = 178;
+const int OQS_SIG_snova_SNOVA_I_S_AES_length_signature = 272;
 
-const int OQS_SIG_snova_SNOVA_60_10_4_length_public_key = 8016;
+const int OQS_SIG_snova_SNOVA_I_S_length_public_key = 1016;
 
-const int OQS_SIG_snova_SNOVA_60_10_4_length_secret_key = 48;
+const int OQS_SIG_snova_SNOVA_I_S_length_secret_key = 96;
 
-const int OQS_SIG_snova_SNOVA_60_10_4_length_signature = 576;
+const int OQS_SIG_snova_SNOVA_I_S_length_signature = 272;
 
-const int OQS_SIG_uov_ov_III_length_public_key = 1225440;
+const int OQS_SIG_snova_SNOVA_V_B_AES_length_public_key = 1891;
 
-const int OQS_SIG_uov_ov_III_length_secret_key = 1044320;
+const int OQS_SIG_snova_SNOVA_V_B_AES_length_secret_key = 96;
 
-const int OQS_SIG_uov_ov_III_length_signature = 200;
+const int OQS_SIG_snova_SNOVA_V_B_AES_length_signature = 691;
+
+const int OQS_SIG_snova_SNOVA_V_B_length_public_key = 1891;
+
+const int OQS_SIG_snova_SNOVA_V_B_length_secret_key = 96;
+
+const int OQS_SIG_snova_SNOVA_V_B_length_signature = 691;
+
+const int OQS_SIG_snova_SNOVA_V_K_AES_length_public_key = 1216;
+
+const int OQS_SIG_snova_SNOVA_V_K_AES_length_secret_key = 96;
+
+const int OQS_SIG_snova_SNOVA_V_K_AES_length_signature = 896;
+
+const int OQS_SIG_snova_SNOVA_V_K_length_public_key = 1216;
+
+const int OQS_SIG_snova_SNOVA_V_K_length_secret_key = 96;
+
+const int OQS_SIG_snova_SNOVA_V_K_length_signature = 896;
+
+const int OQS_SIG_snova_SNOVA_V_S_AES_length_public_key = 2716;
+
+const int OQS_SIG_snova_SNOVA_V_S_AES_length_secret_key = 96;
+
+const int OQS_SIG_snova_SNOVA_V_S_AES_length_signature = 591;
+
+const int OQS_SIG_snova_SNOVA_V_S_length_public_key = 2716;
+
+const int OQS_SIG_snova_SNOVA_V_S_length_secret_key = 96;
+
+const int OQS_SIG_snova_SNOVA_V_S_length_signature = 591;
+
+const int OQS_SIG_sqisign_p324_3_length_public_key = 83;
+
+const int OQS_SIG_sqisign_p324_3_length_secret_key = 270;
+
+const int OQS_SIG_sqisign_p324_3_length_signature = 200;
+
+const int OQS_SIG_sqisign_p500_27_length_public_key = 129;
+
+const int OQS_SIG_sqisign_p500_27_length_secret_key = 417;
+
+const int OQS_SIG_sqisign_p500_27_length_signature = 306;
+
+const int OQS_SIG_sqisign_p664_17_length_public_key = 169;
+
+const int OQS_SIG_sqisign_p664_17_length_secret_key = 549;
+
+const int OQS_SIG_sqisign_p664_17_length_signature = 406;
+
+const int OQS_SIG_uov_ov_III_length_public_key = 1347912;
+
+const int OQS_SIG_uov_ov_III_length_secret_key = 1167440;
+
+const int OQS_SIG_uov_ov_III_length_signature = 209;
 
 const int OQS_SIG_uov_ov_III_pkc_length_public_key = 189232;
 
-const int OQS_SIG_uov_ov_III_pkc_length_secret_key = 1044320;
+const int OQS_SIG_uov_ov_III_pkc_length_secret_key = 1167440;
 
-const int OQS_SIG_uov_ov_III_pkc_length_signature = 200;
+const int OQS_SIG_uov_ov_III_pkc_length_signature = 209;
 
 const int OQS_SIG_uov_ov_III_pkc_skc_length_public_key = 189232;
 
 const int OQS_SIG_uov_ov_III_pkc_skc_length_secret_key = 32;
 
-const int OQS_SIG_uov_ov_III_pkc_skc_length_signature = 200;
+const int OQS_SIG_uov_ov_III_pkc_skc_length_signature = 209;
 
-const int OQS_SIG_uov_ov_Ip_length_public_key = 278432;
+const int OQS_SIG_uov_ov_Ip_length_public_key = 321300;
 
-const int OQS_SIG_uov_ov_Ip_length_secret_key = 237896;
+const int OQS_SIG_uov_ov_Ip_length_secret_key = 278087;
 
-const int OQS_SIG_uov_ov_Ip_length_signature = 128;
+const int OQS_SIG_uov_ov_Ip_length_signature = 135;
 
-const int OQS_SIG_uov_ov_Ip_pkc_length_public_key = 43576;
+const int OQS_SIG_uov_ov_Ip_pkc_length_public_key = 46591;
 
-const int OQS_SIG_uov_ov_Ip_pkc_length_secret_key = 237896;
+const int OQS_SIG_uov_ov_Ip_pkc_length_secret_key = 278087;
 
-const int OQS_SIG_uov_ov_Ip_pkc_length_signature = 128;
+const int OQS_SIG_uov_ov_Ip_pkc_length_signature = 135;
 
-const int OQS_SIG_uov_ov_Ip_pkc_skc_length_public_key = 43576;
+const int OQS_SIG_uov_ov_Ip_pkc_skc_length_public_key = 46591;
 
 const int OQS_SIG_uov_ov_Ip_pkc_skc_length_secret_key = 32;
 
-const int OQS_SIG_uov_ov_Ip_pkc_skc_length_signature = 128;
+const int OQS_SIG_uov_ov_Ip_pkc_skc_length_signature = 135;
 
 const int OQS_SIG_uov_ov_Is_length_public_key = 412160;
 
@@ -62148,25 +76610,31 @@ const int OQS_SIG_uov_ov_Is_pkc_skc_length_secret_key = 32;
 
 const int OQS_SIG_uov_ov_Is_pkc_skc_length_signature = 96;
 
-const int OQS_SIG_uov_ov_V_length_public_key = 2869440;
+const int OQS_SIG_uov_ov_V_length_public_key = 3232320;
 
-const int OQS_SIG_uov_ov_V_length_secret_key = 2436704;
+const int OQS_SIG_uov_ov_V_length_secret_key = 2801024;
 
-const int OQS_SIG_uov_ov_V_length_signature = 260;
+const int OQS_SIG_uov_ov_V_length_signature = 275;
 
 const int OQS_SIG_uov_ov_V_pkc_length_public_key = 446992;
 
-const int OQS_SIG_uov_ov_V_pkc_length_secret_key = 2436704;
+const int OQS_SIG_uov_ov_V_pkc_length_secret_key = 2801024;
 
-const int OQS_SIG_uov_ov_V_pkc_length_signature = 260;
+const int OQS_SIG_uov_ov_V_pkc_length_signature = 275;
 
 const int OQS_SIG_uov_ov_V_pkc_skc_length_public_key = 446992;
 
 const int OQS_SIG_uov_ov_V_pkc_skc_length_secret_key = 32;
 
-const int OQS_SIG_uov_ov_V_pkc_skc_length_signature = 260;
+const int OQS_SIG_uov_ov_V_pkc_skc_length_signature = 275;
 
 /// Represents return values from functions.
+///
+/// Functions declared to return OQS_STATUS must return one of the values below.
+/// Algorithm implementations imported into liboqs must return OQS_SUCCESS on
+/// success and OQS_ERROR for generic failures. Implementations with their own
+/// status codes must translate them in the upstream integration layer before
+/// exposing the function to liboqs.
 ///
 /// Callers should compare with the symbol rather than the individual value.
 /// For example,
@@ -62202,21 +76670,17 @@ const int OQS_USE_CUPQC = 0;
 
 const int OQS_USE_ICICLE = 0;
 
-const int OQS_USE_OPENSSL = 1;
-
 const int OQS_USE_PTHREADS = 1;
-
-const int OQS_USE_SHA2_OPENSSL = 1;
 
 const int OQS_USE_SHA3_AVX512VL = 1;
 
 const int OQS_VERSION_MAJOR = 0;
 
-const int OQS_VERSION_MINOR = 16;
+const int OQS_VERSION_MINOR = 17;
 
 const int OQS_VERSION_PATCH = 0;
 
-const String OQS_VERSION_TEXT = '0.16.0';
+const String OQS_VERSION_TEXT = '0.17.0';
 
 const int PATH_MAX = 4096;
 
@@ -62240,10 +76704,6 @@ const int RE_DUP_MAX = 32767;
 
 const int RTSIG_MAX = 32;
 
-const int SCHAR_MAX = 127;
-
-const int SCHAR_MIN = -128;
-
 const int SEEK_CUR = 1;
 
 const int SEEK_END = 2;
@@ -62252,23 +76712,15 @@ const int SEEK_SET = 0;
 
 const int SEM_VALUE_MAX = 2147483647;
 
-const int SHRT_MAX = 32767;
-
-const int SHRT_MIN = -32768;
-
 const int SIG_ATOMIC_MAX = 2147483647;
 
 const int SIG_ATOMIC_MIN = -2147483648;
 
 const int SIZE_MAX = -1;
 
-const int SSIZE_MAX = 9223372036854775807;
-
 const int TMP_MAX = 238328;
 
 const int TTY_NAME_MAX = 32;
-
-const int UCHAR_MAX = 255;
 
 const int UINT16_MAX = 65535;
 
@@ -62298,13 +76750,7 @@ const int UINT_LEAST64_MAX = -1;
 
 const int UINT_LEAST8_MAX = 255;
 
-const int UINT_MAX = 4294967295;
-
 const int ULLONG_MAX = -1;
-
-const int ULONG_MAX = -1;
-
-const int USHRT_MAX = 65535;
 
 final class UnnamedStruct extends ffi.Struct {
   @ffi.UnsignedInt()
@@ -62482,7 +76928,7 @@ const int _POSIX_CHILD_MAX = 25;
 
 const int _POSIX_CLOCKRES_MIN = 20000000;
 
-const int _POSIX_C_SOURCE = 200809;
+const int _POSIX_C_SOURCE = 202405;
 
 const int _POSIX_DELAYTIMER_MAX = 32;
 
@@ -62578,7 +77024,7 @@ const int __FILE_defined = 1;
 
 const int __FLOAT_WORD_ORDER = 1234;
 
-const int __GLIBC_MINOR__ = 42;
+const int __GLIBC_MINOR__ = 43;
 
 const int __GLIBC_USE_C23_STRTOL = 1;
 
@@ -62660,8 +77106,6 @@ const int __PDP_ENDIAN = 3412;
 
 const int __PTHREAD_MUTEX_HAVE_PREV = 1;
 
-const int __PTHREAD_RWLOCK_ELISION_EXTRA = 0;
-
 const int __RLIM_T_MATCHES_RLIM64_T = 1;
 
 const int __SIZEOF_PTHREAD_ATTR_T = 56;
@@ -62726,6 +77170,8 @@ const int __USE_TIME_BITS64 = 1;
 
 const int __USE_XOPEN2K = 1;
 
+const int __USE_XOPEN2K24 = 1;
+
 const int __USE_XOPEN2K8 = 1;
 
 const int __WALL = 1073741824;
@@ -62767,9 +77213,6 @@ typedef __blkcnt_t = ffi.Long;
 typedef Dart__blkcnt_t = int;
 typedef __blksize_t = ffi.Long;
 typedef Dart__blksize_t = int;
-
-const int __bool_true_false_are_defined = 1;
-
 typedef __caddr_t = ffi.Pointer<ffi.Char>;
 typedef __clock_t = ffi.Long;
 typedef Dart__clock_t = int;
@@ -62931,7 +77374,7 @@ final class __pthread_mutex_s extends ffi.Struct {
   external int __spins;
 
   @ffi.Short()
-  external int __elision;
+  external int __glibc_reserved;
 
   external __pthread_list_t __list;
 }
@@ -62961,11 +77404,8 @@ final class __pthread_rwlock_arch_t extends ffi.Struct {
   @ffi.Int()
   external int __shared;
 
-  @ffi.SignedChar()
-  external int __rwelision;
-
-  @ffi.Array.multi([7])
-  external ffi.Array<ffi.UnsignedChar> __pad1;
+  @ffi.UnsignedLong()
+  external int __pad1;
 
   @ffi.UnsignedLong()
   external int __pad2;

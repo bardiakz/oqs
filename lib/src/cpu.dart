@@ -3,7 +3,7 @@ import 'package:oqs/src/oqs_base.dart';
 
 /// CPU hardware acceleration extensions detectable by `liboqs`.
 ///
-/// Maps to `OQS_CPU_EXT` from `liboqs 0.16.0` (excluding internal sentinel
+/// Maps to `OQS_CPU_EXT` from `liboqs 0.17.0` (excluding internal sentinel
 /// values `OQS_CPU_EXT_INIT` and `OQS_CPU_EXT_COUNT`).
 enum OQSCPUExtension {
   adx(OQS_CPU_EXT.OQS_CPU_EXT_ADX),

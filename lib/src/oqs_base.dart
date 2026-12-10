@@ -40,7 +40,7 @@ class LibOQSBase {
   }
 
   /// Expected native liboqs minor version series for these FFI bindings.
-  static const String expectedLibOQSVersionPrefix = '0.16.';
+  static const String expectedLibOQSVersionPrefix = '0.17.';
 
   /// Safe initialization with comprehensive error handling
   static void init() {
