@@ -4,6 +4,13 @@ library;
 
 import 'package:oqs/oqs.dart';
 
+void main() {
+  randomExamples();
+  extendedRandomExamples();
+  advancedRandomExamples();
+  cryptographicRandomExamples();
+}
+
 void randomExamples() {
   // Generate random bytes
   final bytes = OQSRandom.generateBytes(16);

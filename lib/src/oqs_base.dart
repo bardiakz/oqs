@@ -1,6 +1,5 @@
 import 'dart:ffi';
 import 'dart:io';
-import 'dart:isolate';
 import 'dart:typed_data';
 
 import 'package:ffi/ffi.dart';
@@ -8,18 +7,33 @@ import 'package:ffi/ffi.dart';
 import 'package:oqs/src/bindings/liboqs_bindings.dart';
 import 'package:oqs/src/platform/library_loader.dart';
 
-/// Thread-safe base class for liboqs functionality
+/// Isolate-local facade for managing the loaded `liboqs` library and FFI bindings.
+///
+/// Dart static fields are per-isolate, while `liboqs` maintains process-global
+/// C state inside `OQS_init()` and `OQS_destroy()`. Do not call [init] and
+/// [cleanup] concurrently across isolates, and dispose all `KEM` and
+/// `Signature` instances before calling [cleanup].
 class LibOQSBase {
   static DynamicLibrary? _lib;
   static LibOQSBindings? _bindings;
   static bool _initialized = false;
-  static final Map<int, bool> _threadInitialized = {};
+  static bool _currentThreadInitialized = false;
 
-  /// Get the library instance with validation
+  /// Get the library instance with validation.
+  ///
+  /// Before [init] completes (or after [cleanup]), this delegates to
+  /// [LibOQSLoader.loadLibrary] so that calling [LibOQSLoader.clearCache] or
+  /// reassigning [LibOQSLoader.customPaths] takes effect and resets cached
+  /// [_bindings]. Once initialized, the active library handle is pinned until
+  /// [cleanup] is called.
   static DynamicLibrary get lib {
-    if (_lib == null) {
+    if (!_initialized || _lib == null) {
       try {
-        _lib = LibOQSLoader.loadLibrary(useCache: true);
+        final loaded = LibOQSLoader.loadLibrary(useCache: true);
+        if (!identical(loaded, _lib)) {
+          _lib = loaded;
+          _bindings = null;
+        }
       } catch (e) {
         throw LibOQSException('Failed to load LibOQS library: $e');
       }
@@ -27,11 +41,12 @@ class LibOQSBase {
     return _lib!;
   }
 
-  /// Get the liboqs bindings instance with validation
+  /// Get the liboqs bindings instance with validation.
   static LibOQSBindings get bindings {
+    final currentLib = lib;
     if (_bindings == null) {
       try {
-        _bindings = LibOQSBindings(lib);
+        _bindings = LibOQSBindings(currentLib);
       } catch (e) {
         throw LibOQSException('Failed to create LibOQS bindings: $e');
       }
@@ -54,22 +69,29 @@ class LibOQSBase {
       }
 
       final version = testPtr.cast<Utf8>().toDartString();
-      if (version.isNotEmpty &&
-          !version.startsWith(expectedLibOQSVersionPrefix)) {
-        stderr.writeln(
-          '[oqs] Warning: Loaded liboqs $version, but this package targets '
-          'liboqs ${expectedLibOQSVersionPrefix}x. Struct layouts or enabled '
-          'algorithms may differ.',
-        );
+      if (!version.startsWith(expectedLibOQSVersionPrefix)) {
+        if (LibOQSLoader.strictMode) {
+          throw LibOQSException(
+            'Incompatible liboqs version "$version": this package targets '
+            'liboqs ${expectedLibOQSVersionPrefix}x (strictMode is enabled).',
+          );
+        }
+        if (version.isNotEmpty) {
+          stderr.writeln(
+            '[oqs] Warning: Loaded liboqs $version, but this package targets '
+            'liboqs ${expectedLibOQSVersionPrefix}x. Struct layouts or enabled '
+            'algorithms may differ.',
+          );
+        }
       }
 
       // Initialize the library
       bindings.OQS_init();
       _initialized = true;
-
-      // Mark current thread as initialized
-      final threadId = Isolate.current.hashCode;
-      _threadInitialized[threadId] = true;
+      _currentThreadInitialized = true;
+    } on LibOQSException {
+      _initialized = false;
+      rethrow;
     } catch (e) {
       _initialized = false;
       throw LibOQSException('Failed to initialize LibOQS: $e');
@@ -87,22 +109,22 @@ class LibOQSBase {
       // Then destroy the library
       bindings.OQS_destroy();
     } catch (e) {
-      print('Warning: Error during LibOQS cleanup: $e');
+      stderr.writeln('[oqs] Warning: Error during LibOQS cleanup: $e');
     } finally {
       _initialized = false;
-      _threadInitialized.clear();
+      _currentThreadInitialized = false;
     }
   }
 
-  /// Clean up thread-specific resources
+  /// Clean up thread-specific resources for the current isolate
   static void cleanupThread() {
-    final threadId = Isolate.current.hashCode;
-    if (_threadInitialized[threadId] == true) {
+    if (_currentThreadInitialized) {
       try {
         bindings.OQS_thread_stop();
-        _threadInitialized[threadId] = false;
       } catch (e) {
-        print('Warning: Error during thread cleanup: $e');
+        stderr.writeln('[oqs] Warning: Error during thread cleanup: $e');
+      } finally {
+        _currentThreadInitialized = false;
       }
     }
   }
@@ -124,6 +146,8 @@ class LibOQSBase {
       }
 
       return version;
+    } on LibOQSException {
+      rethrow;
     } catch (e) {
       throw LibOQSException('Error getting LibOQS version: $e');
     }
@@ -186,6 +210,13 @@ class LibOQSUtils {
       }
 
       return ptr;
+    } on LibOQSException {
+      if (ptr != null && ptr != nullptr) {
+        try {
+          calloc.free(ptr);
+        } catch (_) {}
+      }
+      rethrow;
     } catch (e) {
       if (ptr != null && ptr != nullptr) {
         try {
@@ -216,15 +247,11 @@ class LibOQSUtils {
       // Create new list and copy data safely
       final data = Uint8List(length);
       final sourceData = ptr.asTypedList(length);
-
-      // Copy in chunks to detect memory access issues early without sublist copies
-      const chunkSize = 4096;
-      for (int i = 0; i < length; i += chunkSize) {
-        final end = (i + chunkSize < length) ? i + chunkSize : length;
-        data.setRange(i, end, sourceData, i);
-      }
+      data.setAll(0, sourceData);
 
       return data;
+    } on LibOQSException {
+      rethrow;
     } catch (e) {
       throw LibOQSException(
         'Error copying data from pointer (length: $length): $e',
@@ -250,11 +277,10 @@ class LibOQSUtils {
         throw LibOQSException('Failed to allocate $size bytes - out of memory');
       }
 
-      // Initialize memory to zero for safety
-      final data = ptr.asTypedList(size);
-      data.fillRange(0, size, 0);
-
+      // calloc returns zero-initialized memory from the OS.
       return ptr;
+    } on LibOQSException {
+      rethrow;
     } catch (e) {
       throw LibOQSException('Error allocating $size bytes: $e');
     }
@@ -267,7 +293,7 @@ class LibOQSUtils {
     try {
       calloc.free(ptr);
     } catch (e) {
-      print('Warning: Error freeing pointer: $e');
+      stderr.writeln('[oqs] Warning: Error freeing pointer: $e');
     }
   }
 
@@ -281,7 +307,7 @@ class LibOQSUtils {
         try {
           calloc.free(ptr);
         } catch (e) {
-          print('Warning: Failed to free secure pointer: $e');
+          stderr.writeln('[oqs] Warning: Failed to free secure pointer: $e');
         }
       }
       throw ArgumentError.value(length, 'length', 'Must be non-negative');
@@ -299,14 +325,14 @@ class LibOQSUtils {
         try {
           ptr.asTypedList(length).fillRange(0, length, 0);
         } catch (e) {
-          print('Warning: Failed to zero memory manually: $e');
+          stderr.writeln('[oqs] Warning: Failed to zero memory manually: $e');
         }
       }
     } finally {
       try {
         calloc.free(ptr);
       } catch (e) {
-        print('Warning: Failed to free secure pointer: $e');
+        stderr.writeln('[oqs] Warning: Failed to free secure pointer: $e');
       }
     }
   }

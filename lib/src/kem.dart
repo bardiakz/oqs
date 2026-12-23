@@ -1,6 +1,5 @@
 import 'dart:convert';
 import 'dart:ffi';
-import 'dart:ffi' as ffi;
 import 'dart:typed_data';
 
 import 'package:ffi/ffi.dart';
@@ -45,32 +44,23 @@ class KEM {
     return _kemPtr.ref.ind_cca;
   }
 
-  /// supported KEM algorithms by liboqs
+  /// Prints supported KEM algorithms enabled in the loaded `liboqs` build.
   static void printSupportedKemAlgorithms() {
-    print("Supported KEMs:");
-    final kemCount = LibOQSBase.bindings.OQS_KEM_alg_count();
-    for (int i = 0; i < kemCount; i++) {
-      final kemNamePtr = LibOQSBase.bindings.OQS_KEM_alg_identifier(i);
-      if (kemNamePtr != ffi.nullptr) {
-        final kemName = kemNamePtr.cast<Utf8>().toDartString();
-        final isEnabled = LibOQSBase.bindings.OQS_KEM_alg_is_enabled(
-          kemNamePtr,
-        );
-        if (isEnabled == 1) {
-          print("- $kemName");
-        }
-      }
+    print('Supported KEMs:');
+    for (final kemName in getSupportedKemAlgorithms()) {
+      print('- $kemName');
     }
   }
 
-  /// returns list of supported kem algorithms from liboqs
+  /// Returns the list of enabled KEM algorithm names reported by `liboqs`.
   static List<String> getSupportedKemAlgorithms() {
+    LibOQSBase.init();
     final kemCount = LibOQSBase.bindings.OQS_KEM_alg_count();
     final List<String> supportedKems = [];
 
     for (int i = 0; i < kemCount; i++) {
       final kemNamePtr = LibOQSBase.bindings.OQS_KEM_alg_identifier(i);
-      if (kemNamePtr != ffi.nullptr) {
+      if (kemNamePtr != nullptr) {
         final kemName = kemNamePtr.cast<Utf8>().toDartString();
         final isEnabled = LibOQSBase.bindings.OQS_KEM_alg_is_enabled(
           kemNamePtr,
@@ -83,7 +73,12 @@ class KEM {
     return supportedKems;
   }
 
-  /// Create a new KEM instance with the specified algorithm
+  /// Create a new KEM instance with the specified algorithm.
+  ///
+  /// Throws [LibOQSException] if the algorithm is not supported or enabled.
+  /// Note: The return type remains nullable (`KEM?`) in `5.x` for backward
+  /// compatibility, though this method never returns `null` (planned to become
+  /// non-nullable `KEM` in `6.0.0`).
   static KEM? create(String algorithmName) {
     LibOQSUtils.validateAlgorithmName(algorithmName);
     LibOQSBase.init(); // Auto-initialize
@@ -107,6 +102,7 @@ class KEM {
   /// Check if a KEM algorithm is supported
   static bool isSupported(String algorithmName) {
     LibOQSUtils.validateAlgorithmName(algorithmName);
+    LibOQSBase.init();
 
     final namePtr = algorithmName.toNativeUtf8();
     try {
@@ -184,6 +180,8 @@ class KEM {
     if (!supportsDeterministicGeneration) {
       throw LibOQSException(
         'Algorithm $algorithmName does not support deterministic key generation',
+        null,
+        algorithmName,
       );
     }
 
@@ -191,12 +189,16 @@ class KEM {
     if (requiredSeedLength == null) {
       throw LibOQSException(
         'Cannot determine required seed length for $algorithmName',
+        null,
+        algorithmName,
       );
     }
 
     if (seed.length != requiredSeedLength) {
       throw LibOQSException(
         'Invalid seed length: expected $requiredSeedLength, got ${seed.length}',
+        null,
+        algorithmName,
       );
     }
 
@@ -219,6 +221,7 @@ class KEM {
         throw LibOQSException(
           'Failed to generate deterministic key pair',
           status.value,
+          algorithmName,
         );
       }
 
@@ -249,7 +252,11 @@ class KEM {
         secretKey,
       );
       if (status != OQS_STATUS.OQS_SUCCESS) {
-        throw LibOQSException('Failed to generate key pair', status.value);
+        throw LibOQSException(
+          'Failed to generate key pair',
+          status.value,
+          algorithmName,
+        );
       }
 
       return KEMKeyPair(
@@ -268,6 +275,8 @@ class KEM {
     if (publicKey.length != publicKeyLength) {
       throw LibOQSException(
         'Invalid public key length: expected $publicKeyLength, got ${publicKey.length}',
+        null,
+        algorithmName,
       );
     }
 
@@ -287,7 +296,11 @@ class KEM {
         publicKeyPtr,
       );
       if (status != OQS_STATUS.OQS_SUCCESS) {
-        throw LibOQSException('Failed to encapsulate', status.value);
+        throw LibOQSException(
+          'Failed to encapsulate',
+          status.value,
+          algorithmName,
+        );
       }
 
       return KEMEncapsulationResult(
@@ -326,6 +339,8 @@ class KEM {
     if (!supportsDeterministicEncapsulation) {
       throw LibOQSException(
         'Algorithm $algorithmName does not support deterministic encapsulation',
+        null,
+        algorithmName,
       );
     }
 
@@ -333,18 +348,24 @@ class KEM {
     if (requiredSeedLength == null) {
       throw LibOQSException(
         'Cannot determine required encapsulation seed length for $algorithmName',
+        null,
+        algorithmName,
       );
     }
 
     if (publicKey.length != publicKeyLength) {
       throw LibOQSException(
         'Invalid public key length: expected $publicKeyLength, got ${publicKey.length}',
+        null,
+        algorithmName,
       );
     }
 
     if (seed.length != requiredSeedLength) {
       throw LibOQSException(
         'Invalid seed length: expected $requiredSeedLength, got ${seed.length}',
+        null,
+        algorithmName,
       );
     }
 
@@ -370,6 +391,7 @@ class KEM {
         throw LibOQSException(
           'Failed to deterministically encapsulate',
           status.value,
+          algorithmName,
         );
       }
 
@@ -397,11 +419,15 @@ class KEM {
     if (ciphertext.length != ciphertextLength) {
       throw LibOQSException(
         'Invalid ciphertext length: expected $ciphertextLength, got ${ciphertext.length}',
+        null,
+        algorithmName,
       );
     }
     if (secretKey.length != secretKeyLength) {
       throw LibOQSException(
         'Invalid secret key length: expected $secretKeyLength, got ${secretKey.length}',
+        null,
+        algorithmName,
       );
     }
 
@@ -421,7 +447,11 @@ class KEM {
         secretKeyPtr,
       );
       if (status != OQS_STATUS.OQS_SUCCESS) {
-        throw LibOQSException('Failed to decapsulate', status.value);
+        throw LibOQSException(
+          'Failed to decapsulate',
+          status.value,
+          algorithmName,
+        );
       }
 
       return LibOQSUtils.pointerToUint8List(sharedSecret, sharedSecretLength);
@@ -476,12 +506,8 @@ class KEMKeyPair {
   /// unless serialization is strictly required.
   Map<String, String> toHexStrings() {
     return {
-      'publicKey': publicKey
-          .map((b) => b.toRadixString(16).padLeft(2, '0'))
-          .join(),
-      'secretKey': secretKey
-          .map((b) => b.toRadixString(16).padLeft(2, '0'))
-          .join(),
+      'publicKey': _bytesToHex(publicKey),
+      'secretKey': _bytesToHex(secretKey),
     };
   }
 }
@@ -521,12 +547,27 @@ class KEMEncapsulationResult {
   /// unless serialization is strictly required.
   Map<String, String> toHexStrings() {
     return {
-      'ciphertext': ciphertext
-          .map((b) => b.toRadixString(16).padLeft(2, '0'))
-          .join(),
-      'sharedSecret': sharedSecret
-          .map((b) => b.toRadixString(16).padLeft(2, '0'))
-          .join(),
+      'ciphertext': _bytesToHex(ciphertext),
+      'sharedSecret': _bytesToHex(sharedSecret),
     };
+  }
+}
+
+const _hexCodeUnits = [
+  0x30, 0x31, 0x32, 0x33, 0x34, 0x35, 0x36, 0x37, // 0-7
+  0x38, 0x39, 0x61, 0x62, 0x63, 0x64, 0x65, 0x66, // 8-f
+];
+
+String _bytesToHex(Uint8List bytes) {
+  final codes = Uint8List(bytes.length * 2);
+  try {
+    for (var i = 0; i < bytes.length; i++) {
+      final b = bytes[i];
+      codes[i * 2] = _hexCodeUnits[b >> 4];
+      codes[i * 2 + 1] = _hexCodeUnits[b & 0x0f];
+    }
+    return String.fromCharCodes(codes);
+  } finally {
+    codes.fillRange(0, codes.length, 0);
   }
 }

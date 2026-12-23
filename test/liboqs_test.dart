@@ -7,36 +7,24 @@ import 'test_setup.dart';
 
 void main() {
   setUpAll(initTestLibOQS);
-  String pickKEMAlgorithm(List<String> algorithms) {
-    const preferred = ['ML-KEM-768', 'ML-KEM-512', 'Kyber768', 'Kyber512'];
-    for (final candidate in preferred) {
-      if (algorithms.contains(candidate)) {
-        return candidate;
-      }
-    }
-    return algorithms.first;
-  }
-
-  String pickSignatureAlgorithm(List<String> algorithms) {
-    const preferred = ['ML-DSA-65', 'ML-DSA-44', 'Dilithium3', 'Dilithium2'];
-    for (final candidate in preferred) {
-      if (algorithms.contains(candidate)) {
-        return candidate;
-      }
-    }
-    return algorithms.first;
-  }
 
   tearDownAll(() {
     LibOQS.cleanup();
   });
 
   group('LibOQS Initialization', () {
-    test('should return version information', () {
-      final version = LibOQS.getVersion();
-      expect(version, isNotEmpty);
-      expect(version, contains('.'));
+    test('reports initialized state', () {
+      expect(LibOQS.isInitialized, isTrue);
     });
+
+    test(
+      'should return version information matching targeted minor series',
+      () {
+        final version = LibOQS.getVersion();
+        expect(version, isNotEmpty);
+        expect(version, startsWith(LibOQS.expectedLibOQSVersionPrefix));
+      },
+    );
 
     test('should list supported KEM algorithms', () {
       final kems = LibOQS.getSupportedKEMAlgorithms();
@@ -71,6 +59,9 @@ void main() {
       );
       expect(decryptedSecret, equals(encResult.sharedSecret));
 
+      decryptedSecret.fillRange(0, decryptedSecret.length, 0);
+      encResult.dispose();
+      keyPair.dispose();
       kem.dispose();
     });
   });
@@ -93,6 +84,7 @@ void main() {
       expect(isValid, isTrue);
       expect(sig.isSufCmaSecure, isA<bool>());
 
+      keyPair.dispose();
       sig.dispose();
     });
   });

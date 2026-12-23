@@ -16,8 +16,7 @@ Dart FFI bindings for [liboqs](https://github.com/open-quantum-safe/liboqs), pro
 
 `5.0.0` is a breaking release aligned to `liboqs 0.17.0` (Classic McEliece disabled by default, MQOM v2 replaced by MQOM v3, UOV/MAYO/SNOVA updated to NIST round 3, and new round 3 on-ramp signatures and `ML-DSA-*-extmu` variants).
 
-`4.0.0` is a breaking release aligned to `liboqs 0.16.0` (a major bump to force a re-read of the **FrodoKEM naming change** below before
-upgrading.
+`4.0.0` is a breaking release aligned to `liboqs 0.16.0` (a major bump to force a re-read of the **FrodoKEM naming change** below before upgrading).
 
 `3.0.0` is a breaking release aligned to `liboqs 0.15.0`.
 
@@ -25,7 +24,7 @@ upgrading.
 
 ```yaml
 dependencies:
-  oqs: ^5.0.0
+  oqs: ^5.1.0
 ```
 
 ## Native Library Setup
@@ -131,17 +130,10 @@ If all fail, `LibraryLoadException` includes all attempted strategies.
 
 ### Recommended Config Patterns
 
-Use explicit, deterministic config for production:
+Use explicit, deterministic config **with `strictMode = true`** for production so missing or incompatible libraries fail closed instead of falling back to `LIBOQS_PATH` or CWD-relative paths:
 
 ```dart
-final lib = LibOQSLoader.loadLibrary(
-  explicitPath: '/opt/liboqs/lib/liboqs.so',
-);
-```
-
-Or per-platform config:
-
-```dart
+LibOQSLoader.strictMode = true;
 LibOQSLoader.customPaths = LibraryPaths(
   windows: r'C:\oqs\oqs.dll',
   linuxX64: '/usr/local/lib/liboqs.so',
@@ -149,19 +141,34 @@ LibOQSLoader.customPaths = LibraryPaths(
   macOS: '/opt/homebrew/lib/liboqs.dylib',
   androidArm64: '/data/local/tmp/liboqs.so',
 );
+LibOQS.init(); // Also enforces 0.17.x version match when strictMode is true
+```
+
+Or pass an explicit path directly:
+
+```dart
+final lib = LibOQSLoader.loadLibrary(
+  explicitPath: '/opt/liboqs/lib/liboqs.so',
+  strict: true,
+);
 ```
 
 Or extracted release root:
 
 ```dart
-final lib = LibOQSLoader.loadLibrary(releaseArchiveRoot: '/opt/liboqs-0.17.0');
+final lib = LibOQSLoader.loadLibrary(
+  releaseArchiveRoot: '/opt/liboqs-0.17.0',
+  strict: true,
+);
 ```
+
+> **Note:** `LibOQSLoader.strictMode` defaults to `false` in `5.x` for backward compatibility and is planned to default to `true` in `6.0.0`.
 
 ### Cache Behavior
 
 - Loader caches resolved `DynamicLibrary` by default.
-- Update paths at runtime: set `LibOQSLoader.customPaths = ...` (this clears cache).
-- Manual reset: `LibOQSLoader.clearCache()`.
+- Update paths at runtime before `LibOQS.init()` (or after `LibOQS.cleanup()`): set `LibOQSLoader.customPaths = ...` (this clears the cache and resets `LibOQSBase`'s uninitialized cached handle/bindings).
+- Manual reset: `LibOQSLoader.clearCache()` (likewise takes effect only while `LibOQS.isInitialized` is `false`).
 
 ### Debug Checklist
 
@@ -239,7 +246,7 @@ void main() {
 3. Re-run tests against every target platform binary you ship.
 
 ## Migration to 5.x (`liboqs 0.17.0`)
-1. Upgrade native `liboqs` binaries to `0.17.x`. `LibOQSBase.init()` now warns if the loaded binary does not match `0.17.x`.
+1. Upgrade native `liboqs` binaries to `0.17.x`. `LibOQS.init()` warns on mismatch by default, and throws `LibOQSException` when `LibOQSLoader.strictMode = true`.
 2. **Classic McEliece disabled by default & deprecated:** `OQS_ENABLE_KEM_CLASSIC_MCELIECE` defaults to `OFF` in `0.17.0` (and is planned for removal in `0.18.0`). Rebuild `liboqs` with `-DOQS_ENABLE_KEM_CLASSIC_MCELIECE=ON` if required, or migrate to `ML-KEM-*`.
 3. **MQOM v2 replaced by MQOM v3:** `mqom2_*` identifiers are removed and replaced by incompatible NIST round 3 `mqom3_*` parameter sets.
 4. **UOV, MAYO, and SNOVA updated to NIST round 3:** SNOVA identifiers changed (`SNOVA_I_K`, `SNOVA_III_K`, `SNOVA_V_K`, etc.), and keys/signatures from `0.16.0` for UOV (`OV-Ip`, `OV-III`, `OV-V`; `OV-Is` is unchanged), MAYO, and SNOVA are not interoperable.
@@ -283,11 +290,13 @@ print(LibOQS.getSupportedSignatureAlgorithms());
 
 ## Security Notes
 
+- Enable `LibOQSLoader.strictMode = true` in production to fail closed on missing configured paths and incompatible native `liboqs` versions (preventing CWD/DLL-hijacking fallbacks).
 - Use NIST-standardized algorithms (`ML-KEM-*`, `ML-DSA-*`) for production.
-- Dispose algorithm objects (`kem.dispose()`, `sig.dispose()`) when done.
+- Dispose algorithm objects (`kem.dispose()`, `sig.dispose()`) when done, and before calling `LibOQS.cleanup()`.
+- Call `LibOQS.cleanupThread()` before terminating worker isolates that used `liboqs`.
 - Call `dispose()` on key pairs and results (e.g., `kp.dispose()`) to wipe sensitive data from the Dart heap (best-effort).
 - Keep `liboqs` binaries updated and track security advisories.
-- Do not share mutable crypto object state across isolates/threads.
+- Do not share mutable crypto object state across isolates/threads, and do not call `LibOQS.init()`/`LibOQS.cleanup()` concurrently across isolates.
 
 ## Examples
 

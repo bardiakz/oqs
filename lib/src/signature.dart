@@ -1,6 +1,5 @@
 import 'dart:convert';
 import 'dart:ffi';
-import 'dart:ffi' as ffi;
 import 'dart:typed_data';
 
 import 'package:ffi/ffi.dart';
@@ -57,32 +56,23 @@ class Signature {
     return _sigPtr.ref.sig_with_ctx_support;
   }
 
-  /// supported Signature algorithms by liboqs
+  /// Prints supported signature algorithms enabled in the loaded `liboqs` build.
   static void printSupportedSignatureAlgorithms() {
-    print("\nSupported Signatures:");
-    final sigCount = LibOQSBase.bindings.OQS_SIG_alg_count();
-    for (int i = 0; i < sigCount; i++) {
-      final sigNamePtr = LibOQSBase.bindings.OQS_SIG_alg_identifier(i);
-      if (sigNamePtr != ffi.nullptr) {
-        final sigName = sigNamePtr.cast<Utf8>().toDartString();
-        final isEnabled = LibOQSBase.bindings.OQS_SIG_alg_is_enabled(
-          sigNamePtr,
-        );
-        if (isEnabled == 1) {
-          print("- $sigName");
-        }
-      }
+    print('\nSupported Signatures:');
+    for (final sigName in getSupportedSignatureAlgorithms()) {
+      print('- $sigName');
     }
   }
 
-  /// returns list of supported Signature algorithms from liboqs
+  /// Returns the list of enabled signature algorithm names reported by `liboqs`.
   static List<String> getSupportedSignatureAlgorithms() {
+    LibOQSBase.init();
     final sigCount = LibOQSBase.bindings.OQS_SIG_alg_count();
     final List<String> supportedSigs = [];
 
     for (int i = 0; i < sigCount; i++) {
       final sigNamePtr = LibOQSBase.bindings.OQS_SIG_alg_identifier(i);
-      if (sigNamePtr != ffi.nullptr) {
+      if (sigNamePtr != nullptr) {
         final sigName = sigNamePtr.cast<Utf8>().toDartString();
         final isEnabled = LibOQSBase.bindings.OQS_SIG_alg_is_enabled(
           sigNamePtr,
@@ -120,6 +110,7 @@ class Signature {
   /// Check if a signature algorithm is supported
   static bool isSupported(String algorithmName) {
     LibOQSUtils.validateAlgorithmName(algorithmName);
+    LibOQSBase.init();
 
     final namePtr = algorithmName.toNativeUtf8();
     try {
@@ -169,7 +160,11 @@ class Signature {
         secretKey,
       );
       if (status != OQS_STATUS.OQS_SUCCESS) {
-        throw LibOQSException('Failed to generate key pair', status.value);
+        throw LibOQSException(
+          'Failed to generate key pair',
+          status.value,
+          algorithmName,
+        );
       }
 
       return SignatureKeyPair(
@@ -192,11 +187,15 @@ class Signature {
     if (secretKey.length != secretKeyLength) {
       throw LibOQSException(
         'Invalid secret key length: expected $secretKeyLength, got ${secretKey.length}',
+        null,
+        algorithmName,
       );
     }
     if (context != null && !supportsContextString) {
       throw LibOQSException(
         'Algorithm $algorithmName does not support signing with a context string',
+        null,
+        algorithmName,
       );
     }
 
@@ -238,7 +237,11 @@ class Signature {
             );
 
       if (status != OQS_STATUS.OQS_SUCCESS) {
-        throw LibOQSException('Failed to sign message', status.value);
+        throw LibOQSException(
+          'Failed to sign message',
+          status.value,
+          algorithmName,
+        );
       }
 
       final actualLength = signatureLength.value;
@@ -246,6 +249,8 @@ class Signature {
         throw LibOQSException(
           'Invalid signature length returned by liboqs: '
           '$actualLength (max: $maxSignatureLength)',
+          null,
+          algorithmName,
         );
       }
       return LibOQSUtils.pointerToUint8List(signature, actualLength);
@@ -275,11 +280,15 @@ class Signature {
     if (publicKey.length != publicKeyLength) {
       throw LibOQSException(
         'Invalid public key length: expected $publicKeyLength, got ${publicKey.length}',
+        null,
+        algorithmName,
       );
     }
     if (context != null && !supportsContextString) {
       throw LibOQSException(
         'Algorithm $algorithmName does not support verifying with a context string',
+        null,
+        algorithmName,
       );
     }
     if (signature.length > maxSignatureLength) {
@@ -372,12 +381,27 @@ class SignatureKeyPair {
   /// unless serialization is strictly required.
   Map<String, String> toHexStrings() {
     return {
-      'publicKey': publicKey
-          .map((b) => b.toRadixString(16).padLeft(2, '0'))
-          .join(),
-      'secretKey': secretKey
-          .map((b) => b.toRadixString(16).padLeft(2, '0'))
-          .join(),
+      'publicKey': _bytesToHex(publicKey),
+      'secretKey': _bytesToHex(secretKey),
     };
+  }
+}
+
+const _hexCodeUnits = [
+  0x30, 0x31, 0x32, 0x33, 0x34, 0x35, 0x36, 0x37, // 0-7
+  0x38, 0x39, 0x61, 0x62, 0x63, 0x64, 0x65, 0x66, // 8-f
+];
+
+String _bytesToHex(Uint8List bytes) {
+  final codes = Uint8List(bytes.length * 2);
+  try {
+    for (var i = 0; i < bytes.length; i++) {
+      final b = bytes[i];
+      codes[i * 2] = _hexCodeUnits[b >> 4];
+      codes[i * 2 + 1] = _hexCodeUnits[b & 0x0f];
+    }
+    return String.fromCharCodes(codes);
+  } finally {
+    codes.fillRange(0, codes.length, 0);
   }
 }

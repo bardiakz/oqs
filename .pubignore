@@ -14,8 +14,6 @@ liboqs-0.17.0/
 
 gemini.md
 AGENTS.md
-*.iml
-.idea/
 
 FUTURE_IMPLEMENTATIONS.md
 SESSION_NOTES_*.md

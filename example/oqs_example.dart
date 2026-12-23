@@ -6,7 +6,9 @@ void main() {
   print('=== LibOQS Dart Example ===\n');
 
   // Configure platform-specific path before initialization.
-  LibOQSLoader.customPaths = const LibraryPaths(linux: 'bin/linux/liboqs.so');
+  LibOQSLoader.customPaths = const LibraryPaths(
+    linuxX64: 'bin/linux/liboqs.so',
+  );
 
   // Initialize the library
   LibOQS.init();
@@ -221,9 +223,10 @@ void signatureExample() {
         print('  ✓ Signature verification: $isValid');
 
         // Test with invalid signature
-        final invalidSignature = Uint8List.fromList(
-          signature.toList()..shuffle(),
-        );
+        final invalidSignature = Uint8List.fromList(signature);
+        if (invalidSignature.isNotEmpty) {
+          invalidSignature[0] ^= 0x01;
+        }
         final isInvalid = sig.verify(
           message,
           invalidSignature,

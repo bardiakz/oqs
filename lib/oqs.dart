@@ -13,7 +13,7 @@ export 'src/oqs_base.dart' show LibOQSException, LibOQSUtils;
 export 'src/platform/library_loader.dart'
     show LibOQSLoader, LibraryLoadException, LibraryPaths;
 export 'src/random.dart' show OQSRandom, OQSRandomExtensions;
-export 'src/signature.dart' show Signature;
+export 'src/signature.dart' show Signature, SignatureKeyPair;
 
 /// Main LibOQS class for initialization and global operations
 class LibOQS {
@@ -32,6 +32,22 @@ class LibOQS {
   //     init();
   //   }
   // }
+
+  /// Expected native `liboqs` minor version prefix targeted by these bindings.
+  static String get expectedLibOQSVersionPrefix =>
+      LibOQSBase.expectedLibOQSVersionPrefix;
+
+  /// Whether [init] has completed for this isolate and [cleanup] has not yet
+  /// been called.
+  static bool get isInitialized => LibOQSBase.isInitialized;
+
+  /// Clean up thread-specific resources (OpenSSL thread-local state) for the
+  /// current isolate.
+  ///
+  /// Call this prior to ending a worker isolate that used `liboqs`.
+  static void cleanupThread() {
+    LibOQSBase.cleanupThread();
+  }
 
   /// Clean up liboqs resources
   /// Call this when you're done using the library

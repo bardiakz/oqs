@@ -42,6 +42,7 @@ void main() {
     test('reports deterministic support metadata correctly', () {
       final kem = createFirstSupported(['ML-KEM-768', 'ML-KEM-512']);
       if (kem == null) {
+        markTestSkipped('Neither ML-KEM-768 nor ML-KEM-512 is enabled');
         return;
       }
 
@@ -58,6 +59,7 @@ void main() {
     test('same seed produces identical keys', () {
       final kem = createDeterministicKem();
       if (kem == null) {
+        markTestSkipped('No KEM supporting deterministic keygen is enabled');
         return;
       }
 
@@ -70,12 +72,15 @@ void main() {
       expect(keyPair1.publicKey, equals(keyPair2.publicKey));
       expect(keyPair1.secretKey, equals(keyPair2.secretKey));
 
+      keyPair1.dispose();
+      keyPair2.dispose();
       kem.dispose();
     });
 
     test('different seeds produce different keys', () {
       final kem = createDeterministicKem();
       if (kem == null) {
+        markTestSkipped('No KEM supporting deterministic keygen is enabled');
         return;
       }
 
@@ -92,12 +97,15 @@ void main() {
       expect(keyPair1.publicKey, isNot(equals(keyPair2.publicKey)));
       expect(keyPair1.secretKey, isNot(equals(keyPair2.secretKey)));
 
+      keyPair1.dispose();
+      keyPair2.dispose();
       kem.dispose();
     });
 
     test('invalid seed length throws', () {
       final kem = createDeterministicKem();
       if (kem == null) {
+        markTestSkipped('No KEM supporting deterministic keygen is enabled');
         return;
       }
 
@@ -112,6 +120,7 @@ void main() {
     test('deterministic keys are valid for encapsulation/decapsulation', () {
       final kem = createDeterministicKem();
       if (kem == null) {
+        markTestSkipped('No KEM supporting deterministic keygen is enabled');
         return;
       }
 
@@ -127,6 +136,9 @@ void main() {
       );
 
       expect(decapsulated, equals(encapsulated.sharedSecret));
+      decapsulated.fillRange(0, decapsulated.length, 0);
+      encapsulated.dispose();
+      keyPair.dispose();
       kem.dispose();
     });
   });
@@ -152,7 +164,10 @@ void main() {
 
     test('reports deterministic encapsulation metadata correctly', () {
       final kem = createFirstSupported(['ML-KEM-768', 'ML-KEM-512']);
-      if (kem == null) return;
+      if (kem == null) {
+        markTestSkipped('Neither ML-KEM-768 nor ML-KEM-512 is enabled');
+        return;
+      }
 
       if (kem.supportsDeterministicEncapsulation) {
         expect(kem.encapsSeedLength, isNotNull);
@@ -170,7 +185,10 @@ void main() {
       'same seed produces identical ciphertext and shared secret and decapsulates',
       () {
         final kem = createDeterministicEncapsKem();
-        if (kem == null) return;
+        if (kem == null) {
+          markTestSkipped('No KEM supporting deterministic encaps is enabled');
+          return;
+        }
 
         final keyPair = kem.generateKeyPair();
         final seed1 = Uint8List.fromList(
@@ -211,7 +229,10 @@ void main() {
 
     test('invalid public key or seed length throws LibOQSException', () {
       final kem = createDeterministicEncapsKem();
-      if (kem == null) return;
+      if (kem == null) {
+        markTestSkipped('No KEM supporting deterministic encaps is enabled');
+        return;
+      }
 
       final keyPair = kem.generateKeyPair();
       final validSeed = Uint8List(kem.encapsSeedLength!);

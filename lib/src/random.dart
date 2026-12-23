@@ -10,14 +10,13 @@ import 'package:oqs/src/oqs_base.dart';
 class OQSRandom {
   static const int _maxRandomSize = 1024 * 1024; // 1MB max
 
-  /// Generate cryptographically secure random bytes
+  /// Generate cryptographically secure random bytes.
   ///
-  /// Uses the current liboqs random number generator (default: system RNG)
+  /// Uses the current `liboqs` random number generator (default: system RNG).
   ///
-  /// @param length Number of random bytes to generate (1 to 1MB)
-  /// @return Uint8List containing the random bytes
-  /// @throws LibOQSException if generation fails
-  /// @throws ArgumentError if length is invalid
+  /// [length] is the number of random bytes to generate (1 to 1 MB).
+  /// Throws [LibOQSException] if generation fails, or [ArgumentError] if
+  /// [length] is out of range.
   static Uint8List generateBytes(int length) {
     if (length <= 0) {
       throw ArgumentError('Length must be positive, got: $length');
@@ -43,10 +42,9 @@ class OQSRandom {
     }
   }
 
-  /// Generate a random seed suitable for key derivation
+  /// Generate a random seed suitable for key derivation.
   ///
-  /// @param seedLength Length of seed in bytes (default: 32)
-  /// @return Random seed as Uint8List
+  /// [seedLength] is the length of the seed in bytes (16 to 64, default: 32).
   static Uint8List generateSeed([int seedLength = 32]) {
     if (seedLength < 16 || seedLength > 64) {
       throw ArgumentError('Seed length should be between 16 and 64 bytes');
@@ -54,11 +52,10 @@ class OQSRandom {
     return generateBytes(seedLength);
   }
 
-  /// Generate random integers in a range
+  /// Generate a uniformly distributed random integer in `[min, max)`.
   ///
-  /// @param min Minimum value (inclusive)
-  /// @param max Maximum value (exclusive)
-  /// @return Random integer in range [min, max)
+  /// [min] is inclusive and [max] is exclusive. The range `max - min` must be
+  /// positive and less than `2^56`.
   static int generateInt(int min, int max) {
     if (min >= max) throw ArgumentError('min must be less than max');
     final range = max - min;
@@ -87,12 +84,12 @@ class OQSRandom {
     }
   }
 
-  /// Switch to a different random number generator algorithm
+  /// Switch to a different random number generator algorithm.
   ///
-  /// WARNING: Only use this if you understand the security implications
+  /// WARNING: Only use this if you understand the security implications.
   ///
-  /// @param algorithm Algorithm name (e.g., "system", "OpenSSL")
-  /// @return true if switch was successful
+  /// [algorithm] is the RNG name (e.g. `"system"`, `"OpenSSL"`).
+  /// Returns `true` if the switch succeeded.
   static bool switchAlgorithm(String algorithm) {
     LibOQSUtils.validateAlgorithmName(algorithm);
 

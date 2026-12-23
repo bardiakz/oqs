@@ -23,6 +23,13 @@ class LibraryPaths {
   final String? linuxX64;
   final String? linuxArm64;
   final String? macOS;
+
+  /// Optional iOS library path.
+  ///
+  /// Note: [ConfiguredPathsStrategy] always uses `DynamicLibrary.process()` on
+  /// iOS (for statically linked/embedded XCFrameworks) and ignores this field.
+  /// Pass an `explicitPath` to [LibOQSLoader.loadLibrary] if you need to open a
+  /// dynamic binary on iOS.
   final String? iOS;
   final String? androidArm64;
   final String? androidArm32;
@@ -44,6 +51,12 @@ class LibraryPaths {
   }) : linuxX64 = linuxX64 ?? linux;
 
   /// Get the path for the current platform and architecture.
+  ///
+  /// On Linux ABIs without a dedicated field (`linuxArm`, `linuxRiscv32`,
+  /// `linuxRiscv64`), and on `linuxArm64` when [linuxArm64] is `null`, this
+  /// falls back to [linuxX64] for backward compatibility. Prefer setting
+  /// architecture-specific paths (or using [LibraryPaths.fromReleaseArchive])
+  /// on multi-arch deployments.
   String? get currentPlatformPath {
     final abi = Abi.current();
     switch (abi) {
@@ -444,12 +457,18 @@ class LibOQSLoader {
   static DynamicLibrary? _cachedLibrary;
   static LibraryPaths? _customPaths;
 
-  /// When `true`, [loadLibrary] fails closed on explicitly configured paths
-  /// instead of falling back to `LIBOQS_PATH` or CWD-relative search paths,
-  /// and omits CWD-relative / environment-variable strategies when no explicit
-  /// path is configured (loading only from trusted OS system locations).
+  /// When `true`:
+  /// - [loadLibrary] fails closed on explicitly configured paths instead of
+  ///   falling back to `LIBOQS_PATH` or CWD-relative search paths, and omits
+  ///   CWD-relative / environment-variable strategies when no explicit path is
+  ///   configured (loading only from trusted OS system locations).
+  /// - `LibOQS.init()` fails closed (throws `LibOQSException`) when the loaded
+  ///   native `liboqs` version does not match the targeted minor series
+  ///   (`LibOQS.expectedLibOQSVersionPrefix`), rather than only logging a
+  ///   warning to `stderr`.
   ///
-  /// Defaults to `false` to preserve backward compatibility.
+  /// Recommended for production deployments. Defaults to `false` in `5.x` to
+  /// preserve backward compatibility (planned to default to `true` in `6.0.0`).
   static bool strictMode = false;
 
   /// Deprecated: use [customPaths] instead.
@@ -459,6 +478,10 @@ class LibOQSLoader {
   static String? customPath;
 
   /// Configure platform-specific library paths.
+  ///
+  /// Calling this clears the cached library so the new configuration takes
+  /// effect before `LibOQS.init()` (or after `LibOQS.cleanup()`). It does not
+  /// replace a currently initialized `liboqs` instance.
   ///
   /// Example:
   /// ```dart
@@ -565,6 +588,9 @@ class LibOQSLoader {
   }
 
   /// Clears the cached library, forcing a fresh load on next call.
+  ///
+  /// Also resets `LibOQSBase`'s cached handle and bindings when `LibOQS` is not
+  /// currently initialized (before `LibOQS.init()` or after `LibOQS.cleanup()`).
   static void clearCache() => _cachedLibrary = null;
 
   /// Returns whether a library is currently cached.

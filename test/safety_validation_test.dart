@@ -3,32 +3,12 @@ import 'dart:typed_data';
 
 import 'package:ffi/ffi.dart';
 import 'package:oqs/oqs.dart';
-import 'package:oqs/src/signature.dart';
 import 'package:test/test.dart';
 
 import 'test_setup.dart';
 
 void main() {
   setUpAll(initTestLibOQS);
-  String pickKEMAlgorithm(List<String> algorithms) {
-    const preferred = ['ML-KEM-768', 'ML-KEM-512', 'Kyber768', 'Kyber512'];
-    for (final candidate in preferred) {
-      if (algorithms.contains(candidate)) {
-        return candidate;
-      }
-    }
-    return algorithms.first;
-  }
-
-  String pickSignatureAlgorithm(List<String> algorithms) {
-    const preferred = ['ML-DSA-65', 'ML-DSA-44', 'Dilithium3', 'Dilithium2'];
-    for (final candidate in preferred) {
-      if (algorithms.contains(candidate)) {
-        return candidate;
-      }
-    }
-    return algorithms.first;
-  }
 
   tearDownAll(() {
     LibOQS.cleanup();
@@ -65,37 +45,49 @@ void main() {
       final algorithm = pickKEMAlgorithm(LibOQS.getSupportedKEMAlgorithms());
       final kem = KEM.create(algorithm)!;
       kem.dispose();
+      // dispose() must be idempotent.
+      expect(() => kem.dispose(), returnsNormally);
 
       expect(() => kem.generateKeyPair(), throwsA(isA<StateError>()));
       expect(() => kem.publicKeyLength, throwsA(isA<StateError>()));
     });
 
-    test('invalid key material lengths throw LibOQSException', () {
-      final algorithm = pickKEMAlgorithm(LibOQS.getSupportedKEMAlgorithms());
-      final kem = KEM.create(algorithm)!;
-      final keyPair = kem.generateKeyPair();
+    test(
+      'invalid key material lengths throw LibOQSException with algorithm',
+      () {
+        final algorithm = pickKEMAlgorithm(LibOQS.getSupportedKEMAlgorithms());
+        final kem = KEM.create(algorithm)!;
+        final keyPair = kem.generateKeyPair();
 
-      expect(
-        () => kem.encapsulate(Uint8List(kem.publicKeyLength - 1)),
-        throwsA(isA<LibOQSException>()),
-      );
-      expect(
-        () => kem.decapsulate(
-          Uint8List(kem.ciphertextLength - 1),
-          keyPair.secretKey,
-        ),
-        throwsA(isA<LibOQSException>()),
-      );
-      expect(
-        () => kem.decapsulate(
-          Uint8List(kem.ciphertextLength),
-          Uint8List(kem.secretKeyLength - 1),
-        ),
-        throwsA(isA<LibOQSException>()),
-      );
+        expect(
+          () => kem.encapsulate(Uint8List(kem.publicKeyLength - 1)),
+          throwsA(
+            isA<LibOQSException>().having(
+              (e) => e.algorithmName,
+              'algorithmName',
+              equals(algorithm),
+            ),
+          ),
+        );
+        expect(
+          () => kem.decapsulate(
+            Uint8List(kem.ciphertextLength - 1),
+            keyPair.secretKey,
+          ),
+          throwsA(isA<LibOQSException>()),
+        );
+        expect(
+          () => kem.decapsulate(
+            Uint8List(kem.ciphertextLength),
+            Uint8List(kem.secretKeyLength - 1),
+          ),
+          throwsA(isA<LibOQSException>()),
+        );
 
-      kem.dispose();
-    });
+        keyPair.dispose();
+        kem.dispose();
+      },
+    );
   });
 
   group('Signature Safety Checks', () {
@@ -105,12 +97,14 @@ void main() {
       );
       final sig = Signature.create(algorithm);
       sig.dispose();
+      // dispose() must be idempotent.
+      expect(() => sig.dispose(), returnsNormally);
 
       expect(() => sig.generateKeyPair(), throwsA(isA<StateError>()));
       expect(() => sig.publicKeyLength, throwsA(isA<StateError>()));
     });
 
-    test('invalid key lengths throw LibOQSException', () {
+    test('invalid key lengths throw LibOQSException with algorithm', () {
       final algorithm = pickSignatureAlgorithm(
         LibOQS.getSupportedSignatureAlgorithms(),
       );
@@ -120,14 +114,48 @@ void main() {
 
       expect(
         () => sig.sign(msg, Uint8List(sig.secretKeyLength - 1)),
-        throwsA(isA<LibOQSException>()),
+        throwsA(
+          isA<LibOQSException>().having(
+            (e) => e.algorithmName,
+            'algorithmName',
+            equals(algorithm),
+          ),
+        ),
       );
       final signature = sig.sign(msg, keyPair.secretKey);
       expect(
         () => sig.verify(msg, signature, Uint8List(sig.publicKeyLength - 1)),
-        throwsA(isA<LibOQSException>()),
+        throwsA(
+          isA<LibOQSException>().having(
+            (e) => e.algorithmName,
+            'algorithmName',
+            equals(algorithm),
+          ),
+        ),
       );
 
+      keyPair.dispose();
+      sig.dispose();
+    });
+
+    test('oversized signature verify returns false without throwing', () {
+      final algorithm = pickSignatureAlgorithm(
+        LibOQS.getSupportedSignatureAlgorithms(),
+      );
+      final sig = Signature.create(algorithm);
+      final keyPair = sig.generateKeyPair();
+      final msg = Uint8List.fromList('oversized'.codeUnits);
+
+      expect(
+        sig.verify(
+          msg,
+          Uint8List(sig.maxSignatureLength + 1),
+          keyPair.publicKey,
+        ),
+        isFalse,
+      );
+
+      keyPair.dispose();
       sig.dispose();
     });
 
@@ -187,6 +215,7 @@ void main() {
         'ML-DSA-87-extmu',
       ].firstWhere(enabled.contains, orElse: () => '');
       if (extMuAlg.isEmpty) {
+        markTestSkipped('No ML-DSA-*-extmu variant is enabled');
         return;
       }
 
@@ -222,12 +251,14 @@ void main() {
         'SNOVA_',
       ];
       final msg = Uint8List.fromList('round 3 check'.codeUnits);
+      var testedAny = false;
       for (final prefix in prefixes) {
         final alg = enabled.firstWhere(
           (name) => name.startsWith(prefix),
           orElse: () => '',
         );
         if (alg.isEmpty) continue;
+        testedAny = true;
 
         final sig = Signature.create(alg);
         try {
@@ -242,6 +273,9 @@ void main() {
         } finally {
           sig.dispose();
         }
+      }
+      if (!testedAny) {
+        markTestSkipped('No NIST round 3 signature families are enabled');
       }
     });
   });
@@ -365,6 +399,11 @@ void main() {
           LibOQSUtils.secureNativeCompare(p1.cast(), p2.cast(), 0),
           isTrue,
         );
+        expect(LibOQSUtils.secureNativeCompare(nullptr, p2.cast(), 4), isFalse);
+        expect(
+          () => LibOQSUtils.secureNativeCompare(p1.cast(), p2.cast(), -1),
+          throwsArgumentError,
+        );
       } finally {
         calloc.free(p1);
         calloc.free(p2);
@@ -460,6 +499,10 @@ void main() {
           } finally {
             sig.dispose();
           }
+        } else {
+          markTestSkipped(
+            'All enabled signature algorithms support context strings',
+          );
         }
       },
     );

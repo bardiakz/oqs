@@ -1,3 +1,31 @@
+## [5.1.0] - 2026-12-23
+
+### Added
+- Exported `SignatureKeyPair` from `package:oqs/oqs.dart` (matching `KEMKeyPair` and `KEMEncapsulationResult`).
+- Exposed `LibOQS.expectedLibOQSVersionPrefix`, `LibOQS.isInitialized`, and `LibOQS.cleanupThread()` on the public `LibOQS` facade.
+- Added `.github/workflows/ci.yml` running format checks, `dart analyze`, `dart pub publish --dry-run`, pure-Dart security guard tests, and SHA-256-verified `liboqs 0.17.0` native tests.
+- Expanded test coverage in `test/liboqs_test.dart`, `test/safety_validation_test.dart`, and `test/security_guards_test.dart` (version prefix check, `dispose()` idempotency, oversized signature fast-fail, `algorithmName` propagation, `strictMode` with `customPaths`/`releaseArchiveRoot`, `toHexStrings()`, and `secureNativeCompare()` edge cases).
+
+### Security
+- `LibOQS.init()` now fails closed (throws `LibOQSException`) when `LibOQSLoader.strictMode` is `true` and the loaded native `liboqs` version does not match `0.17.x` (`expectedLibOQSVersionPrefix`), instead of only logging a warning to `stderr`.
+- Static algorithm discovery methods (`KEM.getSupportedKemAlgorithms()`, `KEM.isSupported()`, `Signature.getSupportedSignatureAlgorithms()`, `Signature.isSupported()`) now invoke `LibOQSBase.init()` so runtime initialization and version checks always run before native calls.
+- Updated `.github/workflows/release.yml` to pass step outputs through `env:` instead of inline `${{ ... }}` interpolation in `run:`.
+
+### Fixed
+- `LibOQSBase.lib` now delegates to `LibOQSLoader.loadLibrary()` while not initialized (before `LibOQS.init()` or after `LibOQS.cleanup()`), so `LibOQSLoader.clearCache()` and reassigning `LibOQSLoader.customPaths` properly reset cached handles and bindings.
+- Replaced isolate-keyed `_threadInitialized` map (`Isolate.current.hashCode`) with isolate-local `_currentThreadInitialized` boolean and corrected concurrency/lifecycle documentation on `LibOQSBase`.
+- Preserved original `LibOQSException` instances and stack traces in `LibOQSBase.init()`, `LibOQSBase.getVersion()`, and `LibOQSUtils`, and attached `algorithmName` to `LibOQSException` instances thrown by `KEM` and `Signature` operations.
+- Isolated `default non-strict mode preserves fallback strategy chain` in `test/security_guards_test.dart` inside a temporary empty directory so local `bin/` libraries do not cause false failures.
+- Routed internal cleanup/free warnings in `LibOQSBase` and `LibOQSUtils` to `stderr` instead of `stdout`.
+- Replaced `return;`/`continue;` silent passes with `markTestSkipped()` in `test/kem_deterministic_test.dart` and `test/safety_validation_test.dart`.
+
+### Changed
+- Optimized `toHexStrings()` on `KEMKeyPair`, `KEMEncapsulationResult`, and `SignatureKeyPair` using a lookup table and a temporary byte buffer wiped in `finally` instead of per-byte `String` allocations.
+- Removed redundant zero-fill after `calloc` in `LibOQSUtils.allocateBytes()` and replaced the Dart chunked copy loop in `LibOQSUtils.pointerToUint8List()` with `setAll`.
+- Cleaned up duplicate `dart:ffi` imports in `kem.dart` and `signature.dart`, reused `printSupported*` from `getSupported*`, deduplicated test helper functions from `test/test_setup.dart`, and converted Javadoc comments in `random.dart` to Dart doc style.
+- Documented `LibOQSLoader.strictMode = true` as recommended for production (planned default in `6.0.0`), `KEM.create()`'s planned non-nullable `KEM` return type in `6.0.0`, `LibraryPaths` Linux ABI fallback behavior, and iOS `DynamicLibrary.process()` behavior.
+- Fixed `README.md` typo (unclosed parenthesis), replaced `LibOQSBase.init()` reference with `LibOQS.init()`, removed duplicate entries in `.pubignore`, updated `example/oqs_example.dart` (`linuxX64:` and deterministic bit-flip corruption), and added `main()` to `example/random_generation_example.dart`.
+
 ## [5.0.0] - 2026-12-11
 
 ### Breaking
